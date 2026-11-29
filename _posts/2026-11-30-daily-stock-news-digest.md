@@ -263,7 +263,7 @@ image_alt: "주식 시장 뉴스 종합 - 2026-11-30 - 주식 뉴스 요약 이�
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://www.hankyung.com/article/2026113076527" class="news-title" target="_blank" rel="noopener noreferrer">속보] 스페인 총선 개표 81%…보수 야당·극우당 총 184석으로 과반</a>
-<p class="news-desc">[속보] 스페인 총선 개표 81%…보수 야당·극우당 총 184석으로 과반, 박수빈 기자, 국제</p>
+<p class="news-desc">스페인 8년 만에 정권교체 '확실'…보수 야당·극우당 과반 달성, 개표 95% 국민당 134석, 복스 51석 사회당 115석 등 좌파에 승리 산체스 총리, 패배 인정 투표율 80% 육박, 40여년 만에 최대</p>
 <span class="source-tag" data-source-type="kr-media">한국경제</span>
 </div>
 </div>
