@@ -16,29 +16,6 @@ description: "보안 알림: 블록체인 보안 리포트. 주요 보안 사고
 
 블록체인 보안 11건 분석. 주목 사건: **[Security] Japan’s crypto security group taps SEAL to speed **.
 
-## 전체 뉴스 요약
-
-**긴급**: [Security] Japan’s crypto security group taps SEAL to speed up hack response 
-외 P0 긴급 이슈 9건이 추가 감지되었습니다. 총 11건의 뉴스 중 긴급 이슈를 중심으로 시장 움직임을 분석합니다.
-
-### 테마별 동향
-
-- **🔴 보안/해킹** (11건): security, exploit, compromised 보안 이슈 (11건) — 해킹·사기 사건이 시장 신뢰에 미칠 영향을 확인하세요.
-- **🟣 DeFi** (5건): exploit, compromised, bridge 탈중앙 금융 이슈가 부각되며 유동성 풀 리밸런싱 여부에 주목하세요.
-- **🟠 비트코인** (2건): compromised, withdrawal, completes 관련 (2건) 보도 — 거래량과 펀딩비 추이에 주목할 구간입니다.
-
-**리스크 수준 [CRITICAL]**: 시장 긴급 상황이 감지되었습니다. 포트폴리오 점검을 권고합니다.
-
-### 긴급 이슈
-
-- [Security] Japan’s crypto security group taps SEAL to speed up hack response
-- [보안] 바이낸스, 63억 달러 해킹 후 4주 만에 출금 복구 완료
-- [Security] Atoshi Bridge exploit: Deployer Key Compromised
-
-### 투자자 체크포인트
-
-- 보안 사건 11건, 보안 뉴스 0건
-
 ## 핵심 요약
 
 - **보안 사고/뉴스**: 총 11건
