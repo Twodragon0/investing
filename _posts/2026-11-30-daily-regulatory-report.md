@@ -28,20 +28,6 @@ image_alt: "글로벌 규제 동향 리포트 - 2026-11-30 - 규제 뉴스 요�
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 글로벌 규제: 규제/정책 관련 4건 수집</strong><ul><li>🔵 <strong>규제/정책</strong>: 1건 수집</li><li>🏦 <strong>거래소</strong>: 지분, 제한 관련 2건</li></ul></div>
 
-## 전체 뉴스 요약
-
-총 4건의 뉴스에서 **규제/정책**(1건)과 **거래소**(2건)이 동시에 부각되고 있습니다. 규제 당국의 움직임이 거래소 운영에 직접적인 영향을 미치고 있어 주의가 필요합니다
-
-### 테마별 동향
-
-- **🔵 규제/정책** (1건): overhaul, register, esma 규제 움직임 (1건) — 시장 접근성과 유동성에 직접적 영향이 예상됩니다.
-- **🏦 거래소** (2건): 지분, 제한, 가상자산거래소 흐름이 두드러지며, 추세 전환 신호를 주시할 구간입니다.
-
-### 투자자 체크포인트
-
-- **주요 지역**: 한국 3건, 유럽 1건
-
-
 ## 핵심 요약
 - **총 수집 건수**: 4건
 - **한국**: 3건

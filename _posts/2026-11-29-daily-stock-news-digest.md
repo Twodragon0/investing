@@ -34,10 +34,12 @@ image_alt: "주식 시장 뉴스 종합 - 2026-11-29 - 주식 뉴스 요약 이�
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 주식 시장 긴급: I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into a. - 121건 분석</strong><ul><li>📈 <strong>가격/시장</strong>: 삼성전자, 조정 동향 주시</li><li>📊 <strong>매크로/금리</strong>: 환율, 금리 동향 주시</li><li>🤖 <strong>AI/기술</strong>: 엔비디아, 반도체 관련 11건</li><li>🏛️ <strong>정치/정책</strong>: 4건 수집</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories">I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?</a></li></ul></div>
 
+
 ## 전체 뉴스 요약
 
 - KOSPI 4,915.68 (+3.70%): 강한 상승세로 매수 심리가 우세합니다. 외국인·기관 순매수 여부를 확인할 필요가 있습니다.
 - KOSDAQ 708.99 (+7.20%). KOSDAQ이 KOSPI 대비 강세로, 중소형주·성장주 선호 심리가 반영됩니다.
+- 2026-11-29 주식 시장에서 121건의 뉴스를 분석했습니다. 한국 시장: KOSPI 4,915.68(+3.70%), KOSDAQ 708.99(+7.20%), USD/KRW 1,333.90(-0.74%).
 - *A cryptocurrency tied to the Trump family-backed World Liberty Financial has lost more than half of its value over.*
 
 ## 테마별 주요 뉴스

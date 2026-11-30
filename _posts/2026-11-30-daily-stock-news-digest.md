@@ -32,45 +32,13 @@ image_alt: "주식 시장 뉴스 종합 - 2026-11-30 - 주식 뉴스 요약 이�
 <div class="stat-item"><div class="stat-value">708.99</div><div class="stat-label">KOSDAQ +7.20%</div></div>
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 주식 시장: 연준, 금리 부각 112건 분석</strong><ul><li>📊 <strong>매크로/금리</strong>: 연준, 금리 이슈 부각</li><li>📈 <strong>가격/시장</strong>: 조정, 삼성전자 관련 15건</li><li>🤖 <strong>AI/기술</strong>: 반도체, 엔비디아 관련 8건</li><li>🏛️ <strong>정치/정책</strong>: 선거 관련 5건</li></ul></div>
+
 ## 전체 뉴스 요약
 
-총 112건의 뉴스에서 **매크로/금리**(14건)과 **가격/시장**(15건)이 동시에 부각되고 있습니다. 매크로 환경 변화가 위험자산 전반의 가격 움직임을 주도하고 있습니다
-
-### 테마별 동향
-
-- **📊 매크로/금리** (14건): 연준, 금리 매크로 변수 (14건) — 금리·환율 방향성이 자산 배분에 핵심 변수입니다.
-- **📈 가격/시장** (15건): 조정, 삼성전자, 하이닉스 시장 흐름이 활발하며, 주요 가격대에서의 매물 분포를 살펴보세요.
-- **🤖 AI/기술** (8건): 반도체, 엔비디아 테크 동향이 시장 주도주 교체에 영향을 줄 수 있습니다.
-
-**리스크 수준 [ELEVATED]**: 주요 리스크 이벤트가 확인되었습니다. 시장 동향을 면밀히 주시하세요.
-
-### 주요 이슈
-
-- 고금리·AI 거품론·美 관세… 반도체 호황 속 ‘삼각파도’ 대비해야 - 더스쿠프
-- Salesforce 수익은 소프트웨어 주식이 어떻게 대처하고 있는지에 대한 상태 확인을 제공합니다.
-- Rubrik Q3 2027 Earnings Preview
-- 외 4건
-
-### 투자자 체크포인트
-
-- 한국 기사 46건, 글로벌 기사 66건 수집
-- 한국 지수: KOSPI 4,915.68(+3.70%), KOSDAQ 708.99(+7.20%), USD/KRW 1,333.05(-0.81%)
-
-
-<div class="theme-distribution">
-<div class="theme-row"><span class="theme-label">📊 매크로/금리</span><div class="bar-track"><div class="bar-fill-orange bar-fill" style="width:93%"></div></div><span class="theme-count">14건</span></div>
-<div class="theme-row"><span class="theme-label">📈 가격/시장</span><div class="bar-track"><div class="bar-fill-blue bar-fill" style="width:100%"></div></div><span class="theme-count">15건</span></div>
-<div class="theme-row"><span class="theme-label">🤖 AI/기술</span><div class="bar-track"><div class="bar-fill-purple bar-fill" style="width:53%"></div></div><span class="theme-count">8건</span></div>
-<div class="theme-row"><span class="theme-label">🏛️ 정치/정책</span><div class="bar-track"><div class="bar-fill-green bar-fill" style="width:33%"></div></div><span class="theme-count">5건</span></div>
-<div class="theme-row"><span class="theme-label">🏦 거래소</span><div class="bar-track"><div class="bar-fill-red bar-fill" style="width:33%"></div></div><span class="theme-count">5건</span></div>
-</div>
-
-*기사는 여러 테마에 중복 집계될 수 있음*
-
-<picture><source srcset="{{ '/assets/images/generated/market-snapshot-2026-11-30.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/market-snapshot-2026-11-30.png' | relative_url }}" alt="market-snapshot" loading="lazy" decoding="async"></picture>
-
-
----
+- KOSPI 4,915.68 (+3.70%): 강한 상승세로 매수 심리가 우세합니다. 외국인·기관 순매수 여부를 확인할 필요가 있습니다.
+- KOSDAQ 708.99 (+7.20%). KOSDAQ이 KOSPI 대비 강세로, 중소형주·성장주 선호 심리가 반영됩니다.
+- 2026-11-30 주식 시장에서 112건의 뉴스를 분석했습니다. 한국 시장: KOSPI 4,915.68(+3.70%), KOSDAQ 708.99(+7.20%), USD/KRW 1,333.05(-0.81%).
+- *아무것도 하지 않고 온화한 기질을 유지하는 것은 종종 신의 일이다.*
 
 ## 테마별 주요 뉴스
 

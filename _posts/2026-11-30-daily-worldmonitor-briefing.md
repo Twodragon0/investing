@@ -25,22 +25,6 @@ image_alt: "WorldMonitor 글로벌 인텔리전스 브리핑 - 2026-11-30 - 시�
 - 주요 출처: WorldMonitor/CNBC (13건), WorldMonitor/Al Jazeera (7건)
 
 
-## 전체 뉴스 요약
-<div class="alert-box alert-warning"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"/></svg> 지정학 리스크 레벨: 낮음</strong><ul><li>지정학적 리스크가 비교적 안정적이나, 돌발 이벤트 가능성은 상존합니다.</li></ul></div>
-
-핵심 테마는 **사회/기타**(10건), **정책/법률**(4건), **금융시장**(4건) 중심으로 전개되고 있습니다.
-
-안보 이슈(2건)와 금융시장 뉴스(4건)가 동시 부각되고 있어, 지정학적 긴장이 시장 심리에 직접 영향을 미치는 구간입니다.
-
-### 고중요도 이슈 (2건)
-
-- 이스라엘, 새 법에 따라 첫 번째 사건으로 팔레스타인인에 대해 사형 구형
-
-### 투자자 체크포인트
-
-- **금융시장**: 주요 지수 변동성과 외국인 수급 동향 모니터링
-- **출처**: WorldMonitor/CNBC (13건), WorldMonitor/Al Jazeera (7건)
-
 ## 테마별 현황
 <div class="stat-grid"><div class="stat-item"><div class="stat-value">20</div><div class="stat-label">총 이슈</div></div><div class="stat-item"><div class="stat-value">4</div><div class="stat-label">테마 수</div></div><div class="stat-item"><div class="stat-value">2</div><div class="stat-label">출처 수</div></div><div class="stat-item"><div class="stat-value">2</div><div class="stat-label">안보 이슈</div></div></div>
 
