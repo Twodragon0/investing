@@ -1,32 +1,5 @@
 {
   "seen": {
-    "575ed6603ab60ef4c60851ef": "2026-10-31T15:28:54",
-    "ac59078c95a9ede80d103f32": "2026-10-31T15:28:54",
-    "fc2aa264b3bfd6d8b1de6b5f": "2026-10-31T15:28:54",
-    "591ac808d5ed77f99b121f48": "2026-10-31T15:28:54",
-    "669bf594ad096c17892f3951": "2026-10-31T15:28:54",
-    "ee7cdba3abd388a6e4d5b527": "2026-10-31T15:28:54",
-    "d2aeec5ec0eae8cc264151b5": "2026-10-31T15:28:54",
-    "1ad6c13de93ce0201ffaa893": "2026-10-31T15:28:54",
-    "082dec48466e69be99994ad4": "2026-10-31T15:28:54",
-    "349d71747d5d49c91f287202": "2026-10-31T15:28:54",
-    "60bf53c6c14756cc49dcb62f": "2026-10-31T15:28:54",
-    "73b23e941c937a933d6dbfd5": "2026-10-31T15:28:54",
-    "de47c9b104480d35031be153": "2026-10-31T15:28:54",
-    "2355d3d01a7f629cf6363bbd": "2026-10-31T15:28:54",
-    "b7c241889fa6eb4db1c4ce29": "2026-10-31T15:28:54",
-    "9de8acacd228011aa616779c": "2026-10-31T15:28:54",
-    "0daf1bf2468b4c3dfb15085d": "2026-10-31T15:28:54",
-    "9769a03f8106ec7419723f34": "2026-10-31T15:28:54",
-    "abc7a7384952bfdee7401e3e": "2026-10-31T15:28:54",
-    "2554c80028dca8bf56daf2ad": "2026-10-31T15:28:54",
-    "09ce9b6c3138421384cedc11": "2026-10-31T15:28:54",
-    "2a4cbe8d839e085a7a52b8a6": "2026-10-31T15:28:54",
-    "06fbef7d972283b2979f30e5": "2026-10-31T15:28:54",
-    "fc6e9e6358584be9dae34b3e": "2026-10-31T15:28:54",
-    "b632eabea2a263270b489f4b": "2026-10-31T15:28:54",
-    "3a026487046e59bf2dfa4755": "2026-10-31T15:28:54",
-    "7132a76b650e4a6cfcac78a5": "2026-10-31T15:28:54",
     "a15c3edda0d49a4e6e639b4d": "2026-11-01T16:14:17",
     "67b3b0aa3d4fd3e0c273e28f": "2026-11-01T16:14:17",
     "cc9ac43c0ccda81a02d0bc0a": "2026-11-01T16:14:17",
@@ -1176,7 +1149,56 @@
     "db3cc2c5659a237b46f1a9fa": "2026-11-29T18:05:55",
     "c7a354f7554f994e9ed08ae0": "2026-11-29T18:05:55",
     "628be4bc7243163d2ce6ddea": "2026-11-29T18:05:55",
-    "5d1e34895f9489a8321ad2bb": "2026-11-29T18:05:55"
+    "5d1e34895f9489a8321ad2bb": "2026-11-29T18:05:55",
+    "4cecceaa721fb211658a7944": "2026-11-30T22:51:44",
+    "2f533206435bf86d721f2351": "2026-11-30T22:51:44",
+    "969f243a1aa7cd21c7a0da29": "2026-11-30T22:51:44",
+    "f824bd1e1c5900fd842ae7d1": "2026-11-30T22:51:44",
+    "d22269f9c854b0a061445e5f": "2026-11-30T22:51:44",
+    "b8c949bb08c704be26d1f083": "2026-11-30T22:51:44",
+    "79368aa596f1bca841bf464a": "2026-11-30T22:51:44",
+    "b70fdf29809ddccf6eab7452": "2026-11-30T22:51:44",
+    "bbac104f75df96e3f382d896": "2026-11-30T22:51:44",
+    "787f1dbe2f81539983d0be37": "2026-11-30T22:51:44",
+    "fd9179267e1ef721a66f41cd": "2026-11-30T22:51:44",
+    "15975999c26c8d3992fb7e53": "2026-11-30T22:51:44",
+    "8afa1e27fc6bee94eb910694": "2026-11-30T22:51:44",
+    "8bbe2f6a28ef3fbd4d39c226": "2026-11-30T22:51:44",
+    "e03eae2a1026788ba6ce5a00": "2026-11-30T22:51:44",
+    "ef2ac0ae3439fbd9e049f026": "2026-11-30T22:51:44",
+    "8c0810548898e48a5cfebe20": "2026-11-30T22:51:44",
+    "4ad1f422af1afeba2f23b56d": "2026-11-30T22:51:44",
+    "09082ac8662cbc5af532e3da": "2026-11-30T22:51:44",
+    "fe5e6c41414cc32e72f1ef87": "2026-11-30T22:51:44",
+    "1bfe7f7f8c5d3b59b18809c6": "2026-11-30T22:51:44",
+    "86cc59c25e87826f15344093": "2026-11-30T22:51:44",
+    "25c5db0432871fc75f731bff": "2026-11-30T22:51:44",
+    "765f3070244c7090c65a224e": "2026-11-30T22:51:44",
+    "d91ea857c4531a412d259091": "2026-11-30T22:51:44",
+    "31b922a76ee8ad5c71f13f30": "2026-11-30T22:51:44",
+    "483c31c36cc36c4564e244d7": "2026-11-30T22:51:44",
+    "491b676a7df507d188d323d1": "2026-11-30T22:51:44",
+    "69488166b8d6d70b95614332": "2026-11-30T22:51:44",
+    "bcf7d6841779ead9945f0e2f": "2026-11-30T22:51:44",
+    "714a324e3e02c3bc714d0803": "2026-11-30T22:51:44",
+    "181918fdf615ebe967989007": "2026-11-30T22:51:44",
+    "b00147d772a563f52d4c5848": "2026-11-30T22:51:44",
+    "ea8ed5f125664ffd9da035e1": "2026-11-30T22:51:44",
+    "0223d566927884335e11063a": "2026-11-30T22:51:44",
+    "208ef596b2fd503b7b9b81ec": "2026-11-30T22:51:44",
+    "2aaa649a2918b4e947608677": "2026-11-30T22:51:44",
+    "4a01f4c0c5e74461e4f55aad": "2026-11-30T22:51:44",
+    "da0637ee3e2e29b3e4bd5043": "2026-11-30T22:51:44",
+    "8bb0ef48040dcbbf8d77cc5a": "2026-11-30T22:51:44",
+    "ada25c3fa20ab8e0a0349603": "2026-11-30T22:51:44",
+    "59edc75ce30af1738eac5c34": "2026-11-30T22:51:44",
+    "00b1f0be64655f1dac333cee": "2026-11-30T22:51:44",
+    "88ae4983ce1801ae79ec65de": "2026-11-30T22:51:44",
+    "644aeb9eec291b6cae045348": "2026-11-30T22:51:44",
+    "d3dc191396ce7edf79c05bd5": "2026-11-30T22:51:44",
+    "910258d907f08eef65a31a58": "2026-11-30T22:51:44",
+    "bb291afb44f96e164ec5e929": "2026-11-30T22:51:44",
+    "b1b7b3d144426013f3294790": "2026-11-30T22:51:44"
   },
   "titles": [
     [
@@ -21178,6 +21200,202 @@
     [
       "정치인 거래정책 리포트 20261130",
       "2026-11-30"
+    ],
+    [
+      "ro khanna pelosi on notice as republican pushes harshest possible punishment for insider trading in congress",
+      "2026-12-01"
+    ],
+    [
+      "rep ro khanna tops congress stock trades since january 2025 analysis shows washington times",
+      "2026-12-01"
+    ],
+    [
+      "ro khannas family sold nvidia shares weeks before jensen huang scandal the american bazaar",
+      "2026-12-01"
+    ],
+    [
+      "georgetown report rep ro khanna disclosed 4787 stock trades most in congress tippah news",
+      "2026-12-01"
+    ],
+    [
+      "under a trading plan adopted in august riskified rskd cto avi shauli sold 15000 class a shares stock titan",
+      "2026-12-01"
+    ],
+    [
+      "in three trades under a trading plan root root ceo alexander e timm sold 12073 shares stock titan",
+      "2026-12-01"
+    ],
+    [
+      "happen inc hapn ceo offloads 25000 shares at 21 under 10b51 plan stock titan",
+      "2026-12-01"
+    ],
+    [
+      "fsly fastly director proposes to sell 1000 class a shares quantisnow",
+      "2026-12-01"
+    ],
+    [
+      "davi davion says only about 44000 shares were sold citing volume gap quantisnow",
+      "2026-12-01"
+    ],
+    [
+      "endeavor foundation a 10 owner of central securities cet gave 97500 common shares as a gift stock titan",
+      "2026-12-01"
+    ],
+    [
+      "ss innovations international ssii director adams bought 5098 shares for 6118 at 120 quantisnow",
+      "2026-12-01"
+    ],
+    [
+      "under a trading plan kuykendall sold 4000 shares of penguin solutions peng in four transactions stock titan",
+      "2026-12-01"
+    ],
+    [
+      "lincoln educational services linc director burke bought 15000 shares for 319k at 2125 quantisnow",
+      "2026-12-01"
+    ],
+    [
+      "in nine trades sp investment associates managed llc bought 11250 shares of coherent cohr stock titan",
+      "2026-12-01"
+    ],
+    [
+      "solaris energy infrastructure sei director teague bought 180 shares for 9963 at 5535 quantisnow",
+      "2026-12-01"
+    ],
+    [
+      "park ohio holdings corp insider trading activity stock titan",
+      "2026-12-01"
+    ],
+    [
+      "under a trading plan equitable holdings eqh coo hurd exercised options at 1874 and sold 26200 shares stock titan",
+      "2026-12-01"
+    ],
+    [
+      "in three trades on nov 27 cappotelli sold 1883 paylocity pcty shares under a trading plan stock titan",
+      "2026-12-01"
+    ],
+    [
+      "in two planned sales itron itri executive reeves sold 5285 shares including 5000 at 102 each stock titan",
+      "2026-12-01"
+    ],
+    [
+      "under a trading plan douglas nairne sold 7500 first advantage fa shares at 22 each stock titan",
+      "2026-12-01"
+    ],
+    [
+      "under a trading plan susan m canning sold 2000 shares of hayward holdings hayw at 1672 each stock titan",
+      "2026-12-01"
+    ],
+    [
+      "dan spaulding sold 3100 class c shares of zillow group z at 3057 each under a trading plan stock titan",
+      "2026-12-01"
+    ],
+    [
+      "at bark bark michele s meyers 11709unit stock award is scheduled to vest in full after a year stock titan",
+      "2026-12-01"
+    ],
+    [
+      "hoskinson warns crypto of 2027 probes over trumps unending graft and corruption",
+      "2026-12-01"
+    ],
+    [
+      "the supreme court will decide whether assault weapons bans violate the second amendment pbs",
+      "2026-12-01"
+    ],
+    [
+      "trump says sec chair paul atkins will soon make the term super intelligence mandatory like me he likes accuracy in language tradingview",
+      "2026-12-01"
+    ],
+    [
+      "trump sec super intelligence mandate whats verified explainxai",
+      "2026-12-01"
+    ],
+    [
+      "trump says sec may require companies to use super intelligence instead of ai dawan africa",
+      "2026-12-01"
+    ],
+    [
+      "opinion 124 should democrats end trumps tariffs its an easy decision the washington post",
+      "2026-12-01"
+    ],
+    [
+      "latest tariffs reflect trumps legal scars politico",
+      "2026-12-01"
+    ],
+    [
+      "trump administration proposes fresh tariffs of up to 35 on 14 countries freightwaves",
+      "2026-12-01"
+    ],
+    [
+      "trump admin announces new tariffs on china india japan and the european union democracy now",
+      "2026-12-01"
+    ],
+    [
+      "trump uses legal tactics to advance projects despite court losses maryland daily record",
+      "2026-12-01"
+    ],
+    [
+      "strangled by us oil embargo cuba spirals into fullblown hunger the new humanitarian",
+      "2026-12-01"
+    ],
+    [
+      "in first show of unity cruz and talarico endorse texas bid for new us space academy",
+      "2026-12-01"
+    ],
+    [
+      "trump is demanding that ai be referred to as superintelligence and is putting pressure on the media ukrmedia news",
+      "2026-12-01"
+    ],
+    [
+      "judge bars penalties for americans speechbased work with the icc nationofchange",
+      "2026-12-01"
+    ],
+    [
+      "trump just made it harder for congress to investigate government contractors like nvidia yahoo",
+      "2026-12-01"
+    ],
+    [
+      "us strategic bitcoin reserve bill advances what happens next coinpaper",
+      "2026-12-01"
+    ],
+    [
+      "top trump economic adviser downplays security risk of huang affair as nvidia ceo heads to dc pbs",
+      "2026-12-01"
+    ],
+    [
+      "k보너스 경제 실패에 분노한 국민에 마취제 놓는 값싼 정치",
+      "2026-12-01"
+    ],
+    [
+      "경기도 감사위 2026년 공직자 정기 재산변동사항 공개 팝업뉴스",
+      "2026-12-01"
+    ],
+    [
+      "기준금리 인상에 은행 예금금리 줄줄이 오른다 연 4대 상품 속속 등장 뉴닉",
+      "2026-12-01"
+    ],
+    [
+      "bond traders look to jobs data for clues on feds ratehike path",
+      "2026-12-01"
+    ],
+    [
+      "what a wobbling stock market means for fed rate hikes axios",
+      "2026-12-01"
+    ],
+    [
+      "the fed is all but guaranteed to hike rates in december heres the good news for investors",
+      "2026-12-01"
+    ],
+    [
+      "bond traders are betting on more fed rate hikes beyond december",
+      "2026-12-01"
+    ],
+    [
+      "treasuries fall as traders look ahead to jobs data fed meeting",
+      "2026-12-01"
+    ],
+    [
+      "정치인 거래정책 리포트 20261201",
+      "2026-12-01"
     ]
   ],
   "seen_urls": {}
