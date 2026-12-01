@@ -16,29 +16,6 @@ description: "블록체인 보안 리포트 — 사이버 보안 위협과 취�
 
 블록체인 보안 12건 분석. 주목 사건: **[Security] Mercado Bitcoin restores more trading services af**.
 
-## 전체 뉴스 요약
-
-**긴급**: [Security] Mercado Bitcoin restores more trading services after $49M hack 
-외 P0 긴급 이슈 9건이 추가 감지되었습니다. 총 12건의 뉴스 중 긴급 이슈를 중심으로 시장 움직임을 분석합니다.
-
-### 테마별 동향
-
-- **🔴 보안/해킹** (12건): security, exploit, compromised 보안 이슈 (12건) — 해킹·사기 사건이 시장 신뢰에 미칠 영향을 확인하세요.
-- **🟣 DeFi** (4건): exploit, bridge, compromised 탈중앙 금융 이슈가 부각되며 유동성 풀 리밸런싱 여부에 주목하세요.
-- **🔷 이더리움** (2건): breakthrough, compromised, anthropic 네트워크 업데이트와 L2 확장이 가격에 미칠 영향을 주시하세요.
-
-**리스크 수준 [CRITICAL]**: 시장 긴급 상황이 감지되었습니다. 포트폴리오 점검을 권고합니다.
-
-### 긴급 이슈
-
-- [Security] Mercado Bitcoin restores more trading services after $49M hack
-- [보안] Pots Money IBS 익스플로잇으로 BNB 체인에서 USDT에 571만 달러 유출
-- [보안] POTS Money 악용: 개인 키 손상
-
-### 투자자 체크포인트
-
-- 보안 사건 12건, 보안 뉴스 0건
-
 ## 핵심 요약
 
 - **보안 사고/뉴스**: 총 12건

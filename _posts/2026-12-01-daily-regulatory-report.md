@@ -29,28 +29,6 @@ image_alt: "글로벌 규제 동향 리포트 - 2026-12-01 - 규제 뉴스 요�
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 규제 긴급: 크립토하나] 美 금리 결정·고용지표 주목…디지털자산법 여야 합의 이뤄질까 - 지디넷코리아 - 10건 분석</strong><ul><li>🏦 <strong>거래소</strong>: 지분, 거래소 관련 4건</li><li>📊 <strong>매크로/금리</strong>: 디지털자산법, 지디넷코리아 주목</li><li>🔵 <strong>규제/정책</strong>: 스테이블코인, 디지털자산기본법 동향 주시</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wVTB4UDg0YzdCUDdDNnJpZHZMVnlRbGhabV9RRzBXX3VWNjl5ZmVJTHZQSTVQNGdTdGR6cTlLUUtmY0RLekpLTUFDcTBlOUtFZ2hZR3l3?oc=5">크립토하나] 美 금리 결정·고용지표 주목…디지털자산법 여야 합의 이뤄질까 - 지디넷코리아</a> <span class="p0-desc">크립토하나] 美 금리 결정·고용지표 주목…디지털자산법 여야 합의 이뤄질까. 한국은행 통화정책 관련 보도.</span></li></ul></div>
 
-## 전체 뉴스 요약
-
-**긴급**: 크립토하나] 美 금리 결정·고용지표 주목…디지털자산법 여야 합의 이뤄질까 - 지디넷코리아 
-총 10건의 뉴스 중 긴급 이슈를 중심으로 시장 움직임을 분석합니다.
-
-### 테마별 동향
-
-- **🏦 거래소** (4건): 지분, 거래소, 제한 관련 지표와 수급 흐름을 함께 확인하세요.
-- **📊 매크로/금리** (2건): 디지털자산법, 지디넷코리아, 스테이블코인 매크로 변수 (2건) — 금리·환율 방향성이 자산 배분에 핵심 변수입니다.
-- **🔵 규제/정책** (4건): 스테이블코인, 디지털자산기본법, 포인트데일리 규제 움직임 (4건) — 시장 접근성과 유동성에 직접적 영향이 예상됩니다.
-
-**리스크 수준 [MODERATE]**: 일부 주의 이벤트가 있으나, 전반적으로 안정적인 상황입니다.
-
-### 긴급 이슈
-
-- 크립토하나] 美 금리 결정·고용지표 주목…디지털자산법 여야 합의 이뤄질까 - 지디넷코리아
-
-### 투자자 체크포인트
-
-- **주요 지역**: 한국 9건, 유럽 1건
-
-
 ## 핵심 요약
 - **총 수집 건수**: 10건
 - **한국**: 9건
