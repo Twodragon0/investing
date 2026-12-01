@@ -3455,5 +3455,18 @@
     },
     "btc_price": 59706.3203125,
     "recorded_at": "2026-11-27T22:32:14Z"
+  },
+  {
+    "date": "2026-12-01",
+    "composite_score": 45.0,
+    "verdict": "혼조",
+    "confidence": "medium",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.291,
+      "VIX 변동성": 0.6513,
+      "매크로": 0.4476
+    },
+    "btc_price": 60420.19921875,
+    "recorded_at": "2026-12-01T04:29:12Z"
   }
 ]
