@@ -215,7 +215,7 @@ image_alt: "주식 시장 뉴스 종합 - 2026-11-29 - 주식 뉴스 요약 이�
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html" class="news-title" target="_blank" rel="noopener noreferrer">Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%</a>
-<p class="news-desc">A cryptocurrency tied to the Trump family-backed World Liberty Financial has lost more than half of its value over the past day.</p>
+<p class="news-desc">트럼프 가족이 지원하는 World Liberty Financial에 연결된 암호화폐는 지난 하루 동안 그 가치의 절반 이상을 잃었습니다.</p>
 <span class="source-tag" data-source-type="finance-media">CNBC Top News</span>
 </div>
 </div>
