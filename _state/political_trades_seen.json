@@ -1,29 +1,5 @@
 {
   "seen": {
-    "a15c3edda0d49a4e6e639b4d": "2026-11-01T16:14:17",
-    "67b3b0aa3d4fd3e0c273e28f": "2026-11-01T16:14:17",
-    "cc9ac43c0ccda81a02d0bc0a": "2026-11-01T16:14:17",
-    "5a6940bdc031d188c875c169": "2026-11-01T16:14:17",
-    "c5c60063047475d1a0395d1b": "2026-11-01T16:14:17",
-    "282e58acec8f63fff43acff5": "2026-11-01T16:14:17",
-    "5b95b2f871df75a5e3347686": "2026-11-01T16:14:17",
-    "a1fbecf57f23352b3d921c52": "2026-11-01T16:14:17",
-    "ba3d551df3c984e6613adf88": "2026-11-01T16:14:17",
-    "653affc3081f2518f8b8f616": "2026-11-01T16:14:17",
-    "49a3f2e4770af37148859044": "2026-11-01T16:14:17",
-    "91b7ebbbf0eaa97ccfea780a": "2026-11-01T16:14:17",
-    "8b5dfb977c99b169c4834bab": "2026-11-01T16:14:17",
-    "bad4b1b62f001245c235d431": "2026-11-01T16:14:17",
-    "04da1d623aa68612737e3810": "2026-11-01T16:14:17",
-    "cdbea72ce686ad6194767b86": "2026-11-01T16:14:17",
-    "117d533d479e24770a240a4d": "2026-11-01T16:14:17",
-    "6052659f9cccdaf505d9ed9c": "2026-11-01T16:14:17",
-    "ff4289cff2ac9db1f6944b2e": "2026-11-01T16:14:17",
-    "fbf52ae9577232015d4b4fe3": "2026-11-01T16:14:17",
-    "5c030817ed72f959c3a0b283": "2026-11-01T16:14:17",
-    "9224e6ea5ab1c2e37dcb29b1": "2026-11-01T16:14:17",
-    "2a97cec7218d4b53f1b20ac1": "2026-11-01T16:14:17",
-    "2c97e120d75503cea7563c71": "2026-11-01T16:14:17",
     "dd2e5fb32ddd4ec81915b1dc": "2026-11-02T19:42:12",
     "6b89a992f4f557628954dac8": "2026-11-02T19:42:12",
     "349f974767d66afd597d7179": "2026-11-02T19:42:12",
@@ -1198,205 +1174,59 @@
     "d3dc191396ce7edf79c05bd5": "2026-11-30T22:51:44",
     "910258d907f08eef65a31a58": "2026-11-30T22:51:44",
     "bb291afb44f96e164ec5e929": "2026-11-30T22:51:44",
-    "b1b7b3d144426013f3294790": "2026-11-30T22:51:44"
+    "b1b7b3d144426013f3294790": "2026-11-30T22:51:44",
+    "dfd6356c5d2d6cdcaea375fc": "2026-12-02T07:10:36",
+    "c0b6df323887c8fd965340a3": "2026-12-02T07:10:36",
+    "106f86c63776e074556dae80": "2026-12-02T07:10:36",
+    "8146a6d7399b8641a8c4829c": "2026-12-02T07:10:36",
+    "1e89f6cf5a962740c7e6b912": "2026-12-02T07:10:36",
+    "2fe7fd6b83020663a04553ad": "2026-12-02T07:10:36",
+    "367233907886ba70993131c2": "2026-12-02T07:10:36",
+    "13fdc1ec8e1339525e1941d3": "2026-12-02T07:10:36",
+    "28ac5bf8d8a43a8bd0868b7c": "2026-12-02T07:10:36",
+    "32abe89bf3d26190d7e9eba9": "2026-12-02T07:10:36",
+    "ff247601da073e6bbefd5116": "2026-12-02T07:10:36",
+    "6e0e58ea36840bb9c18d448b": "2026-12-02T07:10:36",
+    "4802a0eb2aa89683aedf5e3e": "2026-12-02T07:10:36",
+    "083e295caa4aa2f3c665ac99": "2026-12-02T07:10:36",
+    "b58d50cf3c0e74d90f0f46c2": "2026-12-02T07:10:36",
+    "87016da59e06e24ae3535811": "2026-12-02T07:10:36",
+    "515875a9400687276d793661": "2026-12-02T07:10:36",
+    "0c04ab9aab22b019002e9b4f": "2026-12-02T07:10:36",
+    "2c27b47e4a95c61f8a555f2a": "2026-12-02T07:10:36",
+    "dbdab5c89289fbc29c66ebf2": "2026-12-02T07:10:36",
+    "2ae3dca0cc22c1e516451ac6": "2026-12-02T07:10:36",
+    "ff8ccbd76376b77acd321e15": "2026-12-02T07:10:36",
+    "6b5efe6101e0caf77a113094": "2026-12-02T07:10:36",
+    "d3f6478c8a97946db0daf2cd": "2026-12-02T07:10:36",
+    "15484f097652b7e8713a521e": "2026-12-02T07:10:36",
+    "b24d30c9909ba61a25a6e16f": "2026-12-02T07:10:36",
+    "c5b6674494ead76e77fef0d9": "2026-12-02T07:10:36",
+    "318ced163a35b901847fd9a2": "2026-12-02T07:10:36",
+    "4900852171282817d57d6c2b": "2026-12-02T07:10:36",
+    "cc31fda632b202737dd237c4": "2026-12-02T07:10:36",
+    "cb8acd035b649174139d235a": "2026-12-02T07:10:36",
+    "60301319ec7468579d7f4c0f": "2026-12-02T07:10:36",
+    "ecf9b217293afa3d4941289c": "2026-12-02T07:10:36",
+    "483ae794c50f5e2cfa8bcc5c": "2026-12-02T07:10:36",
+    "fcf9e7ea37f117152d03cae9": "2026-12-02T07:10:36",
+    "f7e2f9c038e97ad31e2314f6": "2026-12-02T07:10:36",
+    "d95b330ca7a1daa2114b011f": "2026-12-02T07:10:36",
+    "1e5d1d7bab02dc61b5c65765": "2026-12-02T07:10:36",
+    "320ad82916fc89f7040b2b63": "2026-12-02T07:10:36",
+    "1099e324f8c81387dce7aad7": "2026-12-02T07:10:36",
+    "0f6a7e0c4725a824e9559b5c": "2026-12-02T07:10:36",
+    "b81b2051f9a6b3badcde2c17": "2026-12-02T07:10:36",
+    "edc5c710ce856520844df361": "2026-12-02T07:10:36",
+    "95e722ba5e86cafeda968fc5": "2026-12-02T07:10:36",
+    "c6805c88e245ce5fce9b5ea0": "2026-12-02T07:10:36",
+    "57514c59537d6abff836f6bd": "2026-12-02T07:10:36",
+    "14f5a6fab9f792d5cb332ff5": "2026-12-02T07:10:36",
+    "ccccee0dec8b46bd71677da8": "2026-12-02T07:10:36",
+    "25dd6854c05cddb8aa617042": "2026-12-02T07:10:36",
+    "9c6e1235c4a4852905d4cd31": "2026-12-02T07:10:36"
   },
   "titles": [
-    [
-      "form 4 heartflow inc insider trading activity stock titan",
-      "2026-05-09"
-    ],
-    [
-      "form 4 smartrent inc insider trading activity stock titan",
-      "2026-05-09"
-    ],
-    [
-      "form 4 dave busters entertainment inc insider trading activity stock titan",
-      "2026-05-09"
-    ],
-    [
-      "form 4 monolithic power systems inc insider trading activity stock titan",
-      "2026-05-09"
-    ],
-    [
-      "form 4 quantumscape corp insider trading activity stock titan",
-      "2026-05-09"
-    ],
-    [
-      "form 4 profrac holding corp insider trading activity stock titan",
-      "2026-05-09"
-    ],
-    [
-      "form 4 stoneco ltd insider trading activity stock titan",
-      "2026-05-09"
-    ],
-    [
-      "form 4 match group inc insider trading activity stock titan",
-      "2026-05-09"
-    ],
-    [
-      "form 4 century communities inc insider trading activity stock titan",
-      "2026-05-09"
-    ],
-    [
-      "form 4 stewart information services corp insider trading activity stock titan",
-      "2026-05-09"
-    ],
-    [
-      "form 4 banc of california inc insider trading activity stock titan",
-      "2026-05-09"
-    ],
-    [
-      "form 4 community west bancshares insider trading activity stock titan",
-      "2026-05-09"
-    ],
-    [
-      "trump tariff tracker may 8 2026 via passle baker botts",
-      "2026-05-09"
-    ],
-    [
-      "court moves against trump trade agenda in major ruling facebook",
-      "2026-05-09"
-    ],
-    [
-      "korean firms unlikely to gain from ruling against trump tariff the korea times",
-      "2026-05-09"
-    ],
-    [
-      "us court ruling on trumps tariffs unlikely to impact koreas chip auto exporters korea joongang daily",
-      "2026-05-09"
-    ],
-    [
-      "the federal reserve is quickly running out of reasons to cut interest rates",
-      "2026-05-09"
-    ],
-    [
-      "powells decision to stay as governor violates all norms feds stephen miran msn",
-      "2026-05-09"
-    ],
-    [
-      "정치인 거래정책 리포트 20260509",
-      "2026-05-09"
-    ],
-    [
-      "insider jeffrey kay adds shf holdings shfs series b preferred and warrants stock titan",
-      "2026-05-10"
-    ],
-    [
-      "form 4 urban edge properties insider trading activity stock titan",
-      "2026-05-10"
-    ],
-    [
-      "cfo of mp materials nyse mp sells 20000 shares in planned trade stock titan",
-      "2026-05-10"
-    ],
-    [
-      "form 4 gray media inc insider trading activity stock titan",
-      "2026-05-10"
-    ],
-    [
-      "form 4 chevron corp insider trading activity stock titan",
-      "2026-05-10"
-    ],
-    [
-      "form 4 rogers corp insider trading activity stock titan",
-      "2026-05-10"
-    ],
-    [
-      "form 4 cipher digital inc insider trading activity stock titan",
-      "2026-05-10"
-    ],
-    [
-      "ecb interest rate forecast may 2026 impact on mortgages infoerdvelt",
-      "2026-05-10"
-    ],
-    [
-      "정치인 거래정책 리포트 20260510",
-      "2026-05-10"
-    ],
-    [
-      "will fed chair pick kevin warsh kill the trump bull market 1 decision matters more than anything else 247 wall st",
-      "2026-05-11"
-    ],
-    [
-      "고물가 공포에 한은 기준금리 인상 여지매파 신현송 체제 시험대",
-      "2026-05-11"
-    ],
-    [
-      "한은 부총재 금리 인상 고민할 때기류 달라진 이유는",
-      "2026-05-11"
-    ],
-    [
-      "정치인 거래정책 리포트 20260511",
-      "2026-05-11"
-    ],
-    [
-      "form 4 txo partners lp insider trading activity stock titan",
-      "2026-05-12"
-    ],
-    [
-      "form 4 iron mountain inc insider trading activity stock titan",
-      "2026-05-12"
-    ],
-    [
-      "form 4 avista corp insider trading activity stock titan",
-      "2026-05-12"
-    ],
-    [
-      "form 4 graftech international ltd insider trading activity stock titan",
-      "2026-05-12"
-    ],
-    [
-      "form 4 host hotels resorts inc insider trading activity stock titan",
-      "2026-05-12"
-    ],
-    [
-      "form 4 stonex group inc insider trading activity stock titan",
-      "2026-05-12"
-    ],
-    [
-      "form 4 coterra energy inc insider trading activity stock titan",
-      "2026-05-12"
-    ],
-    [
-      "form 4 popular inc insider trading activity stock titan",
-      "2026-05-12"
-    ],
-    [
-      "form 4 comfort systems usa inc insider trading activity stock titan",
-      "2026-05-12"
-    ],
-    [
-      "form 4 tennant co insider trading activity stock titan",
-      "2026-05-12"
-    ],
-    [
-      "form 4 national cinemedia inc insider trading activity stock titan",
-      "2026-05-12"
-    ],
-    [
-      "form 4 cardinal infrastructure group inc insider trading activity stock titan",
-      "2026-05-12"
-    ],
-    [
-      "form 4 american well corp insider trading activity stock titan",
-      "2026-05-12"
-    ],
-    [
-      "form 4 pulse biosciences inc insider trading activity stock titan",
-      "2026-05-12"
-    ],
-    [
-      "importers weigh lawsuits as trumps 10 global tariff faces appeal supply chain dive",
-      "2026-05-12"
-    ],
-    [
-      "중동전쟁 장기화 조짐 주요국 중앙은행 금리 인상에 무게",
-      "2026-05-12"
-    ],
-    [
-      "물가 압력 또 경고한 한은금리 인상 시작될까",
-      "2026-05-12"
-    ],
     [
       "신성환 금통위원 성장물가 충돌한다면 한은 당연히 물가 방어",
       "2026-05-12"
@@ -21396,6 +21226,206 @@
     [
       "정치인 거래정책 리포트 20261201",
       "2026-12-01"
+    ],
+    [
+      "elon musk just helped nancy pelosi make 287x her congressional salary with one spacex announcement",
+      "2026-12-02"
+    ],
+    [
+      "report khanna disclosed 4787 stock trades since early 2025 most in congress baltimore sun",
+      "2026-12-02"
+    ],
+    [
+      "democratic congressman ro khannas nvidia stock trading controversy centers on 2 sales of 15000 each at most",
+      "2026-12-02"
+    ],
+    [
+      "ro khannas nvidia stock trades draw scrutiny",
+      "2026-12-02"
+    ],
+    [
+      "rep harriet hageman violated the stock act with monthslate disclosures wyofile",
+      "2026-12-02"
+    ],
+    [
+      "expert says huang faces risk of false statements when questioned about china nvidia chips wlos",
+      "2026-12-02"
+    ],
+    [
+      "ai인사이트 codex로 임원 매수 공시 2450건을 19분 만에 공개 데이터로 나만의 공시 스크리너 만들기 네이버 프리미엄콘텐츠",
+      "2026-12-02"
+    ],
+    [
+      "frmi insider proposes sale of 2389213 fermi shares quantisnow",
+      "2026-12-02"
+    ],
+    [
+      "after exercising options jessica meng sold 5000 caredx cdna shares at 80 each under a trading plan stock titan",
+      "2026-12-02"
+    ],
+    [
+      "tronox holdings trox executive engle bought 8604 shares for 193k at 224 quantisnow",
+      "2026-12-02"
+    ],
+    [
+      "baos sec form 6k filed by baosheng media group holdings limited quantisnow",
+      "2026-12-02"
+    ],
+    [
+      "newegg commerce negg director chang sold 10746 shares for 911k at an average 848 under a 10b51 plan quantisnow",
+      "2026-12-02"
+    ],
+    [
+      "after exercising options at 470 ceribell cbll cto raymond woo sold 3827 shares at 30 each stock titan",
+      "2026-12-02"
+    ],
+    [
+      "calibercos cwd director taylor bought 25000 shares for 8073 at an average 032 quantisnow",
+      "2026-12-02"
+    ],
+    [
+      "at a weighted average of 428 per share evan charles moore bought 28516 shares of teamshares tms stock titan",
+      "2026-12-02"
+    ],
+    [
+      "mexico fund mxf 10 owner saba capital management bought 40094 shares for 822k at 2051 quantisnow",
+      "2026-12-02"
+    ],
+    [
+      "across 14 trades under a preset plan director susan lior sold shares of cerebras systems cbrs stock titan",
+      "2026-12-02"
+    ],
+    [
+      "microsoft msft accounting chief jolla held 80677 shares after giving up 442 for the exercise price or taxes stock titan",
+      "2026-12-02"
+    ],
+    [
+      "two planned november sales by ceribell cbll ceo xingjuan chao totaled 3335 shares stock titan",
+      "2026-12-02"
+    ],
+    [
+      "a directors wholly owned llc bought 365575 shares of eon resources eonr in two november trades stock titan",
+      "2026-12-02"
+    ],
+    [
+      "under a trading plan hr chief tyrone graham sold 2512 shares of amalgamated financial amal on nov 27 stock titan",
+      "2026-12-02"
+    ],
+    [
+      "freeland of digi international dgii reports 633 shares delivered or withheld to pay the exercise price or tax liability stock titan",
+      "2026-12-02"
+    ],
+    [
+      "a board member bought applied digital apld shares at a weighted average of 1379 each stock titan",
+      "2026-12-02"
+    ],
+    [
+      "beta technologies clarklinked trust sells 15k shares a day on 3 dates under plan stock titan",
+      "2026-12-02"
+    ],
+    [
+      "an earlier grant yielded 2326 shares for cpi card group pmts director ravi mallela who also got 1239 new units stock titan",
+      "2026-12-02"
+    ],
+    [
+      "at 023 apiece director joseph v salvucci jr bought 70000 shares of eon resources eonr stock titan",
+      "2026-12-02"
+    ],
+    [
+      "a guide to major us sanctions imposed during trumps second term",
+      "2026-12-02"
+    ],
+    [
+      "trump the trade deficit and ai goods imports hit a record 365 billion as his pet policy ruins his hatred of free trade fortune",
+      "2026-12-02"
+    ],
+    [
+      "canada expects trump to lift sweeping tariffs under trade deal newsweek",
+      "2026-12-02"
+    ],
+    [
+      "democrats weigh trump tariff clawback but signal some will stay",
+      "2026-12-02"
+    ],
+    [
+      "law firm that beat trumps liberation day tariffs weighs suit against new proposed duties",
+      "2026-12-02"
+    ],
+    [
+      "trump auto tariffs on pace to crack 100b in charges by years end the detroit news",
+      "2026-12-02"
+    ],
+    [
+      "wont be stealing our jobs anymore trump hails tariffs says us factories booming the times of india",
+      "2026-12-02"
+    ],
+    [
+      "bargaining with a giant lessons from canadas trade fight with the united states the sais review of international affairs",
+      "2026-12-02"
+    ],
+    [
+      "trade enforcement expanding beyond cbp learn more at dec 3 webinar sandler travis rosenberg pa",
+      "2026-12-02"
+    ],
+    [
+      "executive trade powers tied to tariffs spread across agencies legis1",
+      "2026-12-02"
+    ],
+    [
+      "한은 기준금리 325로 껑충 이재명 대통령 고금리 파장 최소화 대책 강구 뉴닉",
+      "2026-12-02"
+    ],
+    [
+      "이 대통령 고금리 파장 최소화할 대책 강구한은 기준금리 325 인상 주간한국",
+      "2026-12-02"
+    ],
+    [
+      "블룸버그 한은 금리 인상은 대담한 승부수ai 거품 붕괴 경고 브릿지경제",
+      "2026-12-02"
+    ],
+    [
+      "ai 거품 터지면 한국이 주요 피해국 블룸버그 한은 금리 인상 대담한 베팅",
+      "2026-12-02"
+    ],
+    [
+      "ai 거품 터지면 한국이 직격탄블룸버그 한은 금리 인상에 던진 섬뜩한 경고 데일리25",
+      "2026-12-02"
+    ],
+    [
+      "블룸버그 한은 물가 우선 대담한 베팅ai 신뢰 무너지면 주된 피해국",
+      "2026-12-02"
+    ],
+    [
+      "블룸버그 한국은행 금리인상은 대담한 베팅 sbs biz",
+      "2026-12-02"
+    ],
+    [
+      "feds warsh is about to make a big mistake straight out of europes 2011 playbook apollos sløk warns",
+      "2026-12-02"
+    ],
+    [
+      "the fed shouldnt raise interest rates get a grip",
+      "2026-12-02"
+    ],
+    [
+      "odds fed will hike benchmark rate on dec 9 are 100 futures traders cfo dive",
+      "2026-12-02"
+    ],
+    [
+      "the fed is expected to hike rates this month should you try for a mortgage ahead of that",
+      "2026-12-02"
+    ],
+    [
+      "december rate hike by the fed would be a big mistake says apollos chief economist",
+      "2026-12-02"
+    ],
+    [
+      "apollos slok says fed risks big mistake with a december hike",
+      "2026-12-02"
+    ],
+    [
+      "정치인 거래정책 리포트 20261202",
+      "2026-12-02"
     ]
   ],
   "seen_urls": {}
