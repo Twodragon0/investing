@@ -260,7 +260,7 @@ image_alt: "주식 시장 뉴스 종합 - 2026-11-29 - 주식 뉴스 요약 이�
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html" class="news-title" target="_blank" rel="noopener noreferrer">United Fidelity Bank seized in biggest U.S. bank failure since 2024</a>
-<p class="news-desc">The Federal Deposit Insurance Corp. said First Citizens Bank would take over all deposits and assets of Evansville, Indiana-based United Fidelity.</p>
+<p class="news-desc">United Fidelity Bank는 금요일에 미국 규제 당국에 의해 폐쇄되었으며 First Citizens Bank가 대출 기관의 자산을 매입했습니다.</p>
 <span class="source-tag" data-source-type="finance-media">CNBC Top News</span>
 </div>
 </div>

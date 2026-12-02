@@ -125,7 +125,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-01 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://decrypt.co/384242/coinbase-ceo-says-bitcoin-has-probably-bottomed-as-it-heads-for-worst-month-since-2022" class="news-title" target="_blank" rel="noopener noreferrer">Coinbase CEO Says Bitcoin Has 'Probably' Bottomed as It Heads for Worst Month Since 2022</a>
-<p class="news-desc">Bitcoin is hovering near $60,000 after a 23% monthly drop, as analysts see stabilization rather than a confirmed reversal.</p>
+<p class="news-desc">비트코인은 월간 23% 하락 후 $60,000 근처를 맴돌고 있습니다. 분석가들은 확인된 반전보다는 안정화를 보고 있기 때문입니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>
@@ -137,7 +137,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-01 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">USD1 recovered its peg, but can Gate’s customers get their tokens back on time?</a>
-<p class="news-desc">Gate said customers could get their USD1 back the day after requesting it, but the lending pool behind its yield product has almost no tokens left to withdraw.</p>
+<p class="news-desc">WLFI는 폭락했고 USD1은 잠시 페그를 잃었습니다. 월요일까지 Gate의 수익률 상품 뒤에 있는 풀은 22센트를 보유했으며 익일 상환에 대한 의문은 남아 있었습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
@@ -220,7 +220,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-01 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://decrypt.co/384277/jensen-huang-affair-scandal-nvidia-board-could-lose-seats" class="news-title" target="_blank" rel="noopener noreferrer">Jensen Huang Survived His Affair Scandal. Nvidia’s Board May Not Be So Lucky</a>
-<p class="news-desc">The chipmaker is reportedly weighing changes to its board just one week after reinstating its CEO amid a scandal involving extramarital affairs and U.S. national security concerns over chip exports.</p>
+<p class="news-desc">엔비디아는 혼외정사 관련 스캔들로 인해 CEO을 복원한 지 불과 일주일 만에 이사회 변경을 검토하고 있는 것으로 알려졌습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>
@@ -232,7 +232,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-01 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://decrypt.co/384257/house-democrats-plan-bill-to-ban-president-lawmakers-and-justices-from-prediction-markets" class="news-title" target="_blank" rel="noopener noreferrer">House Democrats Plan Bill to Ban President, Lawmakers and Justices From Prediction Markets</a>
-<p class="news-desc">Reps. Jason Crow and Mike Levin's bill would also bar senior officials and federal candidates from betting on political outcomes.</p>
+<p class="news-desc">Jason Crow 의원과 Mike Levin 의원의 법안은 또한 고위 공무원과 연방 후보자가 정치적 결과에 베팅하는 것을 금지합니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>
@@ -275,7 +275,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-01 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai" class="news-title" target="_blank" rel="noopener noreferrer">Anthropic Delays Its Next AI Model’s Training, Puts Speed Limit on Self-Improving AI</a>
-<p class="news-desc">The Claude developer is postponing its next major training run until January and introducing a two-week waiting period before new frontier models can help build even more capable AI systems.</p>
+<p class="news-desc">Claude 개발자 Anthropic은 다음 주요 교육 실행을 1월로 연기하고 2주간의 대기 기간을 도입할 예정입니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>
@@ -287,7 +287,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-01 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://decrypt.co/384265/ai-system-circumvolve-beat-nation-state-internet-censorship" class="news-title" target="_blank" rel="noopener noreferrer">This AI System Automatically Finds Ways to Beat Nation-State Internet Censorship</a>
-<p class="news-desc">Called CircumVolve, the system uses AI agents to probe national internet filters and “evolve” workarounds in minutes—tested against real censors in China, Iran, Pakistan and Kazakhstan.</p>
+<p class="news-desc">CircumVolve라고 불리는 이 시스템은 AI 에이전트를 사용하여 국가 인터넷 필터를 조사하고 몇 분 안에 해결 방법을 "진화"합니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>
@@ -299,7 +299,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-01 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography" class="news-title" target="_blank" rel="noopener noreferrer">Anthropic’s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says</a>
-<p class="news-desc">Applied cryptographer Nadim Kobeissi says Anthropic’s forthcoming cryptanalysis result is real and “very significant,” but doesn’t involve RSA or threaten Bitcoin or Ethereum as they’re deployed today.</p>
+<p class="news-desc">Anthropic의 인공 지능이 암호화폐 뒤의 암호화를 Decrypt했다는 소문이 월요일 현실 확인을 받았습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>

@@ -221,7 +221,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-11-29 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">Here’s what happened in crypto today</a>
-<p class="news-desc">오늘 암호화폐 업계에서 무슨 일이 일어났는지 알고 싶으십니까? 다음은 비트코인 가격, 블록체인, 디파이, Web3 및 암호화폐 규제에 영향을 미치는 일일 동향 및 이벤트에 대한 최신 뉴스입니다.</p>
+<p class="news-desc">현재 암호화폐 업계에서 Fireblocks는 양자 안전 비트코인 컴퓨팅 비용의 95% 절감을 주장하고 있으며 뉴욕은 21세 미만의 Kalshi 스포츠 계약을 제한하고 바이낸스는 임원 해고 지연을 인정했습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
@@ -233,7 +233,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-11-29 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://cointelegraph.com/news/binance-ipo-program-regulatory-approval-yi-he?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">Binance to launch tokenized IPO program after regulatory approval: Yi He</a>
-<p class="news-desc">Binance is hiring for equity capital markets roles, including an analyst to develop tokenized equity products and assess prospective issuers.</p>
+<p class="news-desc">바이낸스 co-CEO Yi 그는 규제 기관이 승인하면 암호화폐 거래소가 기업이 체인에서 주식을 발행할 수 있도록 토큰화된 IPO 프로그램을 시작할 계획이라고 말했습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
@@ -245,7 +245,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-11-29 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://cointelegraph.com/news/bluefin-shut-down-perps-refocus-spot-trading-tokenized-rwas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">Bluefin to shut down perps, refocus on spot trading and tokenized RWAs</a>
-<p class="news-desc">Bluefin will close its perps platform on Dec. 4, exiting a shrinking Sui market where it once handled over $500 million in daily trades.</p>
+<p class="news-desc">블루핀은 12월 4일 영구 선물 거래 서비스를 종료하고 현물 거래 상품과 토큰화된 실물 자산에 다시 집중할 예정입니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
@@ -275,7 +275,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-11-29 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://cointelegraph.com/markets/bitcoin-price-below-59k-anthropic-tech-stock-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">Bitcoin price drops below $59K as Anthropic joins tech stock rebound</a>
-<p class="news-desc">Bitcoin price volatility returned at the Wall Street open as BTC/USD dropped to local lows of $58,700 while stocks and gold headed higher.</p>
+<p class="news-desc">비트코인은 금요일 월스트리트 개장 후 추수감사절 수익이 $58,700로 떨어지도록 포기하고 주식과 금에서 벗어났습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
@@ -287,7 +287,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-11-29 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://decrypt.co/384222/openai-countersuit-apple-trade-secret-theft-claims" class="news-title" target="_blank" rel="noopener noreferrer">OpenAI Turns the Tables on Apple With Its Own Trade-Secret Theft Claims</a>
-<p class="news-desc">The ChatGPT maker’s counterclaims flip the script on a dispute Apple started in July, alleging the iPhone maker took its trade secrets and pressured shared hardware suppliers to freeze it out of the AI-device race.</p>
+<p class="news-desc">OpenAI는 애플에서 상황을 뒤집어 iPhone 제조업체가 영업 비밀을 훔쳤다고 비난하는 반소를 제기했습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>
@@ -299,7 +299,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-11-29 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://decrypt.co/384174/us-air-force-hack-cloud-system-air-defense-munitions-data" class="news-title" target="_blank" rel="noopener noreferrer">Hackers Hit US Air Force Cloud System Running Air-Defense and Munitions Data</a>
-<p class="news-desc">The intrusion at Cloud One, discovered during a system upgrade, has prompted a Cyber Command damage assessment and disrupted the platform that runs air-defense radar feeds, munitions tracking and personnel data.</p>
+<p class="news-desc">해커들이 미 공군의 주력 클라우드 컴퓨팅 플랫폼인 Cloud One을 침해하여 방대한 양의 민감한 데이터를 잠재적으로 위험에 빠뜨릴 수 있습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>
