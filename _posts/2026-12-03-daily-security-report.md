@@ -16,29 +16,6 @@ image_alt: "블록체인 보안 리포트 - 2026-12-03 - 보안 뉴스 요약 �
 
 블록체인 보안 15건 분석. 주목 사건: **[Security] Frozen USD1 from Binance hack returned to exchang** / 보안 뉴스 헤드라인: 암호화폐 사기가 신뢰를 악용하는 방법과 거래소가 개입할 수 있는 곳.
 
-## 전체 뉴스 요약
-
-**긴급**: [Security] Frozen USD1 from Binance hack returned to exchange 
-외 P0 긴급 이슈 14건이 추가 감지되었습니다. 총 15건의 뉴스 중 긴급 이슈를 중심으로 시장 움직임을 분석합니다.
-
-### 테마별 동향
-
-- **🔴 보안/해킹** (15건): security, exploit, hack 보안 이슈 (15건) — 해킹·사기 사건이 시장 신뢰에 미칠 영향을 확인하세요.
-- **🏦 거래소** (5건): hack, binance, exclusive 이슈에 대한 시장 반응을 모니터링할 필요가 있습니다.
-- **🟣 DeFi** (4건): exploit, compromised, exclusive 탈중앙 금융 이슈가 부각되며 유동성 풀 리밸런싱 여부에 주목하세요.
-
-**리스크 수준 [CRITICAL]**: 시장 긴급 상황이 감지되었습니다. 포트폴리오 점검을 권고합니다.
-
-### 긴급 이슈
-
-- [Security] Frozen USD1 from Binance hack returned to exchange
-- [Security] EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack
-- [보안] 판사는 바이낸스 해킹에서 암호화폐를 반환하기 위한 6주 기한을 지지합니다
-
-### 투자자 체크포인트
-
-- 보안 사건 13건, 보안 뉴스 2건
-
 ## 핵심 요약
 
 - **보안 사고/뉴스**: 총 15건

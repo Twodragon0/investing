@@ -41,41 +41,13 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-02 - 암호화폐 뉴스 요
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 암호화폐 긴급: 캐나다, 정부 네트워크에서 의심되는 AI 기반 사이버 공격을 탐지하고 데이터 도난 확인 - 118건 분석</strong><ul><li>🟠 <strong>비트코인</strong>: 비트코인, 코인리더스 관련 47건</li><li>🏦 <strong>거래소</strong>: 행정 이슈 부각</li><li>🤖 <strong>AI/기술</strong>: 엔비디아, 의회 주목</li><li>🟣 <strong>DeFi</strong>: 증권 동향 주시</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks">캐나다, 정부 네트워크에서 의심되는 AI 기반 사이버 공격을 탐지하고 데이터 도난 확인</a> <span class="p0-desc">조사관이 AI 지원 사이버 공격으로 의심되는 피해를 평가하는 동안 캐나다 당국은 보안 취약점을 패치하기 위해 공공 서비스를 일시적으로 중단할 수 있습니다.</span></li><li><a href="https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound">판사는 바이낸스 해킹에서 암호화폐를 반환하기 위한 6주 기한을 지지합니다.</a> <span class="p0-desc">바이낸스의 변호사는 자산 반환 계약의 진행 상황을 보고했으며 수만 개의 지갑 주소가 체인에서 제공되었다고 말했습니다.</span></li><li><a href="https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound">프랑스 은행의 1억 3300만 달러 규모의 해킹이 11월 암호화폐 관련 도난 사건을 능가했습니다: PeckShield</a> <span class="p0-desc">공격자들은 Crédit Mutuel Arkéa에서 도난당한 1억 3,300만 달러를 암호화폐로 전환하여 은행이 11월 암호화폐 관련 절도를 해킹한 최대 규모를 기록했습니다.</span></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: 캐나다, 정부 네트워크에서 의심되는 AI 기반 사이버 공격을 탐지하고 데이터 도난 확인 
-외 P0 긴급 이슈 3건이 추가 감지되었습니다. 총 118건의 뉴스 중 P1 주요 이슈도 11건 확인됩니다.
-
-### 테마별 동향
-
-- **🟠 비트코인** (47건): 비트코인, 코인리더스, 앤트로픽 심리 지표가 변동 중이며, 주요 지지·저항선 근접 여부를 점검하세요.
-- **🏦 거래소** (27건): 행정, 증권 흐름이 두드러지며, 추세 전환 신호를 주시할 구간입니다.
-- **🤖 AI/기술** (18건): 엔비디아, 의회 기술 이슈 (18건) — 반도체·AI 섹터 실적 영향과 밸류에이션을 점검하세요.
-
-**리스크 수준 [CRITICAL]**: 시장 긴급 상황이 감지되었습니다. 포트폴리오 점검을 권고합니다.
-
-### 긴급 이슈
-
-- 캐나다, 정부 네트워크에서 의심되는 AI 기반 사이버 공격을 탐지하고 데이터 도난 확인
-- 판사는 바이낸스 해킹에서 암호화폐를 반환하기 위한 6주 기한을 지지합니다.
-- 프랑스 은행의 1억 3300만 달러 규모의 해킹이 11월 암호화폐 관련 도난 사건을 능가했습니다: PeckShield
-
-### 주요 이슈
-
-- 바이낸스 임원은 43억 달러의 미국 합의 후 마약 밀매와 관련된 자금을 처리했습니다. 보고서
-- Uphold는 DLT Finance를 인수하여 유럽에서 규제된 토큰화 증권으로 확장합니다.
-- OpenAI는 가치 평가를 삭감한 후 200억 달러 규모의 투자 유치에 어려움을 겪고 있습니다.
-- 외 8건
-
-### 투자자 체크포인트
-
-- **핫 키워드**: 비트코인, AI, ETF
-- **주요 출처**: Binance(35건), Decrypt(15건), CoinDesk(15건)
-- 시장 영향 가능성이 있는 거래소 공지 8건 포함
-- 프로모션성 거래소 공지 6건 제외
-
-<picture><source srcset="{{ '/assets/images/generated/news-briefing-crypto-2026-12-02.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/news-briefing-crypto-2026-12-02.png' | relative_url }}" alt="news-briefing" loading="lazy" decoding="async"></picture>
-
+- 총 **118건** 수집
+- 주요 테마: 🟠 비트코인, 🏦 거래소, 🤖 AI/기술
+- 2026-12-02 암호화폐 핵심 뉴스: 트럼프 암호화 토큰은 빨간색입니다. 민주당이 맴돌고 있다. - 폴리티코. 총 118건 분석, 핵심 테마는 비트코인, 거래소, AI/기술입니다
+- *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스
 

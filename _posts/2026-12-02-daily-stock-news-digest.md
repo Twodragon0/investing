@@ -32,45 +32,13 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-02 - 주식 뉴스 요약 이�
 <div class="stat-item"><div class="stat-value">732.20</div><div class="stat-label">KOSDAQ -0.91%</div></div>
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 주식 시장: 코스닥, 외국인, 코스피 부각 194건 분석</strong><ul><li>📈 <strong>가격/시장</strong>: 코스닥, 외국인 이슈 부각</li><li>📊 <strong>매크로/금리</strong>: 환율, 인플레이션 동향 주시</li><li>🤖 <strong>AI/기술</strong>: 엔비디아, 강세 관련 24건</li><li>🏦 <strong>거래소</strong>: IPO 동향 주시</li></ul></div>
+
 ## 전체 뉴스 요약
 
-총 194건의 뉴스에서 **가격/시장**(49건)과 **매크로/금리**(15건)이 동시에 부각되고 있습니다. 금리/경제 지표 변화가 시장 가격에 직접적인 영향을 미치는 국면입니다
-
-### 테마별 동향
-
-- **📈 가격/시장** (49건): 코스닥, 외국인, 코스피 시장 흐름이 활발하며, 주요 가격대에서의 매물 분포를 살펴보세요.
-- **📊 매크로/금리** (15건): 환율, 인플레이션, 국채 거시경제 지표 발표에 따른 시장 변동성 확대에 대비하세요.
-- **🤖 AI/기술** (24건): 엔비디아, 강세, 반도체주 기술 이슈 (24건) — 반도체·AI 섹터 실적 영향과 밸류에이션을 점검하세요.
-
-**리스크 수준 [ELEVATED]**: 주요 리스크 이벤트가 확인되었습니다. 시장 동향을 면밀히 주시하세요.
-
-### 주요 이슈
-
-- 수익 통화 기록: Fubon Financial 게시물은 2026년 3분기에 9M26 수익을 기록했습니다.
-- 탄소 포집·저장·활용·제거도 ‘감축 실적’ 인정…신규 방법론 9건 등록
-- 대형주 주도 자사주 ‘9.6조 매입’…규제 완화에 증시 반등 탄력
-- 외 19건
-
-### 투자자 체크포인트
-
-- 한국 기사 70건, 글로벌 기사 124건 수집
-- 한국 지수: KOSPI 5,348.86(+0.72%), KOSDAQ 732.20(-0.91%), USD/KRW 1,326.78(-0.04%)
-
-
-<div class="theme-distribution">
-<div class="theme-row"><span class="theme-label">📈 가격/시장</span><div class="bar-track"><div class="bar-fill-orange bar-fill" style="width:100%"></div></div><span class="theme-count">49건</span></div>
-<div class="theme-row"><span class="theme-label">📊 매크로/금리</span><div class="bar-track"><div class="bar-fill-blue bar-fill" style="width:31%"></div></div><span class="theme-count">15건</span></div>
-<div class="theme-row"><span class="theme-label">🤖 AI/기술</span><div class="bar-track"><div class="bar-fill-purple bar-fill" style="width:49%"></div></div><span class="theme-count">24건</span></div>
-<div class="theme-row"><span class="theme-label">🏦 거래소</span><div class="bar-track"><div class="bar-fill-green bar-fill" style="width:14%"></div></div><span class="theme-count">7건</span></div>
-<div class="theme-row"><span class="theme-label">🔵 규제/정책</span><div class="bar-track"><div class="bar-fill-red bar-fill" style="width:20%"></div></div><span class="theme-count">10건</span></div>
-</div>
-
-*기사는 여러 테마에 중복 집계될 수 있음*
-
-<picture><source srcset="{{ '/assets/images/generated/market-snapshot-2026-12-02.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/market-snapshot-2026-12-02.png' | relative_url }}" alt="market-snapshot" loading="lazy" decoding="async"></picture>
-
-
----
+- KOSPI 5,348.86 (+0.72%): 소폭 상승하며 안정적 흐름을 보이고 있습니다. 거래량 동반 여부가 추세 지속의 열쇠입니다.
+- KOSDAQ 732.20 (-0.91%). KOSDAQ이 KOSPI 대비 약세로, 대형주 중심의 안전 선호 흐름이 나타나고 있습니다.
+- 2026-12-02 주식 시장에서 194건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,348.86(+0.72%), KOSDAQ 732.20(-0.91%), USD/KRW 1,326.78(-0.04%).
+- *미국 재무부 채권수익률은 월스트리트 낙관론으로 상승; 유로존 채권수익률, 인플레이션 하락 데이터를 잠식 월스트리트 낙관론 속에 수익률 상승, 연준 금리 인상 기대 -- marketscreener.com.*
 
 ## 테마별 주요 뉴스
 
