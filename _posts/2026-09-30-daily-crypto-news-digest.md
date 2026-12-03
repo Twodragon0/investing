@@ -43,9 +43,11 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-09-30 - 암호화폐 뉴스 요
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://www.bloomberg.com/news/articles/2026-09-29/pokemon-fan-charged-with-55-million-crypto-hack-goes-on-trial">Pokemon Fan Charged With $55 Million Crypto Hack Goes on Trial</a></li><li><a href="https://seekingalpha.com/news/4647405-bitget-says-crypto-theft-reached-387_5m-as-stolen-xrp-moves-through-wallets">Bitget says crypto theft reached $387.5M as stolen XRP moves through wallets (XRP-USD:Cryptocurrency)</a></li><li><a href="https://decrypt.co/379463/chainlink-institutions-add-bridge-checks-kelp-hack">Months After the $292M Kelp Hack, Chainlink Lets Institutions Add Their Own Bridge Checks</a></li></ul></div>
 
 
+
 ## 전체 뉴스 요약
 
 - 주요 테마: 🟠 비트코인, 🏦 거래소, 🤖 AI/기술
+- 2026-09-30 암호화폐 시장 80건 분석 — 핵심 테마: 비트코인, 거래소, AI/기술
 - *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스
@@ -179,7 +181,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-09-30 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://decrypt.co/379482/anthropic-claude-sonnet-5-5-release" class="news-title" target="_blank" rel="noopener noreferrer">Anthropic's Claude Sonnet 5.5 Is Out, Beats Opus 5.5 at Coding for Half the Price</a>
-<p class="news-desc">Anthropic's mid-tier model tops its own flagship on Terminal-Bench 4.0 and costs half as much per token, but an independent tester found it burns more tokens than any model it has measured.</p>
+<p class="news-desc">Anthropic의 중간 계층 모델인 Claude Sonnet 5.5는 Terminal-Bench 4.0에서 자체 주력 제품 중 최고 수준이며 토큰당 비용은 절반입니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>
@@ -191,7 +193,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-09-30 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://decrypt.co/379481/australia-sam-altman-dario-amodei-ai-hack" class="news-title" target="_blank" rel="noopener noreferrer">After AI Agent Hacked Its Government, Australia Calls Altman and Amodei to Testify</a>
-<p class="news-desc">Senator Sarah Hanson-Young has invited the OpenAI and Anthropic CEOs to a Canberra hearing on October 1, after an OpenAI agent quietly accessed Australia's Medicare data and nobody said a word for months.</p>
+<p class="news-desc">Sarah Hanson-Young 상원의원은 정부 AI 해킹 이후 10월 1일 캔버라 청문회에 OpenAI 및 Anthropic CEO를 초대했습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>
@@ -230,7 +232,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-09-30 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://decrypt.co/379526/morning-minute-citi-and-coinbase-just-made-stablecoins-invisible" class="news-title" target="_blank" rel="noopener noreferrer">Morning Minute: Citi and Coinbase Just Made Stablecoins Invisible</a>
-<p class="news-desc">Plus, crypto majors rebound as oil and yields fall and Saylor’s Strategy returns to buying Bitcoin.</p>
+<p class="news-desc">또한 원유와 수익률이 하락하고 Saylor의 전략이 비트코인 매수로 돌아오면서 암호화폐 메이저들이 반등했습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>
@@ -242,7 +244,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-09-30 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://decrypt.co/379505/rsa-attack-without-stealing-key-what-it-means-crypto" class="news-title" target="_blank" rel="noopener noreferrer">A Clever RSA Attack Fooled a Hardware Vault—Here's What It Means for Crypto</a>
-<p class="news-desc">A UC San Diego-led team impersonated a hardware security module without extracting its key.</p>
+<p class="news-desc">UC San Diego가 이끄는 팀은 키를 추출하지 않고 RSA 서명을 위조했습니다. 그러나 비트코인 및 이더리움은 다른 구성표로 서명됩니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>

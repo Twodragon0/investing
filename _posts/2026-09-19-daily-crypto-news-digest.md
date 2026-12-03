@@ -43,9 +43,11 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-09-19 - 암호화폐 뉴스 요
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMisgJBVV95cUxNTVRHWEt4WWwxazJSbGJuOEtpdWNDZFM2NXdSQWlIXzdoYXF5NFM4WFprVEZSVlR4cFdrMHBWNks2dlJiZHhUWWl5elBOekliaG01ZjlLaXp0dUhzNUxFMHp4Rm1JS1ZiZjQyNVVVelFSMUhsMmxQZDF0aUJIZEtjNzlQRTV1dmhCa09sWkduaElKb0dad1ZoX01saGhxQUdEcXpSeXlibnFFWG90MGlKNlo2RlBWcFFkLWVReUJNYUlTcEVQempvc2JvRkJHWGkxRVhOTzdLNmtrS21HWlpaS3hTaVlKNmcxTkZLMzB1c3pOY1oxNGFhWG1aSlMzbWlWd0s4eEJpSUxXU19HNEJoQmp1WHBpLVBXN3R2UVcwRUpwaUl3dUdOLThrNlo0X1prU1E?oc=5">Hacker turns 25 cents into 46 billion fake Bitcoins to steal $770,000 — Symbiosis DeFi exchange bit by lack of basic bounds checking in smart contract - Tom's Hardware</a></li><li><a href="https://decrypt.co/378622/microsoft-staff-asked-if-ai-scraping-was-largest-theft-of-labor-in-human-history">Microsoft Staff Asked If AI Scraping Was 'Largest Theft of Labor in Human History'</a></li></ul></div>
 
 
+
 ## 전체 뉴스 요약
 
 - 주요 테마: 🟠 비트코인, 📈 가격/시장, 📊 매크로/금리
+- 2026-09-19 암호화폐 시장 82건 분석 — 핵심 테마: 비트코인, 가격/시장, 매크로/금리
 - *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스
@@ -183,7 +185,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-09-19 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://decrypt.co/378604/treasury-sanctions-crypto-exchange-behind-irans-bitcoin-tolls-on-hormuz-ships" class="news-title" target="_blank" rel="noopener noreferrer">Treasury Sanctions Crypto Exchange Behind Iran's Bitcoin Tolls on Hormuz Ships</a>
-<p class="news-desc">OFAC says hundreds of millions of dollars in Bitcoin moved through BitBank to the Revolutionary Guards in two months.</p>
+<p class="news-desc">OFAC는 비트코인에 수억 달러가 두 달 만에 BitBank를 통해 혁명수비대에 전달되었다고 밝혔습니다</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>
@@ -195,7 +197,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-09-19 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://cointelegraph.com/news/binance-cites-speculation-report-ecb-chief-mica-intervention?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">Binance brushes off Lagarde MiCA speculation, reaffirms Europe commitment</a>
-<p class="news-desc">Binance declined to address reports of ECB intervention in its Greek MiCA bid, saying it remains committed to securing authorization in Europe.</p>
+<p class="news-desc">바이낸스는 보고된 ECB의 그리스 MiCA 입찰 참여에 대한 "추측에 대해서는 언급하지 않을 것"이며 EU 승인을 계속 유지하겠다고 밝혔습니다</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
@@ -250,7 +252,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-09-19 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-low">LOW</span>
 <a href="https://decrypt.co/378638/cftc-crypto-rules-white-house-congress-clarity-act" class="news-title" target="_blank" rel="noopener noreferrer">CFTC Kicks Off Crypto Rulemaking, Bypassing a Stalled Congress</a>
-<p class="news-desc">The agency submitted a prerule on crypto asset transactions and markets to the White House for review, signaling it will build a derivatives framework on its own authority after the Clarity Act's collapse.</p>
+<p class="news-desc">CFTC은 의회가 Clarity에 대해 보류하는 동안 검토를 위해 암호화 자산 거래 및 시장에 대한 사전 규칙을 백악관에 제출했습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>
@@ -302,7 +304,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-09-19 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://cointelegraph.com/news/binance-expands-tradfi-push-with-247-foreign-exchange-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">Binance launches 24/7 FX perps with weekend pricing system</a>
-<p class="news-desc">Binance is joining a growing number of crypto exchanges offering around-the-clock exposure to foreign exchange markets through perpetual futures.</p>
+<p class="news-desc">바이낸스는 암호화폐 거래소가 전통적인 금융 시장으로 확장됨에 따라 USD/BRL부터 시작하여 연중무휴 외환 영구 선물을 출시합니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>

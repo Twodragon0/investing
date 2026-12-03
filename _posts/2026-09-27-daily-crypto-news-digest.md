@@ -43,9 +43,11 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-09-27 - 암호화폐 뉴스 요
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxQZUk5ZUF3d09sbkk0WFdUT29sakhOOS14UHpDMUlqQ2Z3TnJMZTh2WjFGLWU0cnhBZVFqWnoySnBmd1k2RXd4MnVxTnBOUDBLbXFpenQzR3gtek50VnJmZmVXTnVMS09yRDdJTEp5RXJCZTBTZlRraG4wWHk2U0tXUW9zTGhxWmp5VU9TVEFIONIBlAFBVV95cUxQREV5allvbnJTN2RiSjJ3clVhN2tYZWR3b05Db05NUGhnVF9jNFVWWlBjVHhLbzdPZlhYQlFaYUxSNldxcjZieWV4OW9HM25iRFBEdkhzazU5QWp0TkpmQXI1X09wR2N3NzZVaGprQ0VjZ1JpaTlvRnhlQllrVS1kU1c0VTY5eVJoVUNXdVh2UFhFZVJI?oc=5">North Korea Suspected in $351 Million Bitget Crypto Heist - SecurityWeek</a></li><li><a href="https://kr.investing.com/news/cryptocurrency-news/article-2106340">비트코인 8만 4천 달러 보합세. 금리 우려·비트겟 해킹 주시 - Investing.com 한국어</a> <span class="p0-desc">비트코인 8만 4천 달러 보합세. 금리 우려·비트겟 해킹 주시 Investing.com 한국어</span></li><li><a href="https://decrypt.co/379365/circle-tether-freeze-stablecoins-bitget-hack">Circle and Tether Freeze Stablecoins Tied to Bitget Hack—But Most Funds Slip Away</a></li></ul></div>
 
 
+
 ## 전체 뉴스 요약
 
 - 주요 테마: 🟠 비트코인, 📈 가격/시장, 🏦 거래소
+- 2026-09-27 암호화폐 시장 79건 분석 — 핵심 테마: 비트코인, 가격/시장, 거래소
 - *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스
@@ -223,7 +225,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-09-27 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://decrypt.co/379391/bitcoin-etfs-notch-seven-day-winning-streak-as-2026-flows-turn-green" class="news-title" target="_blank" rel="noopener noreferrer">Bitcoin ETFs Notch Seven-Day Winning Streak as 2026 Flows Turn Green</a>
-<p class="news-desc">Bitcoin ETFs have drawn nearly $3 billion over seven straight sessions, erasing post-Clarity Act losses and pushing 2026 flows back into positive territory.</p>
+<p class="news-desc">비트코인 ETF는 7일 연속 거의 30억 달러를 유치하여 Clarity Act 이후 손실을 없애고 2026년 자금 흐름을 다시 녹색으로 만들었습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>
@@ -235,7 +237,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-09-27 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://decrypt.co/379383/how-crypto-stopped-waiting-congress-learned-love-regulators" class="news-title" target="_blank" rel="noopener noreferrer">How Crypto Stopped Waiting for Congress and Learned to Love the Regulators</a>
-<p class="news-desc">After the Clarity Act failed in the Senate, the SEC, CFTC, and the Fed moved within days to write crypto's rules themselves. Will it be enough?</p>
+<p class="news-desc">상원에서 명확성법(Clarity Act)이 실패하자 규제 당국은 며칠 내에 암호화폐 규칙을 직접 작성했습니다. 충분할까요?</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>
@@ -247,7 +249,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-09-27 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://decrypt.co/379319/bitcoin-slows-billion-options-expiry-xrp-solana" class="news-title" target="_blank" rel="noopener noreferrer">Bitcoin Rally Slows as $15.6 Billion Options Expiry Hits—XRP and Solana Keep Climbing</a>
-<p class="news-desc">Pullback or reversal? Here's what the charts suggest for BTC.</p>
+<p class="news-desc">비트코인 랠리은 오늘 둔화되었지만 XRP 및 솔라나가 더 나은 성과를 거두면서 더 넓은 암호화폐 시장 전반의 정서는 대부분 높게 유지되었습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>

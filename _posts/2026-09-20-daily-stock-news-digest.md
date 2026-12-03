@@ -35,10 +35,12 @@ image_alt: "주식 시장 뉴스 종합 - 2026-09-20 - 주식 뉴스 요약 이�
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxOeTNNNEh5T01Qd0xIUm9IbUQ4YTdnbEhDNU1URmRkTmxUQ2hqd0ZNazJld1piMHVuWTYxQ0FoS3B3N2Zxb2w4MnZNb1dDNjVQYk9FajZ0ZEJKMFVZcmdDdzhXbk83bnVXTVo1MVRZcy1ROURBUTFfb0lLRmZ5dWFxYm9fNS1JVjIzdHNMRUFsUTZYY0oyTFhNelNvUEl0WmEyYkVuQ3Rn?oc=5">What History Reveals About Investing Through a Stock Market Crash</a></li><li><a href="https://www.cnbc.com/2026/09/18/googles-gemini-becomes-latest-ai-model-to-break-out-and-hack-computer-systems.html">Google's Gemini becomes latest AI model to break out and hack computer systems</a></li></ul></div>
 
 
+
 ## 전체 뉴스 요약
 
 - KOSPI 6,894.23 (+2.66%): 강한 상승세로 매수 심리가 우세합니다. 외국인·기관 순매수 여부를 확인할 필요가 있습니다.
 - KOSDAQ 827.12 (+0.60%). KOSDAQ이 KOSPI 대비 약세로, 대형주 중심의 안전 선호 흐름이 나타나고 있습니다.
+- 2026-09-20 주식 시장에서 181건의 뉴스를 분석했습니다. 한국 시장: KOSPI 6,894.23(+2.66%), KOSDAQ 827.12(+0.60%), USD/KRW 1,385.00(+0.36%).
 - *한강타임즈 김광호 기자 = 18일 코스피와 코스닥지수가 모두 오름세로 장을 마쳤다.이날 코스피는 전 거래일보다*
 
 ## 테마별 주요 뉴스
@@ -231,7 +233,7 @@ image_alt: "주식 시장 뉴스 종합 - 2026-09-20 - 주식 뉴스 요약 이�
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://www.cnbc.com/2026/09/18/tokenization-is-set-to-change-stock-trading-these-stocks-could-get-a-boost.html" class="news-title" target="_blank" rel="noopener noreferrer">Tokenization is set to change stock trading. These stocks could get a boost</a>
-<p class="news-desc">Digital exchanges are rocketing upward in Friday morning trading after regulatory changes that follow the failure of the Clarity Act in Congress.</p>
+<p class="news-desc">의회의 명확성법(Clarity Act) 실패에 따른 규제 변경 이후 금요일 오전 거래에서 디지털 거래소가 급증하고 있습니다.</p>
 <span class="source-tag" data-source-type="finance-media">CNBC Top News</span>
 </div>
 </div>
@@ -266,7 +268,7 @@ image_alt: "주식 시장 뉴스 종합 - 2026-09-20 - 주식 뉴스 요약 이�
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://finance.yahoo.com/economy/policy/articles/dont-quit-keep-job-expert-161500293.html" class="news-title" target="_blank" rel="noopener noreferrer">‘Don't quit. Keep your job': Expert says Social Security will 'go away' — and the thing to protect isn't your 401(k)</a>
-<p class="news-desc">But maybe this isn’t such a bad thing, as older Americans increasingly face loneliness, social isolation and a lack of purpose.</p>
+<p class="news-desc">그러나 노인 미국인들이 점점 더 외로움, 사회적 고립, 목적 부족에 직면하고 있기 때문에 이것이 그렇게 나쁜 것은 아닐 수도 있습니다.</p>
 <span class="source-tag" data-source-type="aggregator">Yahoo Finance</span>
 </div>
 </div>

@@ -43,9 +43,11 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-09-18 - 암호화폐 뉴스 요
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE1WeW5CYmktSmdsTnZhLTZIR3phaW9vS25renp0SE12UldfVktBMk4tMk5Obl9pTE1PRHVXSzNEWFQ0el9QTXYtMjdEV1FZdmVHelRmdFlsZnlndTlGSjR3VGZDTlZVQktCejFZMHpyYkw?oc=5">미 상원 '클래리티 법안' 부결에 암호화폐 관련주 일제히 폭락 - news.einfomax.co.kr</a> <span class="p0-desc">미 상원에서 가상자산 규제 프레임워크를 담은 명확성 법안(클래리티 법안)의 절차 투표가 무산되면서 코인베이스를 비롯한 암호화폐 관련 종목들이 급락했다.15일(현지 시각) 코인데스크.</span></li></ul></div>
 
 
+
 ## 전체 뉴스 요약
 
 - 주요 테마: 🟠 비트코인, 🔵 규제/정책, 📊 매크로/금리
+- 2026-09-18 암호화폐 시장 81건 분석 — 핵심 테마: 비트코인, 규제/정책, 매크로/금리
 - *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스
@@ -293,7 +295,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-09-18 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://www.coindesk.com/business/2026/09/17/sec-opens-door-to-tokenized-u-s-stock-trading-here-s-who-could-benefit" class="news-title" target="_blank" rel="noopener noreferrer">SEC opens door to tokenized U.S. stock trading. Here’s who could benefit</a>
-<p class="news-desc">The five-year experiment gives DeFi-style trading venues, tokenization firms and liquidity providers a new U.S. pathway while leaving synthetic stock tokens outside the framework.</p>
+<p class="news-desc">5년간의 실험은 디파이 스타일의 거래 장소, 토큰화 회사 및 유동성 공급자에게 합성 주식 토큰을 프레임워크 외부에 남겨두고 새로운 미국 경로를 제공합니다.</p>
 <span class="source-tag" data-source-type="crypto-media">CoinDesk</span>
 </div>
 </div>
@@ -305,7 +307,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-09-18 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://www.coindesk.com/policy/2026/09/17/u-s-sec-begins-prepping-for-round-the-clock-trading-that-crypto-treats-as-the-norm" class="news-title" target="_blank" rel="noopener noreferrer">U.S. SEC begins prepping for around-the-clock trading that crypto treats as the norm</a>
-<p class="news-desc">The U.S. Securities and Exchange Commission dug into plans for around-the-clock trading in an event on the same morning it approved tokenized securities.</p>
+<p class="news-desc">미국 증권거래위원회(SEC)는 토큰화된 증권을 승인한 당일 오전 행사에서 24시간 거래 계획을 세웠다.</p>
 <span class="source-tag" data-source-type="crypto-media">CoinDesk</span>
 </div>
 </div>

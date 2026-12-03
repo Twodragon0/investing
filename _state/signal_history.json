@@ -2776,5 +2776,718 @@
     },
     "btc_price": 82419.9921875,
     "recorded_at": "2026-10-09T19:19:44Z"
+  },
+  {
+    "date": "2026-10-13",
+    "composite_score": 57.0,
+    "verdict": "강세",
+    "confidence": "high",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.457,
+      "VIX 변동성": 0.7763,
+      "매크로": 0.4412
+    },
+    "btc_price": 82520.8671875,
+    "recorded_at": "2026-10-12T22:02:11Z",
+    "accuracy": {
+      "predicted_verdict": "강세",
+      "predicted_score": 57.0,
+      "actual_price_change_pct": 0.8116,
+      "actual_direction": "보합",
+      "correct": false,
+      "evaluated_at": "2026-10-13T20:07:29Z"
+    }
+  },
+  {
+    "date": "2026-10-14",
+    "composite_score": 56.7,
+    "verdict": "강세",
+    "confidence": "high",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.451,
+      "VIX 변동성": 0.7723,
+      "매크로": 0.4475
+    },
+    "btc_price": 83190.6015625,
+    "recorded_at": "2026-10-13T20:07:29Z",
+    "accuracy": {
+      "predicted_verdict": "강세",
+      "predicted_score": 56.7,
+      "actual_price_change_pct": -1.9457,
+      "actual_direction": "하락",
+      "correct": false,
+      "evaluated_at": "2026-10-14T18:22:37Z"
+    }
+  },
+  {
+    "date": "2026-10-15",
+    "composite_score": 46.9,
+    "verdict": "혼조",
+    "confidence": "medium",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.289,
+      "VIX 변동성": 0.7107,
+      "매크로": 0.4369
+    },
+    "btc_price": 81571.9765625,
+    "recorded_at": "2026-10-14T18:22:37Z",
+    "accuracy": {
+      "predicted_verdict": "혼조",
+      "predicted_score": 46.9,
+      "actual_price_change_pct": 0.7612,
+      "actual_direction": "보합",
+      "correct": null,
+      "evaluated_at": "2026-10-15T18:04:55Z"
+    }
+  },
+  {
+    "date": "2026-10-16",
+    "composite_score": 52.9,
+    "verdict": "혼조",
+    "confidence": "medium",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.319,
+      "VIX 변동성": 0.831,
+      "매크로": 0.452
+    },
+    "btc_price": 82192.8671875,
+    "recorded_at": "2026-10-15T18:04:55Z",
+    "accuracy": {
+      "predicted_verdict": "혼조",
+      "predicted_score": 52.9,
+      "actual_price_change_pct": -1.1422,
+      "actual_direction": "하락",
+      "correct": null,
+      "evaluated_at": "2026-10-16T17:50:52Z"
+    }
+  },
+  {
+    "date": "2026-10-17",
+    "composite_score": 40.8,
+    "verdict": "혼조",
+    "confidence": "medium",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.191,
+      "VIX 변동성": 0.654,
+      "매크로": 0.4576
+    },
+    "btc_price": 81254.09375,
+    "recorded_at": "2026-10-16T17:50:52Z"
+  },
+  {
+    "date": "2026-10-20",
+    "composite_score": 48.4,
+    "verdict": "혼조",
+    "confidence": "medium",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.253,
+      "VIX 변동성": 0.779,
+      "매크로": 0.471
+    },
+    "btc_price": 81933.6171875,
+    "recorded_at": "2026-10-19T19:42:03Z",
+    "accuracy": {
+      "predicted_verdict": "혼조",
+      "predicted_score": 48.4,
+      "actual_price_change_pct": 0.7127,
+      "actual_direction": "보합",
+      "correct": null,
+      "evaluated_at": "2026-10-20T18:23:19Z"
+    }
+  },
+  {
+    "date": "2026-10-21",
+    "composite_score": 50.8,
+    "verdict": "혼조",
+    "confidence": "medium",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.283,
+      "VIX 변동성": 0.804,
+      "매크로": 0.4772
+    },
+    "btc_price": 82517.5703125,
+    "recorded_at": "2026-10-20T18:23:19Z",
+    "accuracy": {
+      "predicted_verdict": "혼조",
+      "predicted_score": 50.8,
+      "actual_price_change_pct": 2.6743,
+      "actual_direction": "상승",
+      "correct": null,
+      "evaluated_at": "2026-10-21T18:27:40Z"
+    }
+  },
+  {
+    "date": "2026-10-22",
+    "composite_score": 56.9,
+    "verdict": "혼조",
+    "confidence": "medium",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.32,
+      "VIX 변동성": 0.83,
+      "매크로": 0.6672
+    },
+    "btc_price": 84724.3125,
+    "recorded_at": "2026-10-21T18:27:40Z",
+    "accuracy": {
+      "predicted_verdict": "혼조",
+      "predicted_score": 56.9,
+      "actual_price_change_pct": -4.2353,
+      "actual_direction": "하락",
+      "correct": null,
+      "evaluated_at": "2026-10-22T18:23:20Z"
+    }
+  },
+  {
+    "date": "2026-10-23",
+    "composite_score": 40.1,
+    "verdict": "혼조",
+    "confidence": "medium",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.188,
+      "VIX 변동성": 0.6313,
+      "매크로": 0.4741
+    },
+    "btc_price": 81136.0078125,
+    "recorded_at": "2026-10-22T18:23:20Z",
+    "accuracy": {
+      "predicted_verdict": "혼조",
+      "predicted_score": 40.1,
+      "actual_price_change_pct": 0.3421,
+      "actual_direction": "보합",
+      "correct": null,
+      "evaluated_at": "2026-10-23T18:09:09Z"
+    }
+  },
+  {
+    "date": "2026-10-24",
+    "composite_score": 40.1,
+    "verdict": "혼조",
+    "confidence": "medium",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.202,
+      "VIX 변동성": 0.6157,
+      "매크로": 0.469
+    },
+    "btc_price": 81413.609375,
+    "recorded_at": "2026-10-23T18:09:09Z"
+  },
+  {
+    "date": "2026-10-27",
+    "composite_score": 49.4,
+    "verdict": "혼조",
+    "confidence": "medium",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.272,
+      "VIX 변동성": 0.771,
+      "매크로": 0.4948
+    },
+    "btc_price": 79905.8828125,
+    "recorded_at": "2026-10-26T19:47:05Z",
+    "accuracy": {
+      "predicted_verdict": "혼조",
+      "predicted_score": 49.4,
+      "actual_price_change_pct": 0.7908,
+      "actual_direction": "보합",
+      "correct": null,
+      "evaluated_at": "2026-10-27T19:16:31Z"
+    }
+  },
+  {
+    "date": "2026-10-28",
+    "composite_score": 52.4,
+    "verdict": "혼조",
+    "confidence": "medium",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.324,
+      "VIX 변동성": 0.795,
+      "매크로": 0.4824
+    },
+    "btc_price": 80537.8125,
+    "recorded_at": "2026-10-27T19:16:31Z",
+    "accuracy": {
+      "predicted_verdict": "혼조",
+      "predicted_score": 52.4,
+      "actual_price_change_pct": 0.6609,
+      "actual_direction": "보합",
+      "correct": null,
+      "evaluated_at": "2026-10-28T19:25:29Z"
+    }
+  },
+  {
+    "date": "2026-10-29",
+    "composite_score": 54.4,
+    "verdict": "혼조",
+    "confidence": "medium",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.351,
+      "VIX 변동성": 0.8143,
+      "매크로": 0.486
+    },
+    "btc_price": 81070.109375,
+    "recorded_at": "2026-10-28T19:25:29Z",
+    "accuracy": {
+      "predicted_verdict": "혼조",
+      "predicted_score": 54.4,
+      "actual_price_change_pct": -0.3812,
+      "actual_direction": "보합",
+      "correct": null,
+      "evaluated_at": "2026-10-29T19:27:13Z"
+    }
+  },
+  {
+    "date": "2026-10-30",
+    "composite_score": 54.2,
+    "verdict": "혼조",
+    "confidence": "medium",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.34,
+      "VIX 변동성": 0.822,
+      "매크로": 0.4888
+    },
+    "btc_price": 80761.109375,
+    "recorded_at": "2026-10-29T19:27:13Z",
+    "accuracy": {
+      "predicted_verdict": "혼조",
+      "predicted_score": 54.2,
+      "actual_price_change_pct": -5.5077,
+      "actual_direction": "하락",
+      "correct": null,
+      "evaluated_at": "2026-10-30T19:03:09Z"
+    }
+  },
+  {
+    "date": "2026-10-31",
+    "composite_score": 38.2,
+    "verdict": "약세",
+    "confidence": "high",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.224,
+      "VIX 변동성": 0.529,
+      "매크로": 0.4811
+    },
+    "btc_price": 76313.0,
+    "recorded_at": "2026-10-30T19:03:09Z"
+  },
+  {
+    "date": "2026-11-03",
+    "composite_score": 40.3,
+    "verdict": "약세",
+    "confidence": "high",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.227,
+      "VIX 변동성": 0.5783,
+      "매크로": 0.4905
+    },
+    "btc_price": 76658.9609375,
+    "recorded_at": "2026-11-02T22:38:04Z",
+    "accuracy": {
+      "predicted_verdict": "약세",
+      "predicted_score": 40.3,
+      "actual_price_change_pct": 1.3499,
+      "actual_direction": "상승",
+      "correct": false,
+      "evaluated_at": "2026-11-03T20:34:58Z"
+    }
+  },
+  {
+    "date": "2026-11-04",
+    "composite_score": 42.6,
+    "verdict": "혼조",
+    "confidence": "medium",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.189,
+      "VIX 변동성": 0.69,
+      "매크로": 0.489
+    },
+    "btc_price": 77693.796875,
+    "recorded_at": "2026-11-03T20:34:58Z",
+    "accuracy": {
+      "predicted_verdict": "혼조",
+      "predicted_score": 42.6,
+      "actual_price_change_pct": 3.1456,
+      "actual_direction": "상승",
+      "correct": null,
+      "evaluated_at": "2026-11-04T20:41:53Z"
+    }
+  },
+  {
+    "date": "2026-11-05",
+    "composite_score": 51.7,
+    "verdict": "혼조",
+    "confidence": "medium",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.279,
+      "VIX 변동성": 0.824,
+      "매크로": 0.4997
+    },
+    "btc_price": 80137.71875,
+    "recorded_at": "2026-11-04T20:41:53Z",
+    "accuracy": {
+      "predicted_verdict": "혼조",
+      "predicted_score": 51.7,
+      "actual_price_change_pct": -5.096,
+      "actual_direction": "하락",
+      "correct": null,
+      "evaluated_at": "2026-11-06T02:01:24Z"
+    }
+  },
+  {
+    "date": "2026-11-06",
+    "composite_score": 30.6,
+    "verdict": "약세",
+    "confidence": "high",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.199,
+      "VIX 변동성": 0.344,
+      "매크로": 0.4994
+    },
+    "btc_price": 76053.8984375,
+    "recorded_at": "2026-11-06T02:01:24Z",
+    "accuracy": {
+      "predicted_verdict": "약세",
+      "predicted_score": 30.6,
+      "actual_price_change_pct": -0.1863,
+      "actual_direction": "보합",
+      "correct": false,
+      "evaluated_at": "2026-11-07T01:42:12Z"
+    }
+  },
+  {
+    "date": "2026-11-07",
+    "composite_score": 38.3,
+    "verdict": "약세",
+    "confidence": "high",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.221,
+      "VIX 변동성": 0.5287,
+      "매크로": 0.4987
+    },
+    "btc_price": 75912.21875,
+    "recorded_at": "2026-11-07T01:42:12Z"
+  },
+  {
+    "date": "2026-11-10",
+    "composite_score": 49.8,
+    "verdict": "혼조",
+    "confidence": "medium",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.317,
+      "VIX 변동성": 0.7193,
+      "매크로": 0.5053
+    },
+    "btc_price": 75145.1015625,
+    "recorded_at": "2026-11-09T23:18:32Z",
+    "accuracy": {
+      "predicted_verdict": "혼조",
+      "predicted_score": 49.8,
+      "actual_price_change_pct": -2.057,
+      "actual_direction": "하락",
+      "correct": null,
+      "evaluated_at": "2026-11-10T20:44:12Z"
+    }
+  },
+  {
+    "date": "2026-11-11",
+    "composite_score": 50.5,
+    "verdict": "혼조",
+    "confidence": "medium",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.333,
+      "VIX 변동성": 0.7247,
+      "매크로": 0.4959
+    },
+    "btc_price": 73599.34375,
+    "recorded_at": "2026-11-10T20:44:12Z",
+    "accuracy": {
+      "predicted_verdict": "혼조",
+      "predicted_score": 50.5,
+      "actual_price_change_pct": 1.3517,
+      "actual_direction": "상승",
+      "correct": null,
+      "evaluated_at": "2026-11-11T21:06:25Z"
+    }
+  },
+  {
+    "date": "2026-11-12",
+    "composite_score": 54.7,
+    "verdict": "혼조",
+    "confidence": "medium",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.372,
+      "VIX 변동성": 0.7987,
+      "매크로": 0.4814
+    },
+    "btc_price": 74594.15625,
+    "recorded_at": "2026-11-11T21:06:25Z",
+    "accuracy": {
+      "predicted_verdict": "혼조",
+      "predicted_score": 54.7,
+      "actual_price_change_pct": -4.1687,
+      "actual_direction": "하락",
+      "correct": null,
+      "evaluated_at": "2026-11-12T21:20:55Z"
+    }
+  },
+  {
+    "date": "2026-11-13",
+    "composite_score": 50.5,
+    "verdict": "혼조",
+    "confidence": "medium",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.4,
+      "VIX 변동성": 0.658,
+      "매크로": 0.4604
+    },
+    "btc_price": 71484.5390625,
+    "recorded_at": "2026-11-12T21:20:55Z",
+    "accuracy": {
+      "predicted_verdict": "혼조",
+      "predicted_score": 50.5,
+      "actual_price_change_pct": -3.6451,
+      "actual_direction": "하락",
+      "correct": null,
+      "evaluated_at": "2026-11-13T20:47:36Z"
+    }
+  },
+  {
+    "date": "2026-11-14",
+    "composite_score": 49.1,
+    "verdict": "혼조",
+    "confidence": "medium",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.383,
+      "VIX 변동성": 0.6443,
+      "매크로": 0.4565
+    },
+    "btc_price": 68878.8828125,
+    "recorded_at": "2026-11-13T20:47:36Z"
+  },
+  {
+    "date": "2026-11-17",
+    "composite_score": 40.7,
+    "verdict": "약세",
+    "confidence": "high",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.31,
+      "VIX 변동성": 0.5197,
+      "매크로": 0.4252
+    },
+    "btc_price": 65238.359375,
+    "recorded_at": "2026-11-16T23:15:34Z",
+    "accuracy": {
+      "predicted_verdict": "약세",
+      "predicted_score": 40.7,
+      "actual_price_change_pct": -1.6349,
+      "actual_direction": "하락",
+      "correct": true,
+      "evaluated_at": "2026-11-17T22:04:26Z"
+    }
+  },
+  {
+    "date": "2026-11-18",
+    "composite_score": 35.1,
+    "verdict": "약세",
+    "confidence": "high",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.252,
+      "VIX 변동성": 0.4347,
+      "매크로": 0.4307
+    },
+    "btc_price": 64171.80859375,
+    "recorded_at": "2026-11-17T22:04:26Z",
+    "accuracy": {
+      "predicted_verdict": "약세",
+      "predicted_score": 35.1,
+      "actual_price_change_pct": -2.9634,
+      "actual_direction": "하락",
+      "correct": true,
+      "evaluated_at": "2026-11-18T21:44:02Z"
+    }
+  },
+  {
+    "date": "2026-11-19",
+    "composite_score": 39.5,
+    "verdict": "약세",
+    "confidence": "high",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.246,
+      "VIX 변동성": 0.5647,
+      "매크로": 0.4298
+    },
+    "btc_price": 62270.140625,
+    "recorded_at": "2026-11-18T21:44:02Z",
+    "accuracy": {
+      "predicted_verdict": "약세",
+      "predicted_score": 39.5,
+      "actual_price_change_pct": -1.3129,
+      "actual_direction": "하락",
+      "correct": true,
+      "evaluated_at": "2026-11-19T22:00:58Z"
+    }
+  },
+  {
+    "date": "2026-11-20",
+    "composite_score": 28.6,
+    "verdict": "약세",
+    "confidence": "high",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.187,
+      "VIX 변동성": 0.3353,
+      "매크로": 0.4327
+    },
+    "btc_price": 61452.62109375,
+    "recorded_at": "2026-11-19T22:00:58Z",
+    "accuracy": {
+      "predicted_verdict": "약세",
+      "predicted_score": 28.6,
+      "actual_price_change_pct": -3.642,
+      "actual_direction": "하락",
+      "correct": true,
+      "evaluated_at": "2026-11-20T21:42:44Z"
+    }
+  },
+  {
+    "date": "2026-11-21",
+    "composite_score": 15.5,
+    "verdict": "약세",
+    "confidence": "high",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.097,
+      "VIX 변동성": 0.087,
+      "매크로": 0.4383
+    },
+    "btc_price": 59214.5390625,
+    "recorded_at": "2026-11-20T21:42:44Z"
+  },
+  {
+    "date": "2026-11-24",
+    "composite_score": 34.0,
+    "verdict": "약세",
+    "confidence": "high",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.17,
+      "VIX 변동성": 0.496,
+      "매크로": 0.4525
+    },
+    "btc_price": 61426.8203125,
+    "recorded_at": "2026-11-24T01:30:51Z",
+    "accuracy": {
+      "predicted_verdict": "약세",
+      "predicted_score": 34.0,
+      "actual_price_change_pct": -2.3861,
+      "actual_direction": "하락",
+      "correct": true,
+      "evaluated_at": "2026-11-24T23:25:17Z"
+    }
+  },
+  {
+    "date": "2026-11-25",
+    "composite_score": 34.6,
+    "verdict": "약세",
+    "confidence": "high",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.174,
+      "VIX 변동성": 0.5047,
+      "매크로": 0.4592
+    },
+    "btc_price": 59961.12890625,
+    "recorded_at": "2026-11-24T23:25:17Z",
+    "accuracy": {
+      "predicted_verdict": "약세",
+      "predicted_score": 34.6,
+      "actual_price_change_pct": 0.0917,
+      "actual_direction": "보합",
+      "correct": false,
+      "evaluated_at": "2026-11-25T22:59:32Z"
+    }
+  },
+  {
+    "date": "2026-11-26",
+    "composite_score": 27.7,
+    "verdict": "약세",
+    "confidence": "high",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.152,
+      "VIX 변동성": 0.3403,
+      "매크로": 0.4635
+    },
+    "btc_price": 60016.12109375,
+    "recorded_at": "2026-11-25T22:59:32Z",
+    "accuracy": {
+      "predicted_verdict": "약세",
+      "predicted_score": 27.7,
+      "actual_price_change_pct": 0.9436,
+      "actual_direction": "보합",
+      "correct": false,
+      "evaluated_at": "2026-11-26T22:51:38Z"
+    }
+  },
+  {
+    "date": "2026-11-27",
+    "composite_score": 33.0,
+    "verdict": "약세",
+    "confidence": "high",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.15,
+      "VIX 변동성": 0.49,
+      "매크로": 0.4624
+    },
+    "btc_price": 60582.44140625,
+    "recorded_at": "2026-11-26T22:51:38Z",
+    "accuracy": {
+      "predicted_verdict": "약세",
+      "predicted_score": 33.0,
+      "actual_price_change_pct": -1.4462,
+      "actual_direction": "하락",
+      "correct": true,
+      "evaluated_at": "2026-11-27T22:32:14Z"
+    }
+  },
+  {
+    "date": "2026-11-28",
+    "composite_score": 41.3,
+    "verdict": "약세",
+    "confidence": "high",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.249,
+      "VIX 변동성": 0.5897,
+      "매크로": 0.4681
+    },
+    "btc_price": 59706.3203125,
+    "recorded_at": "2026-11-27T22:32:14Z"
+  },
+  {
+    "date": "2026-12-01",
+    "composite_score": 45.0,
+    "verdict": "혼조",
+    "confidence": "medium",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.291,
+      "VIX 변동성": 0.6513,
+      "매크로": 0.4476
+    },
+    "btc_price": 60420.19921875,
+    "recorded_at": "2026-12-01T04:29:12Z",
+    "accuracy": {
+      "predicted_verdict": "혼조",
+      "predicted_score": 45.0,
+      "actual_price_change_pct": -0.5885,
+      "actual_direction": "보합",
+      "correct": null,
+      "evaluated_at": "2026-12-02T12:18:32Z"
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "composite_score": 45.1,
+    "verdict": "혼조",
+    "confidence": "medium",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.308,
+      "VIX 변동성": 0.6323,
+      "매크로": 0.4433
+    },
+    "btc_price": 60064.62109375,
+    "recorded_at": "2026-12-02T12:18:32Z"
   }
 ]

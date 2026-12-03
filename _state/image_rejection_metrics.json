@@ -3,8 +3,8 @@
   "families": {
     "bad_image": {
       "buckets": {
-        "ext:gif": 2707,
-        "default-image": 1993,
+        "ext:gif": 2712,
+        "default-image": 2190,
         "ext:ico": 196,
         "placeholder": 561,
         "ext:svg": 164,
@@ -19,5 +19,5 @@
     }
   },
   "since": "2026-04-23T08:54:23",
-  "last_seen": "2026-10-12T01:32:36"
+  "last_seen": "2026-12-02T22:35:40"
 }

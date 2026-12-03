@@ -35,10 +35,13 @@ image_alt: "주식 시장 뉴스 종합 - 2026-10-04 - 주식 뉴스 요약 이�
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://www.marketwatch.com/story/the-no-1-mistake-beginners-make-with-travel-cards-according-to-the-points-guy-3502e859?mod=mw_rss_topstories">The No. 1 mistake beginners make with travel cards, according to The Points Guy</a></li><li><a href="https://www.cnbc.com/2026/10/03/flydubai-co-pilot-attacked-pilot-with-axe-uae-says.html">FlyDubai plane attack by co-pilot was an attempted 'terrorist' act, UAE says</a></li><li><a href="https://www.hankyung.com/article/2026100319347">은행·저축은행·캐피탈까지 뚫리자…금융당국, CEO 긴급 소집</a></li></ul></div>
 
 
+
 ## 전체 뉴스 요약
 
 - KOSPI 7,003.74 (+0.46%): 소폭 상승하며 안정적 흐름을 보이고 있습니다. 거래량 동반 여부가 추세 지속의 열쇠입니다.
 - KOSDAQ 893.29 (-0.11%).
+- 2026-10-04 주식 시장에서 144건의 뉴스를 분석했습니다. 한국 시장: KOSPI 7,003.74(+0.46%), KOSDAQ 893.29(-0.11%), USD/KRW 1,342.51(-1.30%).
+- KOSPI 7,003.74 (+0.46%): 소폭 상승하며 안정적 흐름을 보이고 있습니다. 거래량 동반 여부가 추세 지속의 열쇠입니다. KOSDAQ 893.29 (-0.11%).
 
 ## 테마별 주요 뉴스
 
@@ -51,7 +54,7 @@ image_alt: "주식 시장 뉴스 종합 - 2026-10-04 - 주식 뉴스 요약 이�
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE5veDJod01jU2lCbUx5ZUxDbzFGanNpN1B5QTFDZ1hXYkpGNUJwTW5YbDdabnJnNVprMElhcEdCeElMM1JSaE1JazIzSmFvS24zdl9HTUoyLVZHc0tJ?oc=5" class="news-title" target="_blank" rel="noopener noreferrer">마감시황] 코스피, 기관 순매수에 7000선 회복…코스닥은 숨 고르기 - 뉴스핌</a>
-<p class="news-desc">[마감시황] 코스피, 기관 순매수에 7000선 회복…코스닥은 숨 고르기 뉴스핌</p>
+<p class="news-desc">[서울=뉴스핌] 김가희 기자 = 2일 코스피가 기관 순매수에 힘입어 7000선을 회복했다. 반면 코스닥은 전날 4% 넘게 급등한 이후 소폭 하락하며 숨 고르기에 들어갔다.한국거래소에 따르면 이날 코스피는 전 거래일보다 32.39포인트(0.46%) 오른 7003.74에</p>
 <span class="source-tag" data-source-type="aggregator">Google News Stocks KR</span>
 </div>
 </div>
@@ -204,7 +207,7 @@ image_alt: "주식 시장 뉴스 종합 - 2026-10-04 - 주식 뉴스 요약 이�
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://www.cnbc.com/2026/10/03/novig-credits-sydney-sweeney-backed-campaign-for-platforms-surge-in-growth.html" class="news-title" target="_blank" rel="noopener noreferrer">Novig credits Sydney Sweeney-backed campaign for platform’s surge in growth</a>
-<p class="news-desc">Novig's "Just Sports" campaign drew backlash from some female athletes but also brought in a rush of trading volume.</p>
+<p class="news-desc">Novig의 "Just Sports" 캠페인은 일부 여성 운동선수들의 반발을 불러일으켰지만 동시에 거래량이 급증했습니다.</p>
 <span class="source-tag" data-source-type="finance-media">CNBC Top News</span>
 </div>
 </div>
@@ -260,7 +263,7 @@ image_alt: "주식 시장 뉴스 종합 - 2026-10-04 - 주식 뉴스 요약 이�
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://www.cnbc.com/2026/10/03/us-vistra-loan-nuclear-power.html" class="news-title" target="_blank" rel="noopener noreferrer">U.S. to lend $4.2 billion to Vistra to boost nuclear power output, source says</a>
-<p class="news-desc">U.S. Energy Secretary Chris Wright will announce the loan on Monday at Vistra's nuclear plant along Lake Erie in Ohio, a source told Reuters.</p>
+<p class="news-desc">한 소식통은 Reuters 통신에 크리스 라이트 미국 에너지 장관이 월요일 오하이오주 이리호에 있는 비스트라 원자력 발전소에서 대출금을 발표할 것이라고 전했다.</p>
 <span class="source-tag" data-source-type="finance-media">CNBC Top News</span>
 </div>
 </div>
