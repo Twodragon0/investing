@@ -35,10 +35,12 @@ image_alt: "주식 시장 뉴스 종합 - 2026-09-21 - 주식 뉴스 요약 이�
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxQU2VmYlNVVmp1eUdtNi1JNG5CNTQxU2NQZFRoQzdGV2ZSLUZJNXZIMC0wRFBOVEtNaURjY0k1cnIwRDA5QmZLNHBoMTBlV241VHd4SzlDSEdxV0RxNWgwMU91ZC1ZVFVZTlpDRWlxTFdOZjNTcG0tLW9oczZ0WTBIVU5zVVRJR3ZxalZDUnNkYVRrdGVobDJUUzdoYjFUX00?oc=5">If a Stock Market Crash Is Coming, History Says This Is the Smartest Move You Can Make.</a></li><li><a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVGY1aC1rSkl1SjIwTkRNWjBfcTlPRjltcjdudkd6d0JDWHVuNkFPNy0zbUJIeWhocGRMcTFodEtndXNiZmVPYXFrZU9qSmltRGExNE9TV3dXbHRrVlB3V0lHYWJHb29TeXBscVBxNVdpOVZrQzVjUWdaREtMRUozM29IbUJ5THYxZHFOY2JHdUxwZC10R0ZONWNucVZCOVdNcnFGNTYyOEppLXNEOHlfQTN3Ym1Gb1B4SGlSdmFSRVdFNEwxRWs5a1cwaUs2LWkw?oc=5">The 11 S&P 500 Sectors Are Fading Quickly. Protect Yourself Against a Stock Market Crash Now.</a></li><li><a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTHc2YlptSXlySkpublJrRVZzcXh1b1ZyYXVCZW1seDZKdGdRVmpqSEgtVjFKS2s5MjUzZi1uNlhjTWtHaU5qQldoc2dMUDdVYThkQk1YZjZFUXJGZFN0QU5pWlQ2dWFKSnJOUF92bTJzR0p3d3dFNEdMakpuUFRHLVBRd01qWElKNHBBa0hNb3FWLW5tb2htcUl6eXltTjdtay1iTFA1T2g?oc=5">Are global stock markets heading for a crash?</a></li></ul></div>
 
 
+
 ## 전체 뉴스 요약
 
 - KOSPI 6,894.23 (+2.66%): 강한 상승세로 매수 심리가 우세합니다. 외국인·기관 순매수 여부를 확인할 필요가 있습니다.
 - KOSDAQ 827.12 (+0.60%). KOSDAQ이 KOSPI 대비 약세로, 대형주 중심의 안전 선호 흐름이 나타나고 있습니다.
+- 2026-09-21 주식 시장에서 140건의 뉴스를 분석했습니다. 한국 시장: KOSPI 6,894.23(+2.66%), KOSDAQ 827.12(+0.60%), USD/KRW 1,385.95(+0.42%).
 - *Wall Street is holding steady as it waits to hear from the Federal Reserve*
 
 ## 테마별 주요 뉴스
@@ -257,7 +259,7 @@ image_alt: "주식 시장 뉴스 종합 - 2026-09-21 - 주식 뉴스 요약 이�
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://www.cnbc.com/2026/09/20/tariffs-fuel-prices-and-interest-rates-squeeze-us-companies.html" class="news-title" target="_blank" rel="noopener noreferrer">‘It's awful’: How tariffs, soaring fuel costs and higher interest rates are squeezing American companies</a>
-<p class="news-desc">Tariffs, fuel prices and interest rates are squeezing American companies, particularly manufacturers, auto suppliers, retailers and transportation businesses.</p>
+<p class="news-desc">관세, 연료 가격, 이자율이 미국 기업, 특히 제조업체, 자동차 공급업체, 소매업체 및 운송업체를 압박하고 있습니다.</p>
 <span class="source-tag" data-source-type="finance-media">CNBC Top News</span>
 </div>
 </div>
@@ -269,7 +271,7 @@ image_alt: "주식 시장 뉴스 종합 - 2026-09-21 - 주식 뉴스 요약 이�
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://www.cnbc.com/2026/09/20/bessent-he-lifeng-trump-xi-summit.html" class="news-title" target="_blank" rel="noopener noreferrer">Bessent meets China Vice Premier He Lifeng ahead of Trump-Xi summit</a>
-<p class="news-desc">Scott Bessent and China’s He Lifeng are holding talks on trade, AI and critical minerals ahead of Trump and Xi’s Sept. 24 summit.</p>
+<p class="news-desc">스캇 재무장관 베센트은 9월 24일 트럼프-시진핑 정상회담을 앞두고 허리펑 중국 부총리와의 회담이 "성공적"이었다고 말했습니다.</p>
 <span class="source-tag" data-source-type="finance-media">CNBC Top News</span>
 </div>
 </div>
@@ -281,7 +283,7 @@ image_alt: "주식 시장 뉴스 종합 - 2026-09-21 - 주식 뉴스 요약 이�
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://www.cnbc.com/2026/09/20/nvidia-ceo-jensen-huang-emerges-as-trumps-top-ally-in-ai-debate.html" class="news-title" target="_blank" rel="noopener noreferrer">Nvidia CEO Jensen Huang emerges as Trump's top ally in AI safety debate</a>
-<p class="news-desc">Jensen Huang's position as the leader of the world's most valuable company, has earned him Trump's ear on the most important topics in AI.</p>
+<p class="news-desc">젠슨 황은 세계에서 가장 가치 있는 회사의 리더로서의 지위로 인해 AI의 가장 중요한 주제에 대해 트럼프의 귀를 기울였습니다.</p>
 <span class="source-tag" data-source-type="finance-media">CNBC Top News</span>
 </div>
 </div>
