@@ -1,0 +1,53 @@
+---
+layout: post
+title: "블록체인 보안 리포트 - 2026-11-30"
+date: 2026-11-30 08:02:10 +0900
+categories: [security-alerts]
+tags: ["security", "hack", "blockchain", "daily-digest"]
+keywords: "security, hack, blockchain, daily-digest"
+source: "consolidated"
+lang: "ko"
+image: "/assets/images/generated/og-daily-security-report-2026-11-30.png"
+permalink: "/security-alerts/2026/11/30/daily-security-report/"
+description: "보안 알림: 블록체인 보안 리포트. 주요 보안 사고와 시장 신뢰에 미칠 영향을 분석합니다 - Investing Dragon 자동 수집 분석 리포트."
+excerpt: "보안 알림: 블록체인 보안 리포트. 주요 보안 사고와 시장 신뢰에 미칠 영향을 분석합니다 - Investing Dragon 자동 수집 분석 리포트."
+image_alt: "블록체인 보안 리포트 - 2026-11-30 - 보안 뉴스 요약 이미지"
+---
+
+블록체인 보안 9건 분석. 주목 사건: **[Security] Pots Money IBS exploit drains $5.71M in USDT on B**.
+
+## 핵심 요약
+
+- **보안 사고/뉴스**: 총 9건
+- **보안 사건**: 9건
+- **총 피해 규모 (추정)**: $22,430,619
+
+## 보안 사고 현황
+
+| 심각도 / 프로젝트 | 피해 규모 | 공격 유형 |
+| --- | --- | --- |
+| 🟠 HIGH [Pots Money IBS exploit drains $5.71M in USDT on BNB Chain](https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss_tag_hacks&utm_campaign=rss_partner_inbound) | N/A | N/A |
+| 🟠 HIGH [POTS Money exploit: Private Key Compromised](https://defillama.com/hacks#POTS%20Money) | $5,724,519 | Private Key Compromised |
+| 🟠 HIGH [Atoshi Bridge exploit: Deployer Key Compromised](https://defillama.com/hacks#Atoshi%20Bridge) | $60,300 | Deployer Key Compromised |
+| 🟠 HIGH [SVT exploit: Swap Logic Flaw](https://defillama.com/hacks#SVT) | $56,800 | Swap Logic Flaw |
+| 🟠 HIGH [Bullpen exploit: Unknown](https://defillama.com/hacks#Bullpen) | $2,570,000 | Unknown |
+| 🟠 HIGH [Biswap V3 exploit: Incorrect Share Accounting](https://defillama.com/hacks#Biswap%20V3) | $51,000 | Incorrect Share Accounting |
+| 🟠 HIGH [Endurance Bridge exploit: Unbacked Cross-Chain Mint](https://defillama.com/hacks#Endurance%20Bridge) | $1,040,000 | Unbacked Cross-Chain Mint |
+| 🟠 HIGH [CyberConnect exploit: Private Key Compromised](https://defillama.com/hacks#CyberConnect) | $968,000 | Private Key Compromised |
+| 🟠 HIGH [Chainflip AMM exploit: Validator Key Compromised](https://defillama.com/hacks#Chainflip%20AMM) | $11,960,000 | Validator Key Compromised |
+
+## 보안 인사이트
+
+**심각도 분류**: HIGH 9건
+
+최근 보안 사고 9건이 보고되었습니다.
+주요 공격 유형: Private Key Compromised(2건), Deployer Key Compromised(1건), Swap Logic Flaw(1건).
+총 피해 규모는 **$22,430,619**으로 추정됩니다.
+이 중 **브리지 공격 4건**이 포함되어, 크로스체인 브리지의 자금 집중 리스크에 주의가 필요합니다.
+공격 대상 유형: DeFi Protocol(8건).
+
+> *본 보안 리포트는 자동 수집된 데이터를 기반으로 생성되었으며, 투자 조언이 아닙니다. 모든 투자 결정은 개인의 판단과 책임 하에 이루어져야 합니다.*
+
+## 참고 링크
+
+<details><summary>참고 링크 (9건)</summary><div class="details-content"><ol><li><a href="https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss_tag_hacks&utm_campaign=rss_partner_inbound">[Security] Pots Money IBS exploit drains $5.71M in USDT on BNB Chain</a> <span class="source-tag" data-source-type="crypto-media">CoinTelegraph Hacks</span></li><li><a href="https://defillama.com/hacks#POTS%20Money">[Security] POTS Money exploit: Private Key Compromised</a> <span class="source-tag" data-source-type="default">DeFiLlama</span></li><li><a href="https://defillama.com/hacks#Atoshi%20Bridge">[Security] Atoshi Bridge exploit: Deployer Key Compromised</a> <span class="source-tag" data-source-type="default">DeFiLlama</span></li><li><a href="https://defillama.com/hacks#SVT">[Security] SVT exploit: Swap Logic Flaw</a> <span class="source-tag" data-source-type="default">DeFiLlama</span></li><li><a href="https://defillama.com/hacks#Bullpen">[Security] Bullpen exploit: Unknown</a> <span class="source-tag" data-source-type="default">DeFiLlama</span></li><li><a href="https://defillama.com/hacks#Biswap%20V3">[Security] Biswap V3 exploit: Incorrect Share Accounting</a> <span class="source-tag" data-source-type="default">DeFiLlama</span></li><li><a href="https://defillama.com/hacks#Endurance%20Bridge">[Security] Endurance Bridge exploit: Unbacked Cross-Chain Mint</a> <span class="source-tag" data-source-type="default">DeFiLlama</span></li><li><a href="https://defillama.com/hacks#CyberConnect">[Security] CyberConnect exploit: Private Key Compromised</a> <span class="source-tag" data-source-type="default">DeFiLlama</span></li><li><a href="https://defillama.com/hacks#Chainflip%20AMM">[Security] Chainflip AMM exploit: Validator Key Compromised</a> <span class="source-tag" data-source-type="default">DeFiLlama</span></li></ol></div></details>

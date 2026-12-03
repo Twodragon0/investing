@@ -43,9 +43,11 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-10-02 - 암호화폐 뉴스 요
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxNTGN0VkgwWnoycGhYRlZFVUVydkNVb05PajdSRVM1ZXp6eEFWWkZiT3luR3ljYWs5eVN3NTBLQ2ZVT0haU0lqUUgzVG9KSm9ITXRSM1JLdzZzMkgtQmxJQ0U0QUloUWtQY0kxc1FIYy0yVzJfQjVtemE4c29HMmZ6TQ?oc=5">Bitget Confirms Third-Party Zero-Day Behind $387.5 Million Cryptocurrency Theft - The Hacker News</a></li><li><a href="https://kr.investing.com/news/cryptocurrency-news/article-2111208">비트코인·이더리움·솔라나: 해킹보다 무서운 ’뱅크런’… 이 거래소가 흔들린다 - Investing.com 한국어</a> <span class="p0-desc">비트코인·이더리움·솔라나: 해킹보다 무서운 ’뱅크런’… 이 거래소가 흔들린다 Investing.com 한국어</span></li><li><a href="https://cointelegraph.com/news/near-intents-exploit-assistance-bitget-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound">NEAR Intents suffers $3.8M exploit after assistance with Bitget breach</a></li></ul></div>
 
 
+
 ## 전체 뉴스 요약
 
 - 주요 테마: 🟠 비트코인, 📈 가격/시장, 🔵 규제/정책
+- 2026-10-02 암호화폐 시장 81건 분석 — 핵심 테마: 비트코인, 가격/시장, 규제/정책
 - *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스
@@ -192,7 +194,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-10-02 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://decrypt.co/379830/illinois-delays-controversial-crypto-tax" class="news-title" target="_blank" rel="noopener noreferrer">Illinois Delays Controversial Crypto Tax Amid Industry Lawsuit</a>
-<p class="news-desc">Illinois officials and crypto groups jointly asked a state court to delay the 0.2% Digital Asset Tax from Jan. 1 to July 1, 2027, while a legal challenge continues.</p>
+<p class="news-desc">일리노이주는 목요일 제출된 공동 발의에서 암호화폐 거래세 0.2%를 2027년 7월 1일까지 6개월 연기하기로 합의했습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>

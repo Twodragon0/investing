@@ -15,21 +15,13 @@ image_alt: "일일 뉴스 종합 요약 - 2026-10-12 - 시장 분석 뉴스 요�
 
 > 암호화폐 65건, 주식 114건, 보안 11건, 소셜 미디어 14건, 정치인 거래 2건의 뉴스를 종합 분석한 일일 요약입니다.
 
-> **한눈에 보는 시장 상황**
-> - 총 수집: **206건**
-> - 긴급 알림(P0): **8건**
-> - 중요 뉴스(P1): **0건**
-> - 리스크 레벨: **🔴 높음** (P0 8건, 부정비율 70%)
-
 ## 전체 뉴스 요약
 
-오늘 총 **206건**의 뉴스에서 크게 **3가지 흐름**이 감지됩니다.
+- 주요 테마: 💰 금리/유동성, 📋 정책/규제, 💱 환율/달러
+- 암호화폐: 65건. 대표 헤드라인: Spot Trading Tournament Season 4: Trade to Share Up to 400 BNB Token Vouchers.
+- 주식: 114건. 2026-10-12 주식 시장에서 114건의 뉴스를 분석했습니다. 한국 시장: KOSPI 6,625.93(-2.62%), KOSDAQ 892.27(-0.69%), USD/KRW 1,340.02(-0.13%). 주요 수치: KOSPI 6,625.93(-2.62%).
+- 소셜: 14건. 화제 키워드: 게임 소개에 담긴 장르 표현을 풀어보는 암호 화폐 전망 2024 - Calgary Roughnecks.
 
-1. **💰 금리/유동성** (신호 강도 80): 금리, 연준 관련 이슈가 집중되고 있습니다.
-2. **📋 정책/규제** (신호 강도 78): 규제, SEC, ETF 관련 이슈가 집중되고 있습니다.
-3. **💱 환율/달러** (신호 강도 17): 환율, 원/달러, 달러 관련 이슈가 집중되고 있습니다.
-
-**핵심 신호**: P0 긴급 8건이 포착되었습니다.
 
 ## 종합 대시보드
 
@@ -127,9 +119,6 @@ image_alt: "일일 뉴스 종합 요약 - 2026-10-12 - 시장 분석 뉴스 요�
 ### 암호화폐 뉴스 (65건)
 
 **대표 헤드라인:**
-- Spot Trading Tournament Season 4: Trade to Share Up to 400 BNB Token Vouchers
-- Binance Alpha Will Remove SUP, CUDIS, PYTHIA, BLUM, KIN, DN, GAIA, STRIKE, CDL, KO, VRA, EPT, SLX (SLIMEX), CAI
-- Binance Will Extend the Monitoring Tag to Include BICO & CVC on 2026-10-09
 
 [상세 보기](https://investing.2twodragon.com/crypto-news/2026/10/12/daily-crypto-news-digest/)
 
@@ -145,9 +134,6 @@ image_alt: "일일 뉴스 종합 요약 - 2026-10-12 - 시장 분석 뉴스 요�
 ### 보안 리포트 (11건)
 
 **주요 보안 이슈:**
-- Coldcard says it’s investigating how phishing link appeared on its X account
-- Ledger confirms unauthorized hardware implant, says losses may exceed $86M
-- Ledger investigates fund losses linked to Southeast Asian reseller, warns users
 
 | 프로젝트 | 피해 규모 | 공격 유형 |
 | --- | --- | --- |
@@ -263,9 +249,6 @@ image_alt: "일일 뉴스 종합 요약 - 2026-10-12 - 시장 분석 뉴스 요�
 
 **해킹** (8건 연관)
 - Locus Finance exploit
-- Set Protocol exploit: Rounding Error
-- MakerDAO ETH-A Liquidation Keeper Bot exploit: Improper Access Control
-- GoldPesa exploit: Incorrect Share Accounting
 
 **금리** (5건 연관)
 - 연준이 올해 이자율을 인상할까요? 분열된 경제학자들의 의견 - ABC 뉴스 - 속보, 최신 뉴스 및 비디오
@@ -274,10 +257,6 @@ image_alt: "일일 뉴스 종합 요약 - 2026-10-12 - 시장 분석 뉴스 요�
 - 美금리 뛰고 물가도 3% 위협…한은, '3연속 인상 vs 10월 동결' 기로
 
 **바이낸스** (4건 연관)
-- Binance Alpha Trading Competition: Trade Stable (STABLE) and Share $200K Worth…
-- Binance Earn: Enjoy Up to 5% APR on USDC Flexible Products — Exclusive 5.5%…
-- Binance Alpha Will Remove SUP, CUDIS, PYTHIA, BLUM, KIN, DN, GAIA, STRIKE,…
-- Binance Will Extend the Monitoring Tag to Include BICO & CVC on 2026-10-09
 
 
 ---
