@@ -1,36 +1,5 @@
 {
   "seen": {
-    "dd2e5fb32ddd4ec81915b1dc": "2026-11-02T19:42:12",
-    "6b89a992f4f557628954dac8": "2026-11-02T19:42:12",
-    "349f974767d66afd597d7179": "2026-11-02T19:42:12",
-    "94fbf69e7657906c73e9020a": "2026-11-02T19:42:12",
-    "3633ab8a8e7fc74f6eed3b40": "2026-11-02T19:42:12",
-    "62581b6c8420ffe8c741ca3b": "2026-11-02T19:42:12",
-    "4b6b17c2f8d69425bca55aca": "2026-11-02T19:42:12",
-    "85f42bdc6dddfc27b52c3c80": "2026-11-02T19:42:12",
-    "9cc4dfa8092befa5856e5a2d": "2026-11-02T19:42:12",
-    "f8440cdd2c7ae491e73ccdc1": "2026-11-02T19:42:12",
-    "cb98e1e41859aeee70903cca": "2026-11-02T19:42:12",
-    "53380566f945fa3613822385": "2026-11-02T19:42:12",
-    "e56186f7d3524b28df0176c2": "2026-11-02T19:42:12",
-    "f39c38bb670470fe10977d8c": "2026-11-02T19:42:12",
-    "4a9d6ac90713a70d9f4a28ee": "2026-11-02T19:42:12",
-    "0c1284366e2f4ee736d763d7": "2026-11-02T19:42:12",
-    "6aaacf445416b586d850bd02": "2026-11-02T19:42:12",
-    "61d8bc47f8f68958c936d471": "2026-11-02T19:42:12",
-    "f250e701b7cd97e203a9efb3": "2026-11-02T19:42:12",
-    "4942c86bbc6478f425b21f1c": "2026-11-02T19:42:12",
-    "d451bc154859e612ac43feac": "2026-11-02T19:42:12",
-    "e0689043c20f2b06ba51e8b2": "2026-11-02T19:42:12",
-    "880a801281e6495e913cb4de": "2026-11-02T19:42:12",
-    "73da51798edb840eead07892": "2026-11-02T19:42:12",
-    "eceb5d39c5539856626af296": "2026-11-02T19:42:12",
-    "7f8b23c50d6c96a3fa69700d": "2026-11-02T19:42:12",
-    "590ce77120fafe004817e846": "2026-11-02T19:42:12",
-    "779de2a70c61744e45d470cd": "2026-11-02T19:42:12",
-    "b6b36afbe0425448f6e4666f": "2026-11-02T19:42:12",
-    "7566ed90637299e02eb30dcb": "2026-11-02T19:42:12",
-    "e808cabac4666b3d0870fa51": "2026-11-02T19:42:12",
     "7f22995ad107d4a666806741": "2026-11-03T17:25:01",
     "81dca140ca577e28c9723890": "2026-11-03T17:25:01",
     "163dd8b780e9ea1ea3a5b15d": "2026-11-03T17:25:01",
@@ -1224,209 +1193,51 @@
     "14f5a6fab9f792d5cb332ff5": "2026-12-02T07:10:36",
     "ccccee0dec8b46bd71677da8": "2026-12-02T07:10:36",
     "25dd6854c05cddb8aa617042": "2026-12-02T07:10:36",
-    "9c6e1235c4a4852905d4cd31": "2026-12-02T07:10:36"
+    "9c6e1235c4a4852905d4cd31": "2026-12-02T07:10:36",
+    "204b13a2bae407596438f9a3": "2026-12-03T11:55:06",
+    "1a51dcb0250cd0b9241af331": "2026-12-03T11:55:06",
+    "9a42ea99b34d1a5109feb8ac": "2026-12-03T11:55:06",
+    "a671ba99d6fa40b9f1fb0c63": "2026-12-03T11:55:06",
+    "9c3067bfb9afd06538ea60d3": "2026-12-03T11:55:06",
+    "c8b2715a8ebf77ab78b7a77b": "2026-12-03T11:55:06",
+    "7011e733e6de6d0282ef69b0": "2026-12-03T11:55:06",
+    "a6b931fba99619a6521789a2": "2026-12-03T11:55:06",
+    "e62e53f510a300fd10515174": "2026-12-03T11:55:06",
+    "4fb2a700b878ed181ded1093": "2026-12-03T11:55:06",
+    "595ee28f18fa906dc163e716": "2026-12-03T11:55:06",
+    "70bd0cda3ad9b46fa77e99e5": "2026-12-03T11:55:06",
+    "cc786423100a266500c8c88b": "2026-12-03T11:55:06",
+    "2606746919c1002dae23e0b7": "2026-12-03T11:55:06",
+    "c780a03644c96b2a19f72a36": "2026-12-03T11:55:06",
+    "d66c0227ec08d9926ac3afef": "2026-12-03T11:55:06",
+    "b5706657763f2c2f42d0c499": "2026-12-03T11:55:06",
+    "125d739323593b73fb04b038": "2026-12-03T11:55:06",
+    "4fe1ea3003f40c68d126b333": "2026-12-03T11:55:06",
+    "ff31767f5addd9238cb77200": "2026-12-03T11:55:06",
+    "0aa1489e23835327c43143b4": "2026-12-03T11:55:06",
+    "16bb264ca087aa3ec0162e36": "2026-12-03T11:55:06",
+    "223156b37009e0275181823a": "2026-12-03T11:55:06",
+    "7d73a992d4ffdbddef32410c": "2026-12-03T11:55:06",
+    "7de0f203273e59a32681a7a6": "2026-12-03T11:55:06",
+    "805ef7a8093cc2f7183b9b8a": "2026-12-03T11:55:06",
+    "c915c7c9eb5b59a09d601a7c": "2026-12-03T11:55:06",
+    "09a35130c3ddaa3150f0700e": "2026-12-03T11:55:06",
+    "8ed0869b0472182e170324c6": "2026-12-03T11:55:06",
+    "374bd9015f9223355772717e": "2026-12-03T11:55:06",
+    "354ea729208780f0365745e2": "2026-12-03T11:55:06",
+    "639c1e5c52f22bdd65fdddc0": "2026-12-03T11:55:06",
+    "09cd6192ff1a222f71cd7a33": "2026-12-03T11:55:06",
+    "8106b63423d3bc1c560368ca": "2026-12-03T11:55:06",
+    "5f04ac34db570070b667c2c5": "2026-12-03T11:55:06",
+    "762130cf6a39afa5d8f3410a": "2026-12-03T11:55:06",
+    "d7c5736457015a931c871b15": "2026-12-03T11:55:06",
+    "661433e3f35ceca68d38f933": "2026-12-03T11:55:06",
+    "574580a7d399fe7c03cb6d43": "2026-12-03T11:55:06",
+    "33bd15d4d74590ef4585de63": "2026-12-03T11:55:06",
+    "7964cf5dee26fdc013ad488c": "2026-12-03T11:55:06",
+    "7a369d031b3c78ce796bb8a4": "2026-12-03T11:55:06"
   },
   "titles": [
-    [
-      "신성환 금통위원 성장물가 충돌한다면 한은 당연히 물가 방어",
-      "2026-05-12"
-    ],
-    [
-      "금통위원 유가發 충격 우려 현 상황 금리인하 부담",
-      "2026-05-12"
-    ],
-    [
-      "정치인 거래정책 리포트 20260512",
-      "2026-05-12"
-    ],
-    [
-      "form 4 packaging corp of america insider trading activity stock titan",
-      "2026-05-13"
-    ],
-    [
-      "form 4 timken co insider trading activity stock titan",
-      "2026-05-13"
-    ],
-    [
-      "form 4 lumentum holdings inc insider trading activity stock titan",
-      "2026-05-13"
-    ],
-    [
-      "form 4 sharkninja inc insider trading activity stock titan",
-      "2026-05-13"
-    ],
-    [
-      "form 4 covista inc insider trading activity stock titan",
-      "2026-05-13"
-    ],
-    [
-      "form 4 samsara inc insider trading activity stock titan",
-      "2026-05-13"
-    ],
-    [
-      "form 4 weyerhaeuser co insider trading activity stock titan",
-      "2026-05-13"
-    ],
-    [
-      "form 4 ww grainger inc insider trading activity stock titan",
-      "2026-05-13"
-    ],
-    [
-      "form 4 owens corning insider trading activity stock titan",
-      "2026-05-13"
-    ],
-    [
-      "form 4 clearfield inc insider trading activity stock titan",
-      "2026-05-13"
-    ],
-    [
-      "form 4 bwx technologies inc insider trading activity stock titan",
-      "2026-05-13"
-    ],
-    [
-      "trump could sign executive order on ai security today per washington post crypto briefing",
-      "2026-05-13"
-    ],
-    [
-      "trump delays move to lower tariffs on beef imports",
-      "2026-05-13"
-    ],
-    [
-      "senate confirms kevin warsh as fed governor clearing path to replace powell as chair",
-      "2026-05-13"
-    ],
-    [
-      "kevin warsh heading the fed could trigger big market moves heres how investors should prepare the motley fool",
-      "2026-05-13"
-    ],
-    [
-      "market outlook us fed rate hike fears grow after cpi report bnn bloomberg",
-      "2026-05-13"
-    ],
-    [
-      "한은 물가 압력 금리 인상 가능성 다시 부상 스페셜경제",
-      "2026-05-13"
-    ],
-    [
-      "정치인 거래정책 리포트 20260513",
-      "2026-05-13"
-    ],
-    [
-      "senator buys up consumer staples heres two stocks on the shopping list",
-      "2026-05-14"
-    ],
-    [
-      "vermonts congressional members are rich but they dont buy stocks vtdigger",
-      "2026-05-14"
-    ],
-    [
-      "bradley singer trust sells 434781 insider bought 25000 wrby stock titan",
-      "2026-05-14"
-    ],
-    [
-      "form 4 par technology corp insider trading activity stock titan",
-      "2026-05-14"
-    ],
-    [
-      "form 4 perdoceo education corp insider trading activity stock titan",
-      "2026-05-14"
-    ],
-    [
-      "form 4 atomera inc insider trading activity stock titan",
-      "2026-05-14"
-    ],
-    [
-      "form 4 nisource inc insider trading activity stock titan",
-      "2026-05-14"
-    ],
-    [
-      "form 4 advanced micro devices inc insider trading activity stock titan",
-      "2026-05-14"
-    ],
-    [
-      "par technology par svp awarded 26517 rsus holdings corrected stock titan",
-      "2026-05-14"
-    ],
-    [
-      "form 4 cummins inc insider trading activity stock titan",
-      "2026-05-14"
-    ],
-    [
-      "form 4a xos inc amended insider trading activity stock titan",
-      "2026-05-14"
-    ],
-    [
-      "form 4 insight enterprises inc insider trading activity stock titan",
-      "2026-05-14"
-    ],
-    [
-      "form 4 cno financial group inc insider trading activity stock titan",
-      "2026-05-14"
-    ],
-    [
-      "proto labs prlb coo sells 23463 shares under 10b51 plan stock titan",
-      "2026-05-14"
-    ],
-    [
-      "noble corp ne director reports nonminor childs sale of 724 shares stock titan",
-      "2026-05-14"
-    ],
-    [
-      "diodes diod director receives 6000share restricted stock unit award stock titan",
-      "2026-05-14"
-    ],
-    [
-      "xometry xmtr cso sells 7500 shares in planned rule 10b51 trades stock titan",
-      "2026-05-14"
-    ],
-    [
-      "par technology par awards 66293 restricted stock units to clo stock titan",
-      "2026-05-14"
-    ],
-    [
-      "senate confirms trump pick warsh as chairman of the federal reserve following powell pbs",
-      "2026-05-14"
-    ],
-    [
-      "how much sway will new fed chair kevin warsh really have over interest rates",
-      "2026-05-14"
-    ],
-    [
-      "kevin warsh confirmed as fed chair the 5 things that could decide how bitcoin reacts 247 wall st",
-      "2026-05-14"
-    ],
-    [
-      "정치인 거래정책 리포트 20260514",
-      "2026-05-14"
-    ],
-    [
-      "trump logs 3642 stock trades in q1 breaking decades of blind trust norms yahoo",
-      "2026-05-15"
-    ],
-    [
-      "bl nasdaq bl insider sales two parties sold 10000 shares each stock titan",
-      "2026-05-15"
-    ],
-    [
-      "form 4 transunion insider trading activity stock titan",
-      "2026-05-15"
-    ],
-    [
-      "form 4 united community banks inc insider trading activity stock titan",
-      "2026-05-15"
-    ],
-    [
-      "snapon nyse sna cfo sells 5713 shares after exercising options stock titan",
-      "2026-05-15"
-    ],
-    [
-      "form 4 cactus inc insider trading activity stock titan",
-      "2026-05-15"
-    ],
-    [
-      "form 4 trinseo plc insider trading activity stock titan",
-      "2026-05-15"
-    ],
     [
       "corning glw svp stefan becker donates 126 shares in form 4 filing stock titan",
       "2026-05-15"
@@ -21426,6 +21237,178 @@
     [
       "정치인 거래정책 리포트 20261202",
       "2026-12-02"
+    ],
+    [
+      "congressman ro khanna wants a stocktrading ban his familys trusts trade more than anyone in congress american kahani",
+      "2026-12-03"
+    ],
+    [
+      "exlservice holdings exls insider trading form 4 buys sales 1298m sold mlqai",
+      "2026-12-03"
+    ],
+    [
+      "arnaud allouche holds 3685 keysight technologies keys shares directly after selling 500 stock titan",
+      "2026-12-03"
+    ],
+    [
+      "archer aviation achr sec form 3 filed by new insider brian yutko quantisnow",
+      "2026-12-03"
+    ],
+    [
+      "consumer portfolio services inc sec filing dec 3 2026 stock titan",
+      "2026-12-03"
+    ],
+    [
+      "global partners glp insider global gp bought 10386 shares for 425k at an average 4095 quantisnow",
+      "2026-12-03"
+    ],
+    [
+      "codiagnostics inc sec filing dec 3 2026 stock titan",
+      "2026-12-03"
+    ],
+    [
+      "hyfm sec form effect filed by hydrofarm holdings group inc quantisnow",
+      "2026-12-03"
+    ],
+    [
+      "after selling 1686 shares jo ann juskie held 12834 shares directly in keysight technologies keys stock titan",
+      "2026-12-03"
+    ],
+    [
+      "a 530share gift to a charitable fund came the same day jeffrey k li sold keysight technologies keys stock stock titan",
+      "2026-12-03"
+    ],
+    [
+      "biovie inc sec filing dec 3 2026 stock titan",
+      "2026-12-03"
+    ],
+    [
+      "on dec 1 and 2 an entity wang controls sold 1600 sea ltd se shares under a trading plan stock titan",
+      "2026-12-03"
+    ],
+    [
+      "to settle the final leg of a prepaid sale v3 transferred 181m shares of cipher digital cifr stock titan",
+      "2026-12-03"
+    ],
+    [
+      "when parts of two stock grants vested dell delivered 5757 shares to red violet rdvt for taxes stock titan",
+      "2026-12-03"
+    ],
+    [
+      "as portions of two stock awards vested red violet rdvt president reilly delivered 7677 shares for taxes stock titan",
+      "2026-12-03"
+    ],
+    [
+      "how states and congress can expose trump administration corruption just security",
+      "2026-12-03"
+    ],
+    [
+      "trump crypto projects finding little love on capitol hill coingeek",
+      "2026-12-03"
+    ],
+    [
+      "trump administration pushes federal shift to postquantum cryptography over future ai cyber risks crypto briefing",
+      "2026-12-03"
+    ],
+    [
+      "trumps sec picks disagree on giving tokenized stocks the etf treatment",
+      "2026-12-03"
+    ],
+    [
+      "bitcoin ira cofounder 1 of 108 trillion 401k market could funnel 108 billion into bitcoin biggo finance",
+      "2026-12-03"
+    ],
+    [
+      "russia wont add bitcoin to its national reserves finance minister says bitcoin magazine",
+      "2026-12-03"
+    ],
+    [
+      "3 changes amc wants to the secs tokenized stock order",
+      "2026-12-03"
+    ],
+    [
+      "bitcoin etfs 100k price and the comeback story cmc wrapped chapter 5 coinmarketcap",
+      "2026-12-03"
+    ],
+    [
+      "canada taking trumps threat of new tariffs seriously negotiator says",
+      "2026-12-03"
+    ],
+    [
+      "canada eyes trade deal with trump within two weeks newsweek",
+      "2026-12-03"
+    ],
+    [
+      "trump us respected again because of tariffs the hill",
+      "2026-12-03"
+    ],
+    [
+      "trump claims his tariffs have bought trillions of dollars into the country in late night rant on economy the independent",
+      "2026-12-03"
+    ],
+    [
+      "democrats face tariffs dilemma as trump launches passionate defense newsweek",
+      "2026-12-03"
+    ],
+    [
+      "canadas trade negotiator says interim deal possible after us midterm message automotive news",
+      "2026-12-03"
+    ],
+    [
+      "canada taking trumps threat of new tariffs seriously negotiator says",
+      "2026-12-03"
+    ],
+    [
+      "jd vance just explained why trumps new tariffs might be illegal reason magazine",
+      "2026-12-03"
+    ],
+    [
+      "trump just targeted 14 trading partners with new tariffs getting rid of them may be harder than wall street thinks 247 wall st",
+      "2026-12-03"
+    ],
+    [
+      "canada says it takes trumps 50 auto tariff threat seriously as trade talks resume biggo finance",
+      "2026-12-03"
+    ],
+    [
+      "canadas top trade negotiator were taking trumps 50 percent auto tariff threat seriously g20 is the obvious shot at a deal autospies auto news auto spies",
+      "2026-12-03"
+    ],
+    [
+      "treasury yields ease as traders look ahead to jobs data feds rates decision",
+      "2026-12-03"
+    ],
+    [
+      "fed to raise interest rates this month and again early next year",
+      "2026-12-03"
+    ],
+    [
+      "why market pros are growing worried that the fed is about to make a big mistake business insider",
+      "2026-12-03"
+    ],
+    [
+      "will the fed shock people at its december 2026 meeting feds waller thinks a halfpoint hike may be needed chase bank",
+      "2026-12-03"
+    ],
+    [
+      "as fomc voters rotate uncertainty remains on some seats american banker",
+      "2026-12-03"
+    ],
+    [
+      "feds december rate decision hinges on one crucial report",
+      "2026-12-03"
+    ],
+    [
+      "fed could be making big mistake with another rate hike apollos chief economist says",
+      "2026-12-03"
+    ],
+    [
+      "dec 9 could be a huge day for the stock market the motley fool",
+      "2026-12-03"
+    ],
+    [
+      "정치인 거래정책 리포트 20261203",
+      "2026-12-03"
     ]
   ],
   "seen_urls": {}
