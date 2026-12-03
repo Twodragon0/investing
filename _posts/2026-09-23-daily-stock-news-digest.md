@@ -35,10 +35,12 @@ image_alt: "주식 시장 뉴스 종합 - 2026-09-23 - 주식 뉴스 요약 이�
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxPVU84Ukp5c3BKWWhwTjAwUm1GakFUSnJVQVVNRjNLNnRGWU5EN19Ndk9wM05iU19rSmdtZGlyMlRIUFVfQU9JWklwZXdlRzNacUtUUTdtRkl6b0pRZHk2SGRrdFdIM0dRYTBTQzd1aUJ0a1N4MTM2V1paRk1qYUJtcktIcklJUUl4RlNPSUJfeVhDMEx0QndwVw?oc=5">Prediction: A Stock Market Crash Is Coming. Here's What Investors Should Do Based on Almost 70 Years' Worth of History. - The Motley Fool</a></li><li><a href="https://www.sedaily.com/article/20094090">추석 앞두고 달러 매도 쏟아져…원·달러 환율 22.8원 급락 [김혜란의 FX</a></li></ul></div>
 
 
+
 ## 전체 뉴스 요약
 
 - KOSPI 7,017.91 (+0.15%): 소폭 상승하며 안정적 흐름을 보이고 있습니다. 거래량 동반 여부가 추세 지속의 열쇠입니다.
 - KOSDAQ 834.38 (-0.23%).
+- 2026-09-23 주식 시장에서 207건의 뉴스를 분석했습니다. 한국 시장: KOSPI 7,017.91(+0.15%), KOSDAQ 834.38(-0.23%), USD/KRW 1,357.43(-1.26%).
 - *한강타임즈 김광호 기자 = 22일 코스피와 코스닥지수가 모두 오름세로 장을 열었다.이날 코스피는 전 거래일보다*
 
 ## 테마별 주요 뉴스
@@ -284,7 +286,7 @@ image_alt: "주식 시장 뉴스 종합 - 2026-09-23 - 주식 뉴스 요약 이�
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://www.cnbc.com/2026/09/22/kalshi-asks-cftc-to-allow-margin-trading-on-its-platform-letting-users-buy-with-borrowed-funds.html" class="news-title" target="_blank" rel="noopener noreferrer">Kalshi asks CFTC to allow margin trading on its platform, letting users buy with borrowed funds</a>
-<p class="news-desc">It's the latest move by the company as it and other event contract exchanges seek to gain greater participation by institutional traders.</p>
+<p class="news-desc">예측 시장 플랫폼Kalshi는 주식과 선물에 대해 이미 월스트리트에 널리 퍼져 있는 관행인 이벤트 계약에 대한 레버리지를 제공하기 위한 승인을 얻기 위해 화요일에 연방 규제 기관에 제출했습니다.</p>
 <span class="source-tag" data-source-type="finance-media">CNBC Top News</span>
 </div>
 </div>
@@ -296,7 +298,7 @@ image_alt: "주식 시장 뉴스 종합 - 2026-09-23 - 주식 뉴스 요약 이�
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://www.cnbc.com/2026/09/22/circle-lands-100-million-from-binance-to-ramp-up-global-usdc-expansion-.html" class="news-title" target="_blank" rel="noopener noreferrer">Circle lands $100 million from Binance to ramp up global USDC expansion</a>
-<p class="news-desc">Binance will invest $100 million in stablecoin issuer Circle and agreed to promote the stablecoin issuer's flagship USDC on its platform.</p>
+<p class="news-desc">바이낸스는 Circle에 1억 달러를 투자할 예정이며 플랫폼에서 스테이블코인 발행자의 주력 제품인 USDC을 홍보하는 데 동의했습니다.</p>
 <span class="source-tag" data-source-type="finance-media">CNBC Top News</span>
 </div>
 </div>
