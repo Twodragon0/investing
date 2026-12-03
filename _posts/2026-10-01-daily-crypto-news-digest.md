@@ -43,9 +43,11 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-10-01 - 암호화폐 뉴스 요
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://decrypt.co/379702/ex-nca-officer-must-repay-2-4m-for-bitcoin-he-stole-when-it-was-worth-77k">Ex-NCA Officer Must Repay $2.4M for Bitcoin He Stole When It Was Worth $77K</a></li><li><a href="https://cointelegraph.com/magazine/does-thorchain-face-a-criminal-reckoning-near-intents-bitget?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound">Could THORChain face prosecution over stolen Bitget funds?</a></li><li><a href="https://cointelegraph.com/news/bitget-hack-zero-day-slowmist-investigation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound">SlowMist traces Bitget hack activity to Aug. 31 zero-day exploit</a></li></ul></div>
 
 
+
 ## 전체 뉴스 요약
 
 - 주요 테마: 🟠 비트코인, 📈 가격/시장, 🏦 거래소
+- 2026-10-01 암호화폐 시장 85건 분석 — 핵심 테마: 비트코인, 가격/시장, 거래소
 - *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스
@@ -235,7 +237,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-10-01 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://decrypt.co/379605/anthropic-lost-42-billion-last-year-wants-ipo-2-trillion" class="news-title" target="_blank" rel="noopener noreferrer">Anthropic Lost $42 Billion Last Year. It Wants to Go Public at $2 Trillion</a>
-<p class="news-desc">The company's IPO prospectus shows revenue up twelvefold, a $518 billion spending plan, and a risk section warning that its own AI could pose existential risks to humanity.</p>
+<p class="news-desc">회사의 IPO 투자 설명서에는 매출이 12배 증가하고 5,180억 달러의 지출 계획이 있으며 자체 AI이 인류에 실존적 위험을 초래할 수 있다고 경고하는 위험 섹션이 나와 있습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>
@@ -247,7 +249,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-10-01 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://decrypt.co/379584/openai-ai-agents-computers-devday-2026-everything-announced" class="news-title" target="_blank" rel="noopener noreferrer">OpenAI Gave AI Agents Their Own Computers at DevDay 2026. Here's Everything It Announced</a>
-<p class="news-desc">OpenAI's DevDay launched dots, always-on AI agents with their own computers, plus a cheaper GPT-6.1 Sol and a $500 speed tier. Here's every announcement, explained for people who don't speak AI.</p>
+<p class="news-desc">OpenAI의 DevDay는 자체 컴퓨터를 갖춘 항상 켜져 있는 AI 에이전트와 더 저렴한 GPT-6.1 SOL 및 $500 속도 등급을 출시했습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>
