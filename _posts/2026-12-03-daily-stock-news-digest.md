@@ -302,7 +302,7 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-03 - 주식 뉴스 요약 이�
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html" class="news-title" target="_blank" rel="noopener noreferrer">Bitcoin plunges 13% as quantum security worries grow</a>
-<p class="news-desc">Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.</p>
+<p class="news-desc">암호화폐는 암호화를 기반으로 만들어졌습니다. 업계에서는 이를 약화시킬 수 있는 AI 또는 양자 컴퓨팅의 발전에 대해 우려해 왔습니다.</p>
 <span class="source-tag" data-source-type="finance-media">CNBC Top News</span>
 </div>
 </div>
@@ -314,7 +314,7 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-03 - 주식 뉴스 요약 이�
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://www.cnbc.com/2026/12/02/warren-buffett-investing-compounding.html" class="news-title" target="_blank" rel="noopener noreferrer">Warren Buffett’s wealth grew over decades. Here’s how investors can apply his approach</a>
-<p class="news-desc">The "Oracle of Omaha" was famous for his stock-picking skills, but he said individual investors can still get rich with a diversified approach.</p>
+<p class="news-desc">'오마하의 오라클'은 주식 선별 능력으로 유명했지만 개인투자자들은 여전히 ​​다양한 접근 방식으로 부자가 될 수 있다고 말했다.</p>
 <span class="source-tag" data-source-type="finance-media">CNBC Top News</span>
 </div>
 </div>

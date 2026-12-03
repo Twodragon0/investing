@@ -126,7 +126,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-03 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://decrypt.co/384432/binance-sends-court-orders-hackers-using-bitcoin-dust" class="news-title" target="_blank" rel="noopener noreferrer">You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust</a>
-<p class="news-desc">The crypto exchange used tiny Bitcoin transactions to deliver legal notices to thousands of addresses linked to its October hack, but a court order cannot move the stolen coins itself.</p>
+<p class="news-desc">암호화폐 거래소 바이낸스는 작은 비트코인 거래를 사용하여 10월 해킹과 연결된 수천 개의 주소에 법적 고지를 전달했습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>
@@ -246,7 +246,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-03 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://decrypt.co/384419/bitcoin-price-slips-extreme-fear-persists-fed-rate-hike-looms" class="news-title" target="_blank" rel="noopener noreferrer">Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms</a>
-<p class="news-desc">Bitcoin slipped below $60,000 as Treasury yields climbed above 5%, while onchain data suggests that investors may be approaching capitulation without a clear sign of a sustained recovery just yet.</p>
+<p class="news-desc">비트코인은 국채 수익률이 5% 이상 상승하면서 60,000달러 아래로 떨어졌고, 온체인 데이터에 따르면 투자자들은 항복에 가까워지고 있을 수 있습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>
@@ -298,7 +298,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-03 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules" class="news-title" target="_blank" rel="noopener noreferrer">Why the Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto’s Rules</a>
-<p class="news-desc">Committee votes advanced Trump’s SEC and CFTC picks, but the full Senate must confirm all four before the new Congress convenes in January—or the process resets, leaving crypto’s rulemakers short-staffed.</p>
+<p class="news-desc">위원회 투표는 트럼프의 SEC 및 CFTC 선택을 앞당겼지만 전체 상원은 1월에 새 의회가 소집되기 전에 네 가지 모두를 확인해야 합니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>
