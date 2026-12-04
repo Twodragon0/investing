@@ -23,8 +23,10 @@ image_alt: "정치인 거래·정책 리포트 - 2026-11-29 - 정치인 거래 �
 <div class="alert-box alert-info"><strong>오늘의 핵심 키워드</strong>: **트럼프**(14회), **관세**(10회), **연준**(4회), **의회**(2회), **SEC(미국증권거래위원회)**(2회)</div>
 
 
+
 ## 전체 뉴스 요약
 
+- 2026-11-29 미국 의회·SEC·행정부 정치인 거래 및 정책 이벤트 — 총 23건 — 미국 의회 거래 1건, SEC 내부자 거래 13건, 트럼프 정책 6건, 한국 정치인 1건, 중앙은행 2건
 - 1. Hageman's NVIDIA Stock Sold Two Weeks Before CEO Scandal Broke - Cowboy State Daily
 
 ## 1. 미국 의회 거래 동향

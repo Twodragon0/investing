@@ -32,45 +32,13 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-03 - 주식 뉴스 요약 이�
 <div class="stat-item"><div class="stat-value">756.13</div><div class="stat-label">KOSDAQ +3.24%</div></div>
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 주식 시장: 기관, 코스피, 외국인 부각 171건 분석</strong><ul><li>📈 <strong>가격/시장</strong>: 기관, 코스피 주목</li><li>📊 <strong>매크로/금리</strong>: 환율, 달러 동향 주시</li><li>🤖 <strong>AI/기술</strong>: 엔비디아, 반도체 이슈 부각</li><li>🟠 <strong>비트코인</strong>: 비트코인 동향 주시</li></ul></div>
+
 ## 전체 뉴스 요약
 
-총 171건의 뉴스에서 **가격/시장**(46건)과 **매크로/금리**(18건)이 동시에 부각되고 있습니다. 금리/경제 지표 변화가 시장 가격에 직접적인 영향을 미치는 국면입니다
-
-### 테마별 동향
-
-- **📈 가격/시장** (46건): 기관, 코스피, 외국인 시장 흐름이 활발하며, 주요 가격대에서의 매물 분포를 살펴보세요.
-- **📊 매크로/금리** (18건): 환율, 달러, 국채 거시경제 지표 발표에 따른 시장 변동성 확대에 대비하세요.
-- **🤖 AI/기술** (18건): 엔비디아, 반도체, 하이닉스 기술 이슈 (18건) — 반도체·AI 섹터 실적 영향과 밸류에이션을 점검하세요.
-
-**리스크 수준 [ELEVATED]**: 주요 리스크 이벤트가 확인되었습니다. 시장 동향을 면밀히 주시하세요.
-
-### 주요 이슈
-
-- IBK운용, 삼성전자·SK하이닉스 등 3종목 투자 ETF 출시 - 뉴스핌
-- 다시 뛰는 K증시-上] 실적·환원 확대에 금리·환율 ‘꿈틀’···삼전·닉스 중심 K증시 딜레마 - 시사저널e
-- US stock slide suggests rising investor wariness of earnings strength
-- 외 20건
-
-### 투자자 체크포인트
-
-- 한국 기사 69건, 글로벌 기사 102건 수집
-- 한국 지수: KOSPI 5,518.27(+3.45%), KOSDAQ 756.13(+3.24%), USD/KRW 1,321.71(-0.29%)
-
-
-<div class="theme-distribution">
-<div class="theme-row"><span class="theme-label">📈 가격/시장</span><div class="bar-track"><div class="bar-fill-orange bar-fill" style="width:100%"></div></div><span class="theme-count">46건</span></div>
-<div class="theme-row"><span class="theme-label">📊 매크로/금리</span><div class="bar-track"><div class="bar-fill-blue bar-fill" style="width:39%"></div></div><span class="theme-count">18건</span></div>
-<div class="theme-row"><span class="theme-label">🤖 AI/기술</span><div class="bar-track"><div class="bar-fill-purple bar-fill" style="width:39%"></div></div><span class="theme-count">18건</span></div>
-<div class="theme-row"><span class="theme-label">🟠 비트코인</span><div class="bar-track"><div class="bar-fill-green bar-fill" style="width:17%"></div></div><span class="theme-count">8건</span></div>
-<div class="theme-row"><span class="theme-label">🔴 보안/해킹</span><div class="bar-track"><div class="bar-fill-red bar-fill" style="width:15%"></div></div><span class="theme-count">7건</span></div>
-</div>
-
-*기사는 여러 테마에 중복 집계될 수 있음*
-
-<picture><source srcset="{{ '/assets/images/generated/market-snapshot-2026-12-03.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/market-snapshot-2026-12-03.png' | relative_url }}" alt="market-snapshot" loading="lazy" decoding="async"></picture>
-
-
----
+- KOSPI 5,518.27 (+3.45%): 강한 상승세로 매수 심리가 우세합니다. 외국인·기관 순매수 여부를 확인할 필요가 있습니다.
+- KOSDAQ 756.13 (+3.24%).
+- 2026-12-03 주식 시장에서 171건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,518.27(+3.45%), KOSDAQ 756.13(+3.24%), USD/KRW 1,321.71(-0.29%).
+- *Anthropic, Microsoft and OpenAI are among those saying organizations must beef up security now.*
 
 ## 테마별 주요 뉴스
 
