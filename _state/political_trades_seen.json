@@ -1,39 +1,5 @@
 {
   "seen": {
-    "7f22995ad107d4a666806741": "2026-11-03T17:25:01",
-    "81dca140ca577e28c9723890": "2026-11-03T17:25:01",
-    "163dd8b780e9ea1ea3a5b15d": "2026-11-03T17:25:01",
-    "39778392c6f618a2d7922a5e": "2026-11-03T17:25:01",
-    "80579ab2dabe113f30b7f2b8": "2026-11-03T17:25:01",
-    "cd9f2752992738cd77fca586": "2026-11-03T17:25:01",
-    "3c518d58dadb358b98312591": "2026-11-03T17:25:01",
-    "970b0d04b9918f137bda89c2": "2026-11-03T17:25:01",
-    "487d892141237e2a087bb26b": "2026-11-03T17:25:01",
-    "d4e1c143123830fb08cf5d98": "2026-11-03T17:25:01",
-    "e94cfb24d1724db0fe64dab0": "2026-11-03T17:25:01",
-    "99a52a3c53227b83e0278f4e": "2026-11-03T17:25:01",
-    "746a8e95ec2b8a75bd24f30c": "2026-11-03T17:25:01",
-    "0404273bcd8f8b19618e8ea3": "2026-11-03T17:25:01",
-    "0b213d5990e1311a93d03890": "2026-11-03T17:25:01",
-    "aaeefc3a985ad6a1ffe150f1": "2026-11-03T17:25:01",
-    "fab2fc67de21604d86669278": "2026-11-03T17:25:01",
-    "0b73928234de899ce98b03d7": "2026-11-03T17:25:01",
-    "ac35a9b74826090eff626223": "2026-11-03T17:25:01",
-    "c9d23a89cf22a4a606286c73": "2026-11-03T17:25:01",
-    "95f6a89cfddf2fd9a061e7bf": "2026-11-03T17:25:01",
-    "ac5ae1115b7be7dfdcaf9afa": "2026-11-03T17:25:01",
-    "757df21cf068780e0da0f9d5": "2026-11-03T17:25:01",
-    "c46636e5be3be36d27afa91f": "2026-11-03T17:25:01",
-    "7d1d570a5cae20049f27979c": "2026-11-03T17:25:01",
-    "17252b85d2bf17b8ec5c080f": "2026-11-03T17:25:01",
-    "5a4331f86e47a3423aa80b40": "2026-11-03T17:25:01",
-    "4b515842fbc23a6c3b550e5b": "2026-11-03T17:25:01",
-    "810e7bd3e72314abf67dadd9": "2026-11-03T17:25:01",
-    "3f2becfd4ef25f0faab64157": "2026-11-03T17:25:01",
-    "4e07d4845b55ab652ff670b0": "2026-11-03T17:25:01",
-    "77c3850a63131ff60c2f765f": "2026-11-03T17:25:01",
-    "e1b84b0bc5f03f919276e474": "2026-11-03T17:25:01",
-    "57f5f83bdeb2f87fedcb1c0e": "2026-11-03T17:25:01",
     "8a4cd1fd9a4de6248919d6a0": "2026-11-04T17:30:14",
     "54f3fae871795e0c8af8c935": "2026-11-04T17:30:14",
     "424a91b05559a9f111fce9a9": "2026-11-04T17:30:14",
@@ -1235,181 +1201,47 @@
     "574580a7d399fe7c03cb6d43": "2026-12-03T11:55:06",
     "33bd15d4d74590ef4585de63": "2026-12-03T11:55:06",
     "7964cf5dee26fdc013ad488c": "2026-12-03T11:55:06",
-    "7a369d031b3c78ce796bb8a4": "2026-12-03T11:55:06"
+    "7a369d031b3c78ce796bb8a4": "2026-12-03T11:55:06",
+    "f419a7bbfef91249d5f4477f": "2026-12-04T11:12:19",
+    "9741ff2ac26079be94f97c06": "2026-12-04T11:12:19",
+    "9c871b75b60684bdf1cae58a": "2026-12-04T11:12:19",
+    "3686808d1ef5a16082f84448": "2026-12-04T11:12:19",
+    "300a235a0a67ceb02570d5e2": "2026-12-04T11:12:19",
+    "2d0971f23b70a9071c76dde1": "2026-12-04T11:12:19",
+    "f53dacd785487b54f72de5c3": "2026-12-04T11:12:19",
+    "8c3012ec0dbf2f7a8d9cab0d": "2026-12-04T11:12:19",
+    "47a702edeb60004c24bf091c": "2026-12-04T11:12:19",
+    "7921e2ada40c2bef85471642": "2026-12-04T11:12:19",
+    "073d4c6bf70b713567df200a": "2026-12-04T11:12:19",
+    "9ced3ce5c7d85be67b7c0346": "2026-12-04T11:12:19",
+    "e4ab461fea5caba7f61b88e4": "2026-12-04T11:12:19",
+    "07efd9b9a29be1e3d7059c9d": "2026-12-04T11:12:19",
+    "8174b7f7e6c1fb980df74d87": "2026-12-04T11:12:19",
+    "d29fd6cad83c65de89da3231": "2026-12-04T11:12:19",
+    "7d52c6c9ca1213e2769d05b3": "2026-12-04T11:12:19",
+    "60787f75569cbdae1492f0f8": "2026-12-04T11:12:19",
+    "2c8f9a3c08427e03f727243c": "2026-12-04T11:12:19",
+    "0169ec86817b08d28bdbbbe3": "2026-12-04T11:12:19",
+    "1b457d1db8621d66c57ddbd9": "2026-12-04T11:12:19",
+    "7f80931e15326695635eff9f": "2026-12-04T11:12:19",
+    "12dea597246940aea7282db6": "2026-12-04T11:12:19",
+    "75521793b623bae02d0db927": "2026-12-04T11:12:19",
+    "d565df15610cc7fbe3c444ee": "2026-12-04T11:12:19",
+    "3adc12c487deea719ca9bbe3": "2026-12-04T11:12:19",
+    "c0ecd1584752c14b5a9f133c": "2026-12-04T11:12:19",
+    "1b260054594bd2382d7f0294": "2026-12-04T11:12:19",
+    "edce2246c6d6399ce3f388f5": "2026-12-04T11:12:19",
+    "49586d6f473f5906bfe4ba4c": "2026-12-04T11:12:19",
+    "759fc56f1b4288754be3bee5": "2026-12-04T11:12:19",
+    "03924e0295f929a678913474": "2026-12-04T11:12:19",
+    "3ca13786467b5c2d36bd3e30": "2026-12-04T11:12:19",
+    "a131225f663805894018b8db": "2026-12-04T11:12:19",
+    "cd59ced908e09626e52fba97": "2026-12-04T11:12:19",
+    "f5e00debaec92eb32df14642": "2026-12-04T11:12:19",
+    "1c30fe00adbb9caaf63c2541": "2026-12-04T11:12:19",
+    "b58ebe591bfa3d30cd7df7d9": "2026-12-04T11:12:19"
   },
   "titles": [
-    [
-      "corning glw svp stefan becker donates 126 shares in form 4 filing stock titan",
-      "2026-05-15"
-    ],
-    [
-      "form 4 alaska air group inc insider trading activity stock titan",
-      "2026-05-15"
-    ],
-    [
-      "form 4 akamai technologies inc insider trading activity stock titan",
-      "2026-05-15"
-    ],
-    [
-      "form 4 dwave quantum inc insider trading activity stock titan",
-      "2026-05-15"
-    ],
-    [
-      "corning nyse glw svp verkleeren sells 10000 shares at 20777 average stock titan",
-      "2026-05-15"
-    ],
-    [
-      "post holdings post director sells 6186 shares in openmarket trade stock titan",
-      "2026-05-15"
-    ],
-    [
-      "form 4 innodata inc insider trading activity stock titan",
-      "2026-05-15"
-    ],
-    [
-      "cactus whd director mcgovern sells 12000 shares in openmarket trade stock titan",
-      "2026-05-15"
-    ],
-    [
-      "성장률 좋아졌는데 금리도 쑥한은 5월 금통위서 인상 카드 만지나",
-      "2026-05-15"
-    ],
-    [
-      "kevin warsh is set to lead a fed thats divided about interest rates investopedia",
-      "2026-05-15"
-    ],
-    [
-      "the economy that kevin warsh the federal reserves new chair is inheriting",
-      "2026-05-15"
-    ],
-    [
-      "정치인 거래정책 리포트 20260515",
-      "2026-05-15"
-    ],
-    [
-      "stock trade disclosure reveals trump made massive gains on big tech bets",
-      "2026-05-16"
-    ],
-    [
-      "trump misses deadline to disclose tens of millions of dollars in stock trades the washington post",
-      "2026-05-16"
-    ],
-    [
-      "oracle stock orcl opinions on trumps q1 2026 trades disclosure quiver quantitative",
-      "2026-05-16"
-    ],
-    [
-      "insider buying signals should you follow the csuite gotrade",
-      "2026-05-16"
-    ],
-    [
-      "mark bunnage sells shares at vrtx nasdaq vrtx in form 144 filing stock titan",
-      "2026-05-16"
-    ],
-    [
-      "form 4 hilltop holdings inc insider trading activity stock titan",
-      "2026-05-16"
-    ],
-    [
-      "form 4 somnigroup international inc insider trading activity stock titan",
-      "2026-05-16"
-    ],
-    [
-      "director at formfactor nasdaq form sells 4009 shares in openmarket trade stock titan",
-      "2026-05-16"
-    ],
-    [
-      "form 4 circle internet group inc insider trading activity stock titan",
-      "2026-05-16"
-    ],
-    [
-      "form 4 enphase energy inc insider trading activity stock titan",
-      "2026-05-16"
-    ],
-    [
-      "form 4 ew scripps co insider trading activity stock titan",
-      "2026-05-16"
-    ],
-    [
-      "caterpillar nyse cat executive sells 12605 shares after option exercise stock titan",
-      "2026-05-16"
-    ],
-    [
-      "form 4 h2o america insider trading activity stock titan",
-      "2026-05-16"
-    ],
-    [
-      "form 4 cvs health corp insider trading activity stock titan",
-      "2026-05-16"
-    ],
-    [
-      "newmont nem director awarded 1645 dsus holds 8692 shares stock titan",
-      "2026-05-16"
-    ],
-    [
-      "regional management rm evp granted 5125 common shares in form 4 filing stock titan",
-      "2026-05-16"
-    ],
-    [
-      "form 4 jpmorgan chase co insider trading activity stock titan",
-      "2026-05-16"
-    ],
-    [
-      "trump pivots from bonds to buying hundreds of individual corporate stocks",
-      "2026-05-16"
-    ],
-    [
-      "fed rate cuts are over expect hikes as stagflation is ready to strike 247 wall st",
-      "2026-05-16"
-    ],
-    [
-      "takeaways from fed chair jerome powells tenure as he steps down abc news breaking news latest news and videos",
-      "2026-05-16"
-    ],
-    [
-      "김진일 금통위원 금리 보험 차원에서라도 반 클릭 높은 게 낫다",
-      "2026-05-16"
-    ],
-    [
-      "김진일 신임 금통위원 고유가로 인플레 우려 고조",
-      "2026-05-16"
-    ],
-    [
-      "국채금리 418환율 1500원 턱밑코스피 8000선 돌파 후 급락 이코노미트리뷴",
-      "2026-05-16"
-    ],
-    [
-      "정치인 거래정책 리포트 20260516",
-      "2026-05-16"
-    ],
-    [
-      "stock trades reveal trump made massive gains on big tech bets",
-      "2026-05-17"
-    ],
-    [
-      "form 4 prothena corp public ltd co insider trading activity stock titan",
-      "2026-05-17"
-    ],
-    [
-      "form 4a a10 networks inc amended insider trading activity stock titan",
-      "2026-05-17"
-    ],
-    [
-      "digitalocean docn 10 owner affiliates sell 33m shares at 15030 stock titan",
-      "2026-05-17"
-    ],
-    [
-      "form 4 rbb bancorp insider trading activity stock titan",
-      "2026-05-17"
-    ],
-    [
-      "form 4 shattuck labs inc insider trading activity stock titan",
-      "2026-05-17"
-    ],
-    [
-      "snap snap cto robert murphy sells 4m shares gifts 12m under plan stock titan",
-      "2026-05-17"
-    ],
     [
       "100억 테크 자산가 民김영빈두나무 주식만 71억 디트news24",
       "2026-05-17"
@@ -21409,6 +21241,158 @@
     [
       "정치인 거래정책 리포트 20261203",
       "2026-12-03"
+    ],
+    [
+      "nancy pelosis stock trades just got beaten national review",
+      "2026-12-04"
+    ],
+    [
+      "pa lawmakers want to ban congress from stock trading they traded up to 153 million this session",
+      "2026-12-04"
+    ],
+    [
+      "on the day he sold stock under a trading plan spyre syres cfo exercised options at 1450 a share stock titan",
+      "2026-12-04"
+    ],
+    [
+      "jcap jefferson capital inc filed sec form 8k entry into a quantisnow",
+      "2026-12-04"
+    ],
+    [
+      "ptl zyn 10k form and latest sec filings 2026 marketbeat",
+      "2026-12-04"
+    ],
+    [
+      "seagate ceo plans 507m stock sale after offloading 1259m in 3 months mlqai",
+      "2026-12-04"
+    ],
+    [
+      "under a trading plan randhawa exercised options at 1788 to 2207 and sold dianthus therapeutics dnth shares stock titan",
+      "2026-12-04"
+    ],
+    [
+      "american financial group afg carl h lindner iii proposes sale of 90000 afg shares quantisnow",
+      "2026-12-04"
+    ],
+    [
+      "hang feng technology innovation fofo sells 15 million shares for 60m to a nonus investor quantisnow",
+      "2026-12-04"
+    ],
+    [
+      "to cover tax withholding on vesting rackspace rxt cfo marino sold 52161 shares stock titan",
+      "2026-12-04"
+    ],
+    [
+      "brookfield wealth solutions bnt sec form 4 filed by chief investment officer lorilla lorenzo fernando m quantisnow",
+      "2026-12-04"
+    ],
+    [
+      "after exercising options at 834 the cfo of solgel technologies slgl sold shares at 250 each stock titan",
+      "2026-12-04"
+    ],
+    [
+      "venu holding venu ceo roth bought 1329 shares for 1861 at 140 quantisnow",
+      "2026-12-04"
+    ],
+    [
+      "an automatic sale of 8386 shares covered tax withholding for rackspace rxt ceo kandiah stock titan",
+      "2026-12-04"
+    ],
+    [
+      "idt chair jonas gifted 420 shares form 4 quantisnow",
+      "2026-12-04"
+    ],
+    [
+      "at 2050 a share the hf holders sold class a stock in claritev ctev stock titan",
+      "2026-12-04"
+    ],
+    [
+      "after a planned sale at 600 a share seagate stx legal chief james ci lee held 799 shares directly stock titan",
+      "2026-12-04"
+    ],
+    [
+      "viking holdings vik required dash to sell 3726 shares to cover tax withholding on vested stock grants stock titan",
+      "2026-12-04"
+    ],
+    [
+      "to cover tax withholding ceo reeves sold 4905 shares as required by fold holdings fld stock titan",
+      "2026-12-04"
+    ],
+    [
+      "under a trading plan a spyre therapeutics syre executive exercised options at 1450 and sold shares above 100 stock titan",
+      "2026-12-04"
+    ],
+    [
+      "to cover taxes on vesting stock awards rackspace rxt hr chief tealguess sold 76033 shares stock titan",
+      "2026-12-04"
+    ],
+    [
+      "american well amwl cfo hirschhorn sold 14099 shares in an automatic sale to cover taxes on vested stock stock titan",
+      "2026-12-04"
+    ],
+    [
+      "at 180 apiece director stat sold 1389 palantir pltr shares under a trading plan stock titan",
+      "2026-12-04"
+    ],
+    [
+      "over two days the chief legal officer of stubhub stub sold 75000 shares stock titan",
+      "2026-12-04"
+    ],
+    [
+      "lawsuit seeks 31 billion in refunds from us for expired global tariffs",
+      "2026-12-04"
+    ],
+    [
+      "canada taking trumps threat of new tariffs seriously negotiator says yahoo finance canada",
+      "2026-12-04"
+    ],
+    [
+      "new us tariffs on china goods sets up another transpacific shipping rush freightwaves",
+      "2026-12-04"
+    ],
+    [
+      "its really hard to see how trumps tariff regime survives talking points memo",
+      "2026-12-04"
+    ],
+    [
+      "us midterm results could open door to interim trade deal top negotiator says the globe and mail",
+      "2026-12-04"
+    ],
+    [
+      "trumps expired tariffs face suit for 31 billion in refunds the seattle times",
+      "2026-12-04"
+    ],
+    [
+      "traders eye jobs data as test for rate volatility and fed path",
+      "2026-12-04"
+    ],
+    [
+      "fed interest rate outlook set to test us stock markets rebound",
+      "2026-12-04"
+    ],
+    [
+      "fed rate decisions since the 1980s what happened to stocks next wftv",
+      "2026-12-04"
+    ],
+    [
+      "the fed is ready to raise interest rates could the november jobs report throw a curveball",
+      "2026-12-04"
+    ],
+    [
+      "apollos torsten slok delivers blunt warning to fed chair kevin warsh",
+      "2026-12-04"
+    ],
+    [
+      "dollar edges higher on fed rate hike expectations",
+      "2026-12-04"
+    ],
+    [
+      "a fed rate hike is widely expected next week another one in early 2027 is also likely now poll shows",
+      "2026-12-04"
+    ],
+    [
+      "정치인 거래정책 리포트 20261204",
+      "2026-12-04"
     ]
   ],
   "seen_urls": {}
