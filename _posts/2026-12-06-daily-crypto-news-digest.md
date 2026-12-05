@@ -208,7 +208,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-06 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">Binance announces post-quantum upgrade for blockchain security</a>
-<p class="news-desc">The plan includes a cold-wallet migration and at least $10 million for blockchain security work.</p>
+<p class="news-desc">바이낸스는 콜드월렛 보유 자산을 이전에 사용하지 않은 블록체인 주소로 이동하는 것을 포함하는 포스트퀀텀 보안 업그레이드를 발표합니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
@@ -304,7 +304,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-06 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies" class="news-title" target="_blank" rel="noopener noreferrer">If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know</a>
-<p class="news-desc">As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help cause.</p>
+<p class="news-desc">AI으로 인해 사이버 공격이 더 저렴하고 빨라짐에 따라 대기업에서는 위반에 대한 법적 영향이 커지는 것을 고민하고 있습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>
