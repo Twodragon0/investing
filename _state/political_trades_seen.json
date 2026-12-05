@@ -1,51 +1,5 @@
 {
   "seen": {
-    "a9ba822105a367d95448df38": "2026-11-05T17:34:27",
-    "93a44d005a359de9cb9adefa": "2026-11-05T17:34:27",
-    "969f64be19449227cde1f16a": "2026-11-05T17:34:27",
-    "1698f1a5fde85f1b55383395": "2026-11-05T17:34:27",
-    "0d0365a0e83fdc9eaf599a3f": "2026-11-05T17:34:27",
-    "c88ccbe4df123e1391736d4f": "2026-11-05T17:34:27",
-    "3250db0f43b4c3f664cc886d": "2026-11-05T17:34:27",
-    "2d3f4fc960f2ef126bc9af97": "2026-11-05T17:34:27",
-    "7f1a070c16a7817ba0f8e11d": "2026-11-05T17:34:27",
-    "761d48a98466123efcbf950d": "2026-11-05T17:34:27",
-    "c57dbe1352d293c341a8debe": "2026-11-05T17:34:27",
-    "c3d5eece94c55e1e098e1e48": "2026-11-05T17:34:27",
-    "22dc17bdf562b4b70872f97d": "2026-11-05T17:34:27",
-    "a569aa119f8a6c9815743939": "2026-11-05T17:34:27",
-    "c9bcebc7708e1601a0335b20": "2026-11-05T17:34:27",
-    "322c69671aa8bb8679fd1eda": "2026-11-05T17:34:27",
-    "8eb7c9ed29ac3b0599e4f20d": "2026-11-05T17:34:27",
-    "2b706ba3858ec3f057dac47c": "2026-11-05T17:34:27",
-    "5b2d690a4186c2cead6ba58b": "2026-11-05T17:34:27",
-    "8be7e75dbaaf73ee4e5ffc4a": "2026-11-05T17:34:27",
-    "252dfb64442a809769530da1": "2026-11-05T17:34:27",
-    "7a8cbc45983a57373a620443": "2026-11-05T17:34:27",
-    "c564f17fa2d8270e5dc901b4": "2026-11-05T17:34:27",
-    "e5b00636f50431714b606032": "2026-11-05T17:34:27",
-    "cfb3e6fb0efcc1c51725dff8": "2026-11-05T17:34:27",
-    "a041e9e6cfe94a3fa542f3e4": "2026-11-05T17:34:27",
-    "3d3f51dd3fecd116aa1163fc": "2026-11-05T17:34:27",
-    "0553d09882e2a77108051469": "2026-11-05T17:34:27",
-    "dbdef26ae556d52329e61591": "2026-11-05T17:34:27",
-    "04fbcc2fcba85e927841cfbb": "2026-11-05T17:34:27",
-    "08cdc58c64f2410f58274f20": "2026-11-05T17:34:27",
-    "498177a9a80d0a31485a3c2e": "2026-11-05T17:34:27",
-    "af656979af3ff0193fc40f92": "2026-11-05T17:34:27",
-    "942bc066ffebe9a8a386d720": "2026-11-05T17:34:27",
-    "61148b23de42ef7ab8ed192e": "2026-11-05T17:34:27",
-    "f68cc87ece618ce57f2a7405": "2026-11-05T17:34:27",
-    "67623ee63ac5321a47d58b5f": "2026-11-05T17:34:27",
-    "3d515cfd822888454671b065": "2026-11-05T17:34:27",
-    "a52ae40c802941602a770f93": "2026-11-05T17:34:27",
-    "8b4fe61ef32ae50c2e3bb710": "2026-11-05T17:34:27",
-    "70fa36e629327ee7565d4cec": "2026-11-05T17:34:27",
-    "3803cb80ad33948b65770d72": "2026-11-05T17:34:27",
-    "b6369fb75c7fae332ef242fd": "2026-11-05T17:34:27",
-    "b625c82bda3a79df54166125": "2026-11-05T17:34:27",
-    "6416c137756c4ee8db24f646": "2026-11-05T17:34:27",
-    "2c94da039ccacac4ccf99527": "2026-11-05T17:34:27",
     "cc4211e59e40f6d2227f574b": "2026-11-06T16:54:05",
     "9e123725ea8dc7e63f440a2a": "2026-11-06T16:54:05",
     "84ceb5b3f708b738610200cc": "2026-11-06T16:54:05",
@@ -1201,113 +1155,33 @@
     "4c218fbea7eeb7779d7cdc7d": "2026-12-05T03:45:37",
     "e6bd5fa8d3989ab5e3bf048c": "2026-12-05T03:45:37",
     "dd1c124a4bdf039e24f37d38": "2026-12-05T03:45:37",
-    "e42680fa2d1ef071b52f6204": "2026-12-05T03:45:37"
+    "e42680fa2d1ef071b52f6204": "2026-12-05T03:45:37",
+    "26c1c7b4c12effc46da54cae": "2026-12-05T18:19:25",
+    "2417400dfbc67718ea0c9f0f": "2026-12-05T18:19:25",
+    "8ab0fe9bd864283ab14901cd": "2026-12-05T18:19:25",
+    "ab965de947f3ff106265a50c": "2026-12-05T18:19:25",
+    "e1514c49c35959b1f0391385": "2026-12-05T18:19:25",
+    "e1671b88758e0bb40064ef09": "2026-12-05T18:19:25",
+    "da77630b0bf06178ecfb37ab": "2026-12-05T18:19:25",
+    "4c7778cb228e835c145c8415": "2026-12-05T18:19:25",
+    "7848564e5ce1a3ef4c91a72b": "2026-12-05T18:19:25",
+    "7a2719e128c94247da020a19": "2026-12-05T18:19:25",
+    "e706a06a1cbbfcb806f70c18": "2026-12-05T18:19:25",
+    "30508b4b69b7e978b6f1a2d1": "2026-12-05T18:19:25",
+    "d69640481bf42b3db220dc5f": "2026-12-05T18:19:25",
+    "aadaa6135def1ba42715b818": "2026-12-05T18:19:25",
+    "2914e6fcd6743d689133f4a5": "2026-12-05T18:19:25",
+    "21fdc51863b491bfe283b745": "2026-12-05T18:19:25",
+    "41edf95cbf2db92c4b48dff7": "2026-12-05T18:19:25",
+    "b05e4aa7062afef94dc9a909": "2026-12-05T18:19:25",
+    "d5d046994fe06c7ae06ab256": "2026-12-05T18:19:25",
+    "29e0b9b3d7fa57632db0b461": "2026-12-05T18:19:25",
+    "7c9f916869ade8997e0050d1": "2026-12-05T18:19:25",
+    "7964ce359042538aab727fa8": "2026-12-05T18:19:25",
+    "b1fb367f3d5517f19dd91dc3": "2026-12-05T18:19:25",
+    "bcba7af794cb801f6a5db89c": "2026-12-05T18:19:25"
   },
   "titles": [
-    [
-      "form 4 mplx lp insider trading activity stock titan",
-      "2026-05-20"
-    ],
-    [
-      "form 4 first business financial services inc insider trading activity stock titan",
-      "2026-05-20"
-    ],
-    [
-      "pattern group ptrn director awarded 11356 rsus in stock grant stock titan",
-      "2026-05-20"
-    ],
-    [
-      "form 4 formfactor inc insider trading activity stock titan",
-      "2026-05-20"
-    ],
-    [
-      "form 4 mcgrath rentcorp insider trading activity stock titan",
-      "2026-05-20"
-    ],
-    [
-      "director at invesco nyse ivz awarded 8112 company common shares stock titan",
-      "2026-05-20"
-    ],
-    [
-      "freshpet frpt ceo william cyr sells 94k shares exercises 168k options stock titan",
-      "2026-05-20"
-    ],
-    [
-      "director at vistra nyse vst receives 1268share equity grant in latest filing stock titan",
-      "2026-05-20"
-    ],
-    [
-      "form 4 cloudflare inc insider trading activity stock titan",
-      "2026-05-20"
-    ],
-    [
-      "director at liveramp nyse ramp gets 1299share stock award stock titan",
-      "2026-05-20"
-    ],
-    [
-      "director at sempra nyse sre sells 2600 shares in openmarket trade stock titan",
-      "2026-05-20"
-    ],
-    [
-      "trump orders government fed to review crypto firms access to payment rails coindesk",
-      "2026-05-20"
-    ],
-    [
-      "trump says kevin warsh can set interest rates independently at the fed",
-      "2026-05-20"
-    ],
-    [
-      "warsh will do what he wants trump refrains from pushing fed rate cuts ndtv profit",
-      "2026-05-20"
-    ],
-    [
-      "연내 2회 인상으로 기우는 추k점도표 30에 점 몇개 찍히나 마켓인",
-      "2026-05-20"
-    ],
-    [
-      "한국은행의 새 과제 금리보다 설명이다마은성의 경제돋보기",
-      "2026-05-20"
-    ],
-    [
-      "기준금리 오르면 금융사 주가 오른다변동성nim 관리에 글쎄",
-      "2026-05-20"
-    ],
-    [
-      "정치인 거래정책 리포트 20260520",
-      "2026-05-20"
-    ],
-    [
-      "heres how nancy pelosi beat the stock market and warren buffett",
-      "2026-05-21"
-    ],
-    [
-      "form 4 ducommun inc de insider trading activity stock titan",
-      "2026-05-21"
-    ],
-    [
-      "form 4 eastern bankshares inc insider trading activity stock titan",
-      "2026-05-21"
-    ],
-    [
-      "zhou ying snal adds 500 class a shares reports large class b holdings stock titan",
-      "2026-05-21"
-    ],
-    [
-      "form 4 liberty energy inc insider trading activity stock titan",
-      "2026-05-21"
-    ],
-    [
-      "form 4 rhythm pharmaceuticals inc insider trading activity stock titan",
-      "2026-05-21"
-    ],
-    [
-      "form 4 fastly inc insider trading activity stock titan",
-      "2026-05-21"
-    ],
-    [
-      "form 4 eastern bankshares inc insider trading activity stock titan",
-      "2026-05-21"
-    ],
     [
       "form 4 kura oncology inc insider trading activity stock titan",
       "2026-05-21"
@@ -21307,6 +21181,102 @@
     [
       "정치인 거래정책 리포트 20261205",
       "2026-12-05"
+    ],
+    [
+      "house gop looks to extend stock trading restrictions to the president and supreme court pbs",
+      "2026-12-06"
+    ],
+    [
+      "triller group inc warrant insider trading activity stock titan",
+      "2026-12-06"
+    ],
+    [
+      "comcast corp insider trading activity stock titan",
+      "2026-12-06"
+    ],
+    [
+      "corebridge financial inc insider trading activity stock titan",
+      "2026-12-06"
+    ],
+    [
+      "csw industrials inc insider trading activity stock titan",
+      "2026-12-06"
+    ],
+    [
+      "agnc investment corp insider trading activity stock titan",
+      "2026-12-06"
+    ],
+    [
+      "zoominfo technologies inc insider trading activity stock titan",
+      "2026-12-06"
+    ],
+    [
+      "biocardia inc warrant insider trading activity stock titan",
+      "2026-12-06"
+    ],
+    [
+      "core scientific inc tranche 2 warrants insider trading activity stock titan",
+      "2026-12-06"
+    ],
+    [
+      "popular inc popular capital tr ii 6125 insider trading activity stock titan",
+      "2026-12-06"
+    ],
+    [
+      "ssrm form 4 alan krusi granted 1149 deferred share units stock titan",
+      "2026-12-06"
+    ],
+    [
+      "air t inc air t funding alpha income trust preferred securities insider trading activity stock titan",
+      "2026-12-06"
+    ],
+    [
+      "its just an empty tax small retailers reel from trump tariffs as holiday season heats up",
+      "2026-12-06"
+    ],
+    [
+      "trumps threat to double canadian auto tariffs to 50 from january 1 has ottawa scrambling we have to take seriously everything",
+      "2026-12-06"
+    ],
+    [
+      "trumps china trade war why tariffs really wont bring back american manufacturing vox",
+      "2026-12-06"
+    ],
+    [
+      "trump invokes reagan as he defends iran war tariffs amid political setbacks abc15 arizona",
+      "2026-12-06"
+    ],
+    [
+      "walmart cut prices tjx funded bonuses how 19 companies are spending their trump tariff refunds fortune",
+      "2026-12-06"
+    ],
+    [
+      "영암 공직자 재산공개 11명 평균 7억9천만원 영암열린신문",
+      "2026-12-06"
+    ],
+    [
+      "fed interestrate decision a december hike is expected what comes next",
+      "2026-12-06"
+    ],
+    [
+      "the fed is expected to raise interest rates dec 9 heres what you can do now the washington post",
+      "2026-12-06"
+    ],
+    [
+      "treasuries rise after weak jobs report pares fed ratehike bets",
+      "2026-12-06"
+    ],
+    [
+      "federal reserve a december rate hike looks almost certain heres how im investing through it the motley fool",
+      "2026-12-06"
+    ],
+    [
+      "fed likely to forge ahead with rate hikes despite warnings from wall street",
+      "2026-12-06"
+    ],
+    [
+      "정치인 거래정책 리포트 20261206",
+      "2026-12-06"
     ]
   ],
   "seen_urls": {}
