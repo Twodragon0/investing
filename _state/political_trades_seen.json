@@ -1,68 +1,5 @@
 {
   "seen": {
-    "8a4cd1fd9a4de6248919d6a0": "2026-11-04T17:30:14",
-    "54f3fae871795e0c8af8c935": "2026-11-04T17:30:14",
-    "424a91b05559a9f111fce9a9": "2026-11-04T17:30:14",
-    "73f2a5d05e2db8eebc3a9d7c": "2026-11-04T17:30:14",
-    "d1fef0036a4096e8a6ce144d": "2026-11-04T17:30:14",
-    "670913125bf54f610afdda2d": "2026-11-04T17:30:14",
-    "2693645640b5fe46ff41b172": "2026-11-04T17:30:14",
-    "5cdd42314118db60451714d7": "2026-11-04T17:30:14",
-    "c20c09ba27e02c0767374403": "2026-11-04T17:30:14",
-    "48d0960e0677f8dce3610b0f": "2026-11-04T17:30:14",
-    "07ab58199ff9e22380316ea2": "2026-11-04T17:30:14",
-    "8c5e59c84cdf45c9c99d35c8": "2026-11-04T17:30:14",
-    "ed7c31d043f9d85b5bd86b07": "2026-11-04T17:30:14",
-    "f0346a4a8c47df991ca54c35": "2026-11-04T17:30:14",
-    "c4fad7a9b940c6129a564a1d": "2026-11-04T17:30:14",
-    "5ec740ac7de632a512ba31e9": "2026-11-04T17:30:14",
-    "c920ee62f4fac59111358f52": "2026-11-04T17:30:14",
-    "bed36f9362f6df566f683b75": "2026-11-04T17:30:14",
-    "ad277db547d368be628354c0": "2026-11-04T17:30:14",
-    "fe119ce7e6dcd27adc0ac09d": "2026-11-04T17:30:14",
-    "acb66c2db799e98db431a9d6": "2026-11-04T17:30:14",
-    "90758aedef70294d0015cf9c": "2026-11-04T17:30:14",
-    "ca45e530df1550a51ca80759": "2026-11-04T17:30:14",
-    "b73af59a1b07bd355940c524": "2026-11-04T17:30:14",
-    "f9e7495fc12ee9f3c0f76c02": "2026-11-04T17:30:14",
-    "3a0f0b2d84db42c1a8fdcf43": "2026-11-04T17:30:14",
-    "5e356ea658fed198cc602838": "2026-11-04T17:30:14",
-    "4f822f52c9b3cfbef2239953": "2026-11-04T17:30:14",
-    "aafb7615fc005db276b7eaa0": "2026-11-04T17:30:14",
-    "8539dbc774a090bc3ceed73c": "2026-11-04T17:30:14",
-    "7e4790ae285f6479581615a6": "2026-11-04T17:30:14",
-    "e4f4661f8b13e939dbae1798": "2026-11-04T17:30:14",
-    "8aaeafc6744a3c862f234d4c": "2026-11-04T17:30:14",
-    "f03d3a9d1414455b9bf19d6d": "2026-11-04T17:30:14",
-    "1df0e3af4dfb311b908f8973": "2026-11-04T17:30:14",
-    "f568d3268b249ea63a3ec941": "2026-11-04T17:30:14",
-    "e4f4afa2aba049492d9158da": "2026-11-04T17:30:14",
-    "56a3388f2a688e8d30e627cf": "2026-11-04T17:30:14",
-    "649598f835a9895b358a34c9": "2026-11-04T17:30:14",
-    "4b3e79647bd275377ffd1115": "2026-11-04T17:30:14",
-    "adf276ba465b1d87da1f93bd": "2026-11-04T17:30:14",
-    "97e455f324ed20cdf2f25e21": "2026-11-04T17:30:14",
-    "9d4e84ce79c84b72367304fd": "2026-11-04T17:30:14",
-    "276d3fac88d9259ea25c82b5": "2026-11-04T17:30:14",
-    "89ad5552673c396c6aa34f9f": "2026-11-04T17:30:14",
-    "6b0ec659f009bbf29d367e00": "2026-11-04T17:30:14",
-    "c17ab93d67476b77b394b924": "2026-11-04T17:30:14",
-    "cfd881548f218ed7584cb5ca": "2026-11-04T17:30:14",
-    "d3f450b47e4f84306bbbd17e": "2026-11-04T17:30:14",
-    "11bcddac2a58c2107e3f6170": "2026-11-04T17:30:14",
-    "bf60bd4d1c9ced838261aa38": "2026-11-04T17:30:14",
-    "b9fe1a8f05b4a66a1fc02735": "2026-11-04T17:30:14",
-    "46e0d277c8a887436567dce4": "2026-11-04T17:30:14",
-    "14b774fb5181edcc550ac44c": "2026-11-04T17:30:14",
-    "3388d0f5a9f48452f22c6471": "2026-11-04T17:30:14",
-    "407c940d87b669061a126a6e": "2026-11-04T17:30:14",
-    "0ed428de5ed1e1d49e363ee5": "2026-11-04T17:30:14",
-    "2b9b3a8d57f6ea94d2edfdab": "2026-11-04T17:30:14",
-    "da6ffb0b3025c95fdec8eb3c": "2026-11-04T17:30:14",
-    "bf9fa6bca73b9e5565fc487c": "2026-11-04T17:30:14",
-    "87c3330521dc8092c4d9e40e": "2026-11-04T17:30:14",
-    "b118ed7d9feb86ea3524c8e9": "2026-11-04T17:30:14",
-    "a37a50323dd1ae42b8d8d551": "2026-11-04T17:30:14",
     "a9ba822105a367d95448df38": "2026-11-05T17:34:27",
     "93a44d005a359de9cb9adefa": "2026-11-05T17:34:27",
     "969f64be19449227cde1f16a": "2026-11-05T17:34:27",
@@ -1239,161 +1176,34 @@
     "cd59ced908e09626e52fba97": "2026-12-04T11:12:19",
     "f5e00debaec92eb32df14642": "2026-12-04T11:12:19",
     "1c30fe00adbb9caaf63c2541": "2026-12-04T11:12:19",
-    "b58ebe591bfa3d30cd7df7d9": "2026-12-04T11:12:19"
+    "b58ebe591bfa3d30cd7df7d9": "2026-12-04T11:12:19",
+    "483cc07509ba8964a8dc2aca": "2026-12-05T03:45:37",
+    "6383f2580b0dc470a9650f9b": "2026-12-05T03:45:37",
+    "a796f134fd8638c67213d0a7": "2026-12-05T03:45:37",
+    "7fe82267b13fbb7ed21b6711": "2026-12-05T03:45:37",
+    "bbade01307eb882f826a7112": "2026-12-05T03:45:37",
+    "a93292eb97af1c331554623c": "2026-12-05T03:45:37",
+    "015730270461cc37f26ed5c7": "2026-12-05T03:45:37",
+    "fa09cd8435987d9463de01e5": "2026-12-05T03:45:37",
+    "ccef93147e4366267ffcba08": "2026-12-05T03:45:37",
+    "1717a3898cd0a18714daf394": "2026-12-05T03:45:37",
+    "8e9b695795396844919062b7": "2026-12-05T03:45:37",
+    "52516e0d91eadcb0128e7cb0": "2026-12-05T03:45:37",
+    "85a3a057db27743a95668e79": "2026-12-05T03:45:37",
+    "cec2e04ec47f7cc876544f9b": "2026-12-05T03:45:37",
+    "eedcb6b01f892ea1649681aa": "2026-12-05T03:45:37",
+    "fd1cceae869e33201fc67f2d": "2026-12-05T03:45:37",
+    "01172f1f19d7cde0ee274dad": "2026-12-05T03:45:37",
+    "069a04ea21403b513fb8a8c2": "2026-12-05T03:45:37",
+    "457faf9d9b98ad3a6c660406": "2026-12-05T03:45:37",
+    "521f8b3904fbe30ca670acce": "2026-12-05T03:45:37",
+    "43d5fffaae9f032f61aba0ff": "2026-12-05T03:45:37",
+    "4c218fbea7eeb7779d7cdc7d": "2026-12-05T03:45:37",
+    "e6bd5fa8d3989ab5e3bf048c": "2026-12-05T03:45:37",
+    "dd1c124a4bdf039e24f37d38": "2026-12-05T03:45:37",
+    "e42680fa2d1ef071b52f6204": "2026-12-05T03:45:37"
   },
   "titles": [
-    [
-      "100억 테크 자산가 民김영빈두나무 주식만 71억 디트news24",
-      "2026-05-17"
-    ],
-    [
-      "이재명정부 대통령실 고위공직자 첫 재산공개 월간조선",
-      "2026-05-17"
-    ],
-    [
-      "kevin warsh comes into the fed facing a big family fight over cutting interest rates",
-      "2026-05-17"
-    ],
-    [
-      "breakingviews vanishing fed rate cuts could buy time for warsh",
-      "2026-05-17"
-    ],
-    [
-      "심상치 않은 물가 한숨 돌린 성장한은 금리 인상 시계 빨라지나 글로벌경제신문",
-      "2026-05-17"
-    ],
-    [
-      "정치인 거래정책 리포트 20260517",
-      "2026-05-17"
-    ],
-    [
-      "opendoor technologies stock open opinions on profitability disclosure quiver quantitative",
-      "2026-05-18"
-    ],
-    [
-      "eric trump says family assets invested in broad market indexes trumps own disclosure lists 3642 individual trades",
-      "2026-05-18"
-    ],
-    [
-      "trump draws ethics scrutiny over aggressive big tech trading portfolio las vegas sun",
-      "2026-05-18"
-    ],
-    [
-      "general electric stock ge opinions on trumps portfolio disclosure quiver quantitative",
-      "2026-05-18"
-    ],
-    [
-      "한은 금리 점도표 5월에 얼마나 올라갈까 메트로신문",
-      "2026-05-18"
-    ],
-    [
-      "정치인 거래정책 리포트 20260518",
-      "2026-05-18"
-    ],
-    [
-      "sen john fetterman blames stock act violation on administrative error news of the united states notus",
-      "2026-05-19"
-    ],
-    [
-      "fetterman says administrative error to blame for law violation spotlight pa",
-      "2026-05-19"
-    ],
-    [
-      "mike johnson says lawmakers 174k salaries arent enough",
-      "2026-05-19"
-    ],
-    [
-      "lasr nasdaq lasr holder files to sell 1565 vested shares recent insider sales listed stock titan",
-      "2026-05-19"
-    ],
-    [
-      "form 4 teads holding co insider trading activity stock titan",
-      "2026-05-19"
-    ],
-    [
-      "form 4 teads holding co insider trading activity stock titan",
-      "2026-05-19"
-    ],
-    [
-      "form 4 medpace holdings inc insider trading activity stock titan",
-      "2026-05-19"
-    ],
-    [
-      "form 4 teads holding co insider trading activity stock titan",
-      "2026-05-19"
-    ],
-    [
-      "dhi group director granted 33602 restricted shares 124 dhx insider trading stock titan",
-      "2026-05-19"
-    ],
-    [
-      "form 4 copt defense properties insider trading activity stock titan",
-      "2026-05-19"
-    ],
-    [
-      "form 4 on semiconductor corp insider trading activity stock titan",
-      "2026-05-19"
-    ],
-    [
-      "form 4 rb global inc insider trading activity stock titan",
-      "2026-05-19"
-    ],
-    [
-      "form 4 columbia banking system inc insider trading activity stock titan",
-      "2026-05-19"
-    ],
-    [
-      "director at pattern group ptrn receives 11356 rsus vesting in 2027 stock titan",
-      "2026-05-19"
-    ],
-    [
-      "form 4 dhi group inc insider trading activity stock titan",
-      "2026-05-19"
-    ],
-    [
-      "restricted stock grant boosts dhi group nyse dhx director holdings stock titan",
-      "2026-05-19"
-    ],
-    [
-      "form 4 ekso bionics holdings inc insider trading activity stock titan",
-      "2026-05-19"
-    ],
-    [
-      "form 4 columbia banking system inc insider trading activity stock titan",
-      "2026-05-19"
-    ],
-    [
-      "한국은행의 새 과제 금리보다 설명이다마은성의 경제돋보기 한경매거진북",
-      "2026-05-19"
-    ],
-    [
-      "5월 한은 점도표에 쏠린 눈금통위 긴축 신호 강화하나",
-      "2026-05-19"
-    ],
-    [
-      "정치인 거래정책 리포트 20260519",
-      "2026-05-19"
-    ],
-    [
-      "insider trading thousands of stock transactions detail trumps market grift national memo",
-      "2026-05-20"
-    ],
-    [
-      "congress trade representative brian babin just disclosed new stock trades quiver quantitative",
-      "2026-05-20"
-    ],
-    [
-      "what donald trump knows about his stock investments news of the united states notus",
-      "2026-05-20"
-    ],
-    [
-      "insider sale chief legal officer sec of pacs sells 45949 shares quiver quantitative",
-      "2026-05-20"
-    ],
-    [
-      "qs insider sells shares 53059 rsus vested on 05152026 qs stock titan",
-      "2026-05-20"
-    ],
     [
       "form 4 mplx lp insider trading activity stock titan",
       "2026-05-20"
@@ -21393,6 +21203,110 @@
     [
       "정치인 거래정책 리포트 20261204",
       "2026-12-04"
+    ],
+    [
+      "the 5 best congressional stock traders us news money",
+      "2026-12-05"
+    ],
+    [
+      "클라우드플레어 ceo 비트코인 폭락 유도자사 주가 올리려 했나",
+      "2026-12-05"
+    ],
+    [
+      "shoulder innovations si customer chief blues trust sold 11966 and 11967 shares at averages of 2212 and 2416 stock titan",
+      "2026-12-05"
+    ],
+    [
+      "jbs climbs as insider buying and completed asset deals appear to support sentiment quiver quantitative",
+      "2026-12-05"
+    ],
+    [
+      "at 7350 a share red violet rdvt president reilly sold common stock stock titan",
+      "2026-12-05"
+    ],
+    [
+      "at 7350 a share red violet rdvt cfo maclachlan sold common stock stock titan",
+      "2026-12-05"
+    ],
+    [
+      "visa v risk chief fabara sells 6902 class a shares at 42399 each stock titan",
+      "2026-12-05"
+    ],
+    [
+      "ecolab ecl cocoo cook gets options on 10483 shares at 308955 per share stock titan",
+      "2026-12-05"
+    ],
+    [
+      "a trust sold gifted shares at average prices of 4012 and 4129 life360 lif director haro reports stock titan",
+      "2026-12-05"
+    ],
+    [
+      "sailpoint sail cfo brian carolan sells 60000 shares at an average of 2492 each stock titan",
+      "2026-12-05"
+    ],
+    [
+      "veracyte vcyt chief scientific med officer febbo sells 9458 shares at an average of 3021 stock titan",
+      "2026-12-05"
+    ],
+    [
+      "after gifting 11076 shares the rankin trust held no class a shares of hamilton beach brands hbb directly stock titan",
+      "2026-12-05"
+    ],
+    [
+      "irenic acquisition corp iacqu sponsor records share grant and forfeiture stock titan",
+      "2026-12-05"
+    ],
+    [
+      "the day solgel technologies slgl rd vp toledano exercised options at 5566 he sold shares at 260 each stock titan",
+      "2026-12-05"
+    ],
+    [
+      "at 7350 per share red violet rdvt chief information officer dell sold 5500 common shares stock titan",
+      "2026-12-05"
+    ],
+    [
+      "a trust tied to ceo clark of beta technologies beta sold 45000 shares at 1798 to 1933 each stock titan",
+      "2026-12-05"
+    ],
+    [
+      "opinion 124 congress can make a deal on tariffs",
+      "2026-12-05"
+    ],
+    [
+      "trumps tariffs have a congressional achilles heel the hill",
+      "2026-12-05"
+    ],
+    [
+      "10year treasury yield slides after unexpected november decline in jobs",
+      "2026-12-05"
+    ],
+    [
+      "fed rate hike seen next week with two on tap in 2027",
+      "2026-12-05"
+    ],
+    [
+      "surprise 6000 fall in us jobs in november ahead of fed rate decision",
+      "2026-12-05"
+    ],
+    [
+      "fed rate hike seen next week with two on tap in 2027",
+      "2026-12-05"
+    ],
+    [
+      "week ahead for fx bonds fed to lead busy week of central bank decisions",
+      "2026-12-05"
+    ],
+    [
+      "shockingly bad jobs report eases fed ratehike fears slightly investors business daily",
+      "2026-12-05"
+    ],
+    [
+      "fed rate hike still on despite novembers job loss numbers mortgage professional america",
+      "2026-12-05"
+    ],
+    [
+      "정치인 거래정책 리포트 20261205",
+      "2026-12-05"
     ]
   ],
   "seen_urls": {}
