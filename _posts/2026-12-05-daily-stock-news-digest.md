@@ -33,52 +33,13 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-05 - 주식 뉴스 요약 이�
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 주식 시장 긴급: 'AI 수익성' 우려에‥코스피·코스닥 5%대 급락 - MBC 뉴스 - 180건 분석</strong><ul><li>📈 <strong>가격/시장</strong>: 코스피, 코스닥 이슈 부각</li><li>📊 <strong>매크로/금리</strong>: 국채, 연준 관련 20건</li><li>🤖 <strong>AI/기술</strong>: 하이닉스, 삼성전자 관련 30건</li><li>🔴 <strong>보안/해킹</strong>: 9건 수집</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE1FT0RvemZQeV9aZ0xOU2ljMXp6M3lBUUpkZGJaeVpRRklKYXprSnN1Unc2M21JWVp3cDh4clJMZTJFZHI4LUdfN2FUQWNzaUU0TnkwM0RJVmpLQ195dzJKYlN1NlNnZXpMZ3puN2dTZnZOY2FNRFRaVdIBeEFVX3lxTE40cVg3b1lrd0N4eHZXRlJ0OXN2LVhqSlprS3NuWnRPQk9vcTE3TUlQV0NkeW42WUJmemdQNm1kTU1WU2ZabjJtWGRkWW5rSldZQm1kRVdyQnUya095NmpLNmZIOEE2cmU4bnNkQXRUYS1DYlRMWU1RcQ?oc=5">'AI 수익성' 우려에‥코스피·코스닥 5%대 급락 - MBC 뉴스</a> <span class="p0-desc">'AI 수익성' 우려에‥코스피·코스닥 5%대 급락 MBC 뉴스</span></li><li><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vR1d5bmVLU3ZrRUU1R3l2bjBhT1BZU0xPellqYlJvNS02QTNvaFVrdHB6Y0xhRVU4TzlwYXMwWTlqZlFmQTQzY3ZzaHVUandhaF96VE9fOXF3UQ?oc=5">장마감시황]오픈AI 쇼크에 코스피·코스닥 5% 급락…사이드카 연쇄 발동</a> <span class="p0-desc">[장마감시황] 오픈AI 쇼크에 코스피·코스닥 5% 급락…사이드카 연쇄 발동 한국경제</span></li><li><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE5VSFM2bVBqOWtUU1RhTmdFczlldUF0Ukdac0VsNHpmMUNjQU5yU0pPa1pmRWJpY28wcEdldXNaZzRMMEFGNHRtRDhCazZoRjU4OThzQ2E5SWRNQ3dqZnJMQk9VdzRZeU1yZjZIQg?oc=5">국내 증시 5%대 급락 마감…코스피·코스닥 동시 매도 사이드카 - 프리진경제</a> <span class="p0-desc">국내 증시 5%대 급락 마감…코스피·코스닥 동시 매도 사이드카 프리진경제</span></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: 'AI 수익성' 우려에‥코스피·코스닥 5%대 급락 - MBC 뉴스 
-외 P0 긴급 이슈 10건이 추가 감지되었습니다. 총 180건의 뉴스 중 P1 주요 이슈도 19건 확인됩니다.
-
-### 테마별 동향
-
-- **📈 가격/시장** (57건): 코스피, 코스닥, 외국인 시장 흐름이 활발하며, 주요 가격대에서의 매물 분포를 살펴보세요.
-- **📊 매크로/금리** (20건): 국채, 연준, 달러 거시경제 지표 발표에 따른 시장 변동성 확대에 대비하세요.
-- **🤖 AI/기술** (30건): 하이닉스, 삼성전자, 반도체주 테크 동향이 시장 주도주 교체에 영향을 줄 수 있습니다.
-
-**리스크 수준 [ELEVATED]**: 주요 리스크 이벤트가 확인되었습니다. 시장 동향을 면밀히 주시하세요.
-
-### 긴급 이슈
-
-- 'AI 수익성' 우려에‥코스피·코스닥 5%대 급락 - MBC 뉴스
-- 장마감시황]오픈AI 쇼크에 코스피·코스닥 5% 급락…사이드카 연쇄 발동
-- 국내 증시 5%대 급락 마감…코스피·코스닥 동시 매도 사이드카 - 프리진경제
-
-### 주요 이슈
-
-- 주식 시장: S&P 500이 오늘 상승할 것인가, 하락할 것인가? - 스테이트 스트리트 SPDR S&P 500 ET
-- Toll Brothers, Oil-Dri Corp 등이 금요일에 수익을 보고할 예정
-- 잠재성장률 2.3%로 상향…OECD “돈 더 풀면 물가·금리 부담” 경고
-- 외 16건
-
-### 투자자 체크포인트
-
-- 한국 기사 71건, 글로벌 기사 109건 수집
-- 한국 지수: KOSPI 5,241.55(-4.56%), KOSDAQ 711.39(-5.52%), USD/KRW 1,317.76(+0.06%)
-
-
-<div class="theme-distribution">
-<div class="theme-row"><span class="theme-label">📈 가격/시장</span><div class="bar-track"><div class="bar-fill-orange bar-fill" style="width:100%"></div></div><span class="theme-count">57건</span></div>
-<div class="theme-row"><span class="theme-label">📊 매크로/금리</span><div class="bar-track"><div class="bar-fill-blue bar-fill" style="width:35%"></div></div><span class="theme-count">20건</span></div>
-<div class="theme-row"><span class="theme-label">🤖 AI/기술</span><div class="bar-track"><div class="bar-fill-purple bar-fill" style="width:53%"></div></div><span class="theme-count">30건</span></div>
-<div class="theme-row"><span class="theme-label">🔴 보안/해킹</span><div class="bar-track"><div class="bar-fill-green bar-fill" style="width:16%"></div></div><span class="theme-count">9건</span></div>
-<div class="theme-row"><span class="theme-label">🏛️ 정치/정책</span><div class="bar-track"><div class="bar-fill-red bar-fill" style="width:14%"></div></div><span class="theme-count">8건</span></div>
-</div>
-
-*기사는 여러 테마에 중복 집계될 수 있음*
-
-<picture><source srcset="{{ '/assets/images/generated/market-snapshot-2026-12-05.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/market-snapshot-2026-12-05.png' | relative_url }}" alt="market-snapshot" loading="lazy" decoding="async"></picture>
-
-
----
+- KOSPI 5,241.55 (-4.56%): 뚜렷한 하락세로 리스크 관리가 필요한 구간입니다. 프로그램 매도 및 외국인 이탈 규모를 확인하세요.
+- KOSDAQ 711.39 (-5.52%).
+- 2026-12-05 주식 시장에서 180건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,241.55(-4.56%), KOSDAQ 711.39(-5.52%), USD/KRW 1,317.76(+0.06%).
+- *미국 재무부, 유럽 채권 수익률은 급여 이후 하락 연장 미스 WSJ 미스 트레이더들이 고용 데이터, 연준의 금리 결정을 예상함에 따라 재무부 수익률은 안정적입니다.*
 
 ## 테마별 주요 뉴스
 

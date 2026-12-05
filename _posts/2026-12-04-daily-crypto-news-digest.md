@@ -42,10 +42,12 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-04 - 암호화폐 뉴스 요
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 암호화폐 긴급: 美 정부·빅테크 '암호체계 경고'…시장 공포에 비트코인 7% 급락 - 119건 분석</strong><ul><li>🟠 <strong>비트코인</strong>: 비트코인, 급락 주목</li><li>🏦 <strong>거래소</strong>: 26건 수집</li><li>📈 <strong>가격/시장</strong>: 달러, 암호화폐 주목</li><li>🟣 <strong>DeFi</strong>: 증권 관련 12건</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfWXFiS0EzRWVxdjJzRmtpVkEzbzBmV2pweDJOM1JVQUhUS2ZhX1ZfQndWTG9EejhLOGszb296Ti1yZTVUdXNpVGQtV1l1THNITi0wZ25oelBJdlhBUGVXQzF2ajJoUQ?oc=5">美 정부·빅테크 '암호체계 경고'…시장 공포에 비트코인 7% 급락</a> <span class="p0-desc">美 정부·빅테크 '암호체계 경고'…시장 공포에 비트코인 7% 급락 뉴스1</span></li><li><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE1xOWh1Wk1JWG5rYXd2Y3UzUXJaSjJUdUlobHNWX3doOEtOZnZ1NnhnbGwwRnFIazdaZTJOQ0ZHZEZnQUFwV0g3Umt4d3NyakRxVGh1WVhxTkVtVVJyOVV6TjVQNllHNmVuTWdwY21oeks?oc=5">07:53 가상자산] 비트코인, 암호체계 불안 재점화에 급락…7300만원선 - 신아일보</a> <span class="p0-desc">[07:53 가상자산] 비트코인, 암호체계 불안 재점화에 급락…7300만원선 신아일보</span></li><li><a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE5seFc4N2w4bGJXNi1iVkY2SFdQRGg3STRuMzFMQnlRY0tXN2stQWlkaW5YVkJNRV80SXZSZkRMZ0dZVHdVX0s0ODhhYy1VQWp4anZEZw?oc=5">AI가 흔드는 암호 체계…비트코인 한때 14% 폭락 [소셜픽</a> <span class="p0-desc">AI가 흔드는 암호 체계…비트코인 한때 14% 폭락 [소셜픽] JTBC</span></li></ul></div>
 
+
 ## 전체 뉴스 요약
 
 - 총 **119건** 수집
 - 주요 테마: 🟠 비트코인, 🏦 거래소, 📈 가격/시장
+- 2026-12-04 암호화폐 핵심 뉴스: 美 정부·빅테크 '암호체계 경고'…시장 공포에 비트코인 7% 급락. 총 119건 분석, 핵심 테마는 비트코인, 거래소, 가격/시장입니다
 - *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스

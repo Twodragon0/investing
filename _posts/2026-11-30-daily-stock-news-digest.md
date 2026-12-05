@@ -34,10 +34,12 @@ image_alt: "주식 시장 뉴스 종합 - 2026-11-30 - 주식 뉴스 요약 이�
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 주식 시장: 연준, 금리 부각 112건 분석</strong><ul><li>📊 <strong>매크로/금리</strong>: 연준, 금리 이슈 부각</li><li>📈 <strong>가격/시장</strong>: 조정, 삼성전자 관련 15건</li><li>🤖 <strong>AI/기술</strong>: 반도체, 엔비디아 관련 8건</li><li>🏛️ <strong>정치/정책</strong>: 선거 관련 5건</li></ul></div>
 
 
+
 ## 전체 뉴스 요약
 
 - KOSPI 4,915.68 (+3.70%): 강한 상승세로 매수 심리가 우세합니다. 외국인·기관 순매수 여부를 확인할 필요가 있습니다.
 - KOSDAQ 708.99 (+7.20%). KOSDAQ이 KOSPI 대비 강세로, 중소형주·성장주 선호 심리가 반영됩니다.
+- 2026-11-30 주식 시장에서 112건의 뉴스를 분석했습니다. 한국 시장: KOSPI 4,915.68(+3.70%), KOSDAQ 708.99(+7.20%), USD/KRW 1,333.05(-0.81%).
 - *아무것도 하지 않고 온화한 기질을 유지하는 것은 종종 신의 일이다.*
 
 ## 테마별 주요 뉴스

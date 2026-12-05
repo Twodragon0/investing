@@ -41,41 +41,13 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-05 - 암호화폐 뉴스 요
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 암호화폐 긴급: Mark Cuban은 암호화폐 속에서 비트코인 가격 폭락: '내가 틀렸습니다'라고 말합니다 - LinkedIn - 121건 분석</strong><ul><li>🟠 <strong>비트코인</strong>: 비트코인, 폭락 동향 주시</li><li>📈 <strong>가격/시장</strong>: 폭락, 급락 동향 주시</li><li>🏦 <strong>거래소</strong>: 27건 수집</li><li>🔴 <strong>보안/해킹</strong>: 15건 수집</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdXN4TWY1aWJ2eW9wTmlGOF9IdllJUmVOUndtbnJRTTNzdzEzT3RXNVBDYVNxZ2cwX0VXTjFTTUZtSzlYd3N4akxkakphcGttaG4xQ1piY1QycWhhdVU4WXhtNWVFcEhwZlZ2SWFnR0k1dmk4dnFBUERkenZRSzFrYkFGMWZCbGlXRENhb3czNC1fbDJVYTMzTDFONkFOMnYxcDZIS0VDSzNOU2lmQ1ItakFHdUU5dW1VcU1R?oc=5">Mark Cuban은 암호화폐 속에서 비트코인 가격 폭락: '내가 틀렸습니다'라고 말합니다 - LinkedIn</a> <span class="p0-desc">Mark Cuban은 암호화폐 속에서 비트코인 가격 폭락: '내가 틀렸어요'라고 말합니다. LinkedIn</span></li><li><a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxNbkdqMzlfM283eVl4OUlCZ25QZDZPUVc5MDUyU3E3OVlheDA0NWFwdlc1SkFXMWRyM2lDTkVCMGxMWUlMZlUxcHFobUF0VkVIMkR0Ylo5V2pkRnVQUGhJMHRGYkN1eldCdG1WNmZjdDJweldLX05tQlJwOGpKVmJxRFVB?oc=5">비트코인 13% 넘게 폭락…AI의 암호체계 무력화 공포감에</a> <span class="p0-desc">비트코인 13% 넘게 폭락…AI의 암호체계 무력화 공포감에 한겨레</span></li><li><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE90UEhHWGtFdWF3RzVSUFZXZlRnSVVIQ0NSWTZRVTlIeVNtZHJjMUo4VXFUeWw1UFJodXhBM0kydU9TYjNrdEdNdWtsQ1lpSXZyLW8teFZ6RlBnWGI2VjY5ZzBGUzBUekRLY1htV25ZY3liSTQ?oc=5">비트코인 급락, AI 보안 우려에 암호화폐 관련주 동반 하락 - Investing.com 한국어</a> <span class="p0-desc">비트코인 급락, AI 보안 우려에 암호화폐 관련주 동반 하락 Investing.com 한국어</span></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: Mark Cuban은 암호화폐 속에서 비트코인 가격 폭락: '내가 틀렸습니다'라고 말합니다 - LinkedIn 
-외 P0 긴급 이슈 7건이 추가 감지되었습니다. 총 121건의 뉴스 중 P1 주요 이슈도 11건 확인됩니다.
-
-### 테마별 동향
-
-- **🟠 비트코인** (60건): 비트코인, 폭락, 급락 관련 (60건) 보도 — 거래량과 펀딩비 추이에 주목할 구간입니다.
-- **📈 가격/시장** (37건): 폭락, 급락, 달러 시장 흐름이 활발하며, 주요 가격대에서의 매물 분포를 살펴보세요.
-- **🏦 거래소** (27건): binance, coinbase, quantum 관련 보도가 이어지고 있어 관련 포지션 점검이 필요합니다.
-
-**리스크 수준 [ELEVATED]**: 주요 리스크 이벤트가 확인되었습니다. 시장 동향을 면밀히 주시하세요.
-
-### 긴급 이슈
-
-- Mark Cuban은 암호화폐 속에서 비트코인 가격 폭락: '내가 틀렸습니다'라고 말합니다 - LinkedIn
-- 비트코인 13% 넘게 폭락…AI의 암호체계 무력화 공포감에
-- 비트코인 급락, AI 보안 우려에 암호화폐 관련주 동반 하락 - Investing.com 한국어
-
-### 주요 이슈
-
-- 거대 기술 암호화 경고 이후 암호화폐 시장 가치가 2조 달러 아래로 급락
-- 비트코인 '7000만원 붕괴' 뜻밖의 이유 보니…'섬뜩한 경고'
-- "기존 암호 안전하지 않다"…AI·양자 '경고' 가상화폐 '출렁'
-- 외 8건
-
-### 투자자 체크포인트
-
-- **핫 키워드**: 비트코인, AI, 이더리움
-- **주요 출처**: Binance(35건), Google News KR(15건), Cointelegraph(15건)
-- 시장 영향 가능성이 있는 거래소 공지 8건 포함
-- 프로모션성 거래소 공지 6건 제외
-
-<picture><source srcset="{{ '/assets/images/generated/news-briefing-crypto-2026-12-05.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/news-briefing-crypto-2026-12-05.png' | relative_url }}" alt="news-briefing" loading="lazy" decoding="async"></picture>
-
+- 총 **121건** 수집
+- 주요 테마: 🟠 비트코인, 📈 가격/시장, 🏦 거래소
+- 2026-12-05 암호화폐 핵심 뉴스: 비트코인은 AI 암호화 우려로 인해 2년 중 최저치를 기록했습니다.. 총 121건 분석, 핵심 테마는 비트코인, 가격/시장, 거래소입니다
+- *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스
 

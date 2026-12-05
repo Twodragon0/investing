@@ -30,45 +30,14 @@ image_alt: "소셜 미디어 동향 - 2026-12-05 - 소셜 미디어 뉴스 요�
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 소셜 긴급: 연준 금리 결정을 앞두고 11월 미국 일자리 6,000개 감소 - 36건 분석</strong><ul><li>📈 <strong>가격/시장</strong>: 코스피, 외국인 관련 15건</li><li>📊 <strong>매크로/금리</strong>: 연준, 금리 주목</li><li>🏛️ <strong>정치/정책</strong>: 이재명, 정부 동향 주시</li><li>🔵 <strong>규제/정책</strong>: 규제 동향 주시</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE83MzJ5OEQzcUZGa1lwWGkyU3FJMlJlUmRmYXlWdnJqUW04RGVwRk5Vb2l0WXhqLUtxbjNRd0dsQ1Y3aDRJRmxHZjdFTFdjMkNSbFJRRkdSZkVUcUk?oc=5">연준 금리 결정을 앞두고 11월 미국 일자리 6,000개 감소</a> <span class="p0-desc">연준 금리 결정을 앞두고 11월 미국 일자리 6,000개 감소 BBC</span></li><li><a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxOZVFDUF9neHZnVmN3MDlXc2VHN2NYNUtrVlVIN3gxbUM4ZDFnX3RxR1JENG5HZkdRY1h3X1dVSUp2OGJITEk5Qm5DQTBvYU51dGQwU091enNTLXhKNGotcUp6X0xWSExSMXhua1Z2WWhjODJRWDlXWXdIbGJkdzdDV21nREZSTmM2MEE?oc=5">연준 금리 결정: 12월 인상이 예상됩니다. 다음은 무엇입니까?</a> <span class="p0-desc">연준 금리 결정: 12월 인상이 예상됩니다. 다음은 무엇입니까? Barron's</span></li><li><a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxPVFNFcUYzVDRhT2gtOXVJR2t4YVJEOVdhNDJtaVREalRDRzJSeV9TTUxJYjljZkRxNU95dVI0bWpya29sYU1UMkVaa3VEUmRTRG5Xa1lCakdOLXpDWXRZVmFMNXFvQ0QwMVhaOFotd3JnZVpMUVQ5N09EcFhfTHJuaTBiWnN5aGw5XzR2RFhGMjY3MmQ5Nk5qaEdxQS1KS3RaZ2hmVmVqbkpWMlNfbHVldVY0WUY2QWduYlhUMDFNdzdOTnZiQVE?oc=5">연준 이자율 결정이 곧 예상됩니다.</a> <span class="p0-desc">연준 이자율 결정이 곧 예상됩니다 WZZM13.com</span></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: 연준 금리 결정을 앞두고 11월 미국 일자리 6,000개 감소 
-외 P0 긴급 이슈 3건이 추가 감지되었습니다. 총 36건의 뉴스 중 긴급 이슈를 중심으로 시장 움직임을 분석합니다.
+오늘 수집된 총 36건 중 텔레그램 0건, 소셜 2건, 정치·경제 34건으로 다양한 이슈가 주요 화제입니다.
 
-### 테마별 동향
-
-- **📈 가격/시장** (15건): 코스피, 외국인, 기관 시장 흐름이 활발하며, 주요 가격대에서의 매물 분포를 살펴보세요.
-- **📊 매크로/금리** (13건): 연준, 금리, 인플레이션 매크로 변수 (13건) — 금리·환율 방향성이 자산 배분에 핵심 변수입니다.
-- **🏛️ 정치/정책** (10건): 이재명, 정부, 트럼프 정치 이슈 (10건) — 정책 불확실성이 시장 방향성에 영향을 줄 수 있습니다.
-
-**리스크 수준 [ELEVATED]**: 주요 리스크 이벤트가 확인되었습니다. 시장 동향을 면밀히 주시하세요.
-
-### 긴급 이슈
-
-- 연준 금리 결정을 앞두고 11월 미국 일자리 6,000개 감소
-- 연준 금리 결정: 12월 인상이 예상됩니다. 다음은 무엇입니까?
-- 연준 이자율 결정이 곧 예상됩니다.
-
-### 투자자 체크포인트
-
-- 소셜 2건, 정치·경제 34건
-
-
-<div class="theme-distribution">
-<div class="theme-row"><span class="theme-label">📈 가격/시장</span><div class="bar-track"><div class="bar-fill-orange bar-fill" style="width:100%"></div></div><span class="theme-count">15건</span></div>
-<div class="theme-row"><span class="theme-label">📊 매크로/금리</span><div class="bar-track"><div class="bar-fill-blue bar-fill" style="width:87%"></div></div><span class="theme-count">13건</span></div>
-<div class="theme-row"><span class="theme-label">🏛️ 정치/정책</span><div class="bar-track"><div class="bar-fill-purple bar-fill" style="width:67%"></div></div><span class="theme-count">10건</span></div>
-<div class="theme-row"><span class="theme-label">🔵 규제/정책</span><div class="bar-track"><div class="bar-fill-green bar-fill" style="width:7%"></div></div><span class="theme-count">1건</span></div>
-<div class="theme-row"><span class="theme-label">🔷 이더리움</span><div class="bar-track"><div class="bar-fill-red bar-fill" style="width:7%"></div></div><span class="theme-count">1건</span></div>
-</div>
-
-*기사는 여러 테마에 중복 집계될 수 있음*
-
-
----
-
-<picture><source srcset="{{ '/assets/images/generated/news-briefing-social-2026-12-05.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/news-briefing-social-2026-12-05.png' | relative_url }}" alt="news-briefing" loading="lazy" decoding="async"></picture>
-
+**핵심 신호 정리**
+- 주요 테마: 다양한 이슈
+- 긴급 알림 3건에 대한 선별 모니터링
 
 ## 주요 소셜 미디어 트렌드
 
