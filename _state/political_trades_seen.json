@@ -1,40 +1,5 @@
 {
   "seen": {
-    "cc4211e59e40f6d2227f574b": "2026-11-06T16:54:05",
-    "9e123725ea8dc7e63f440a2a": "2026-11-06T16:54:05",
-    "84ceb5b3f708b738610200cc": "2026-11-06T16:54:05",
-    "6aa5599484e75ea11e3ff0d8": "2026-11-06T16:54:05",
-    "5b7775dfeb492c7781d3de34": "2026-11-06T16:54:05",
-    "2a0de98024138e622c83e6f1": "2026-11-06T16:54:05",
-    "515685de627ef710ce797f6a": "2026-11-06T16:54:05",
-    "720de500630d5b45d59e054b": "2026-11-06T16:54:05",
-    "0f58e84d16412fed62133b63": "2026-11-06T16:54:05",
-    "34a50f7cc2fedaa75104cd67": "2026-11-06T16:54:05",
-    "cee1f499488ef7d87827aa5a": "2026-11-06T16:54:05",
-    "6f1397c4c96420004ea12439": "2026-11-06T16:54:05",
-    "2fb8dbfceb84c17012f65114": "2026-11-06T16:54:05",
-    "75e59df3145eec8089b3a38b": "2026-11-06T16:54:05",
-    "54fa6b27c1e991642bd55ed7": "2026-11-06T16:54:05",
-    "7ecda139f66ceb9fb47ec5d7": "2026-11-06T16:54:05",
-    "04f53aa08d6c74f0c95f8626": "2026-11-06T16:54:05",
-    "4db62ae009a6c7c6ca5abaa5": "2026-11-06T16:54:05",
-    "dd1823eba472e7bd51860718": "2026-11-06T16:54:05",
-    "b0c969ae15217a010396143f": "2026-11-06T16:54:05",
-    "c1a0e802d0ba25118ca7f74d": "2026-11-06T16:54:05",
-    "003f3b4032a28486cab95f0d": "2026-11-06T16:54:05",
-    "0b364e89e3cbf00420a197a8": "2026-11-06T16:54:05",
-    "d08c1709c51c58d9d4a6484f": "2026-11-06T16:54:05",
-    "d6c347430f20d17c8d27fa27": "2026-11-06T16:54:05",
-    "082f3f79d7da8d0afb3380bb": "2026-11-06T16:54:05",
-    "edf950998fe03e9c3a88d4cb": "2026-11-06T16:54:05",
-    "d2c37a8dfc484730ebd13bc0": "2026-11-06T16:54:05",
-    "aa4231a2e909edc29bb6b714": "2026-11-06T16:54:05",
-    "42d1d61faa35d29a5628a097": "2026-11-06T16:54:05",
-    "a2aab8a6021f32d2a805d195": "2026-11-06T16:54:05",
-    "72efc57dde84e84b434af0e7": "2026-11-06T16:54:05",
-    "d5cd99087d6c06eb3fd55616": "2026-11-06T16:54:05",
-    "9263cd6fd54296b9e23aaa10": "2026-11-06T16:54:05",
-    "a92e7cce5b64c5e34b740c13": "2026-11-06T16:54:05",
     "f2054a56a1c6e5957afd860a": "2026-11-07T15:51:40",
     "9b03a6fe2671e8aed87e3901": "2026-11-07T15:51:40",
     "3e635732b1a0ea0aefb3cab3": "2026-11-07T15:51:40",
@@ -1179,7 +1144,24 @@
     "7c9f916869ade8997e0050d1": "2026-12-05T18:19:25",
     "7964ce359042538aab727fa8": "2026-12-05T18:19:25",
     "b1fb367f3d5517f19dd91dc3": "2026-12-05T18:19:25",
-    "bcba7af794cb801f6a5db89c": "2026-12-05T18:19:25"
+    "bcba7af794cb801f6a5db89c": "2026-12-05T18:19:25",
+    "77343efb12f69fd4131188fe": "2026-12-06T18:05:44",
+    "4a39bdfe0ca97150e51e84cc": "2026-12-06T18:05:44",
+    "35105cb157fb68424c79eba5": "2026-12-06T18:05:44",
+    "a98ab189eaf630c7f7bd2a42": "2026-12-06T18:05:44",
+    "db5931822446ec8639789b8a": "2026-12-06T18:05:44",
+    "99359942e054534d87cd5a47": "2026-12-06T18:05:44",
+    "1bfe3028b602867268663dab": "2026-12-06T18:05:44",
+    "dc2e8df844264a8471b4450f": "2026-12-06T18:05:44",
+    "38a4fb2cf6f56d135cd80fbc": "2026-12-06T18:05:44",
+    "814866c40c076b6e31d3f041": "2026-12-06T18:05:44",
+    "20229305f16a34ae5da72431": "2026-12-06T18:05:44",
+    "8362138f24675233671df1fb": "2026-12-06T18:05:44",
+    "e7f16c1c3642ae90852b26cc": "2026-12-06T18:05:44",
+    "16c47f3df099dc1c7ca9cd61": "2026-12-06T18:05:44",
+    "3faded275a18210803bee9af": "2026-12-06T18:05:44",
+    "9d85ecae4fd22a6ce9e01661": "2026-12-06T18:05:44",
+    "707d4e8e74c2f5a77b41a491": "2026-12-06T18:05:44"
   },
   "titles": [
     [
@@ -21181,6 +21163,78 @@
     [
       "정치인 거래정책 리포트 20261206",
       "2026-12-06"
+    ],
+    [
+      "요즘투자 미 대통령의회 의원 주식 보유거래 전면금지법 제정 추진 저스트 이코노믹스",
+      "2026-12-07"
+    ],
+    [
+      "미 의회 의원의 주식 보유거래 전면금지법 제정 추진 르몽드디플로마티크",
+      "2026-12-07"
+    ],
+    [
+      "att inc 5625 global notes due 2067 insider trading activity stock titan",
+      "2026-12-07"
+    ],
+    [
+      "ionq ionq sec form 3 filed by new insider gary merrill quantisnow",
+      "2026-12-07"
+    ],
+    [
+      "united states cellular corporation 5500 senior notes due 2070 insider trading activity stock titan",
+      "2026-12-07"
+    ],
+    [
+      "united states cellular corporation 5500 senior notes due 2070 insider trading activity stock titan",
+      "2026-12-07"
+    ],
+    [
+      "dte energy co insider trading activity stock titan",
+      "2026-12-07"
+    ],
+    [
+      "american rebel holdings inc warrants insider trading activity stock titan",
+      "2026-12-07"
+    ],
+    [
+      "visa v tech president taneja sold 19239 shares at average prices of 42403 42628 and 42687 stock titan",
+      "2026-12-07"
+    ],
+    [
+      "opinion 124 trumps tariffs dont work",
+      "2026-12-07"
+    ],
+    [
+      "statistically president donald trumps tariffs are failing the us economy and stock market",
+      "2026-12-07"
+    ],
+    [
+      "미국 연준 12월 금리 결정 임박한국 경제 영향 주목 패트론타임스",
+      "2026-12-07"
+    ],
+    [
+      "trump lashes out at federal reserve over interest rate hike expected this week the washington post",
+      "2026-12-07"
+    ],
+    [
+      "trump demands fed make giant rate cut ahead of expected hike",
+      "2026-12-07"
+    ],
+    [
+      "economic week ahe",
+      "2026-12-07"
+    ],
+    [
+      "fed expected to raise rates again this week putting warsh at odds with trump the detroit news",
+      "2026-12-07"
+    ],
+    [
+      "jobs report shakes up 2027 fed rate bets",
+      "2026-12-07"
+    ],
+    [
+      "정치인 거래정책 리포트 20261207",
+      "2026-12-07"
     ]
   ],
   "seen_urls": {}
