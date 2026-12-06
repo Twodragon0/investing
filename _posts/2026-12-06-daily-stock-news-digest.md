@@ -33,52 +33,13 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-06 - 주식 뉴스 요약 이�
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 주식 시장 긴급: 코스피·코스닥 매도 사이드카 동시 발동 - 이슈밸리 - 140건 분석</strong><ul><li>📈 <strong>가격/시장</strong>: 코스피, 코스닥 이슈 부각</li><li>📊 <strong>매크로/금리</strong>: 연준, 국채 이슈 부각</li><li>🤖 <strong>AI/기술</strong>: 엔비디아, 삼성전자 동향 주시</li><li>🟠 <strong>비트코인</strong>: 비트코인 이슈 부각</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE9rU0RRbi1OdV9LRElwUW5oMk9JRGZHb1QwbEpwWnRnemFOU3RJTThWZ3lsWXBjMW9kMlJMekdNSndjZXpYcWpXQU9xR1MyaDVyaGV1aV8xeGRLcEZhM01jdU5QejlXMlpGYWw4YkxB?oc=5">코스피·코스닥 매도 사이드카 동시 발동 - 이슈밸리</a> <span class="p0-desc">코스피·코스닥 매도 사이드카 동시 발동 이슈밸리</span></li><li><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vR1d5bmVLU3ZrRUU1R3l2bjBhT1BZU0xPellqYlJvNS02QTNvaFVrdHB6Y0xhRVU4TzlwYXMwWTlqZlFmQTQzY3ZzaHVUandhaF96VE9fOXF3UQ?oc=5">장마감시황]오픈AI 쇼크에 코스피·코스닥 5% 급락…사이드카 연쇄 발동</a> <span class="p0-desc">[장마감시황] 오픈AI 쇼크에 코스피·코스닥 5% 급락…사이드카 연쇄 발동 한국경제</span></li><li><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE5VSFM2bVBqOWtUU1RhTmdFczlldUF0Ukdac0VsNHpmMUNjQU5yU0pPa1pmRWJpY28wcEdldXNaZzRMMEFGNHRtRDhCazZoRjU4OThzQ2E5SWRNQ3dqZnJMQk9VdzRZeU1yZjZIQg?oc=5">국내 증시 5%대 급락 마감…코스피·코스닥 동시 매도 사이드카 - 프리진경제</a> <span class="p0-desc">국내 증시 5%대 급락 마감…코스피·코스닥 동시 매도 사이드카 프리진경제</span></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: 코스피·코스닥 매도 사이드카 동시 발동 - 이슈밸리 
-외 P0 긴급 이슈 7건이 추가 감지되었습니다. 총 140건의 뉴스 중 P1 주요 이슈도 15건 확인됩니다.
-
-### 테마별 동향
-
-- **📈 가격/시장** (35건): 코스피, 코스닥, 사이드카 가격 변동 (35건) — 거래량 대비 변동폭을 확인하고 진입 타이밍을 점검하세요.
-- **📊 매크로/금리** (17건): 연준, 국채, 환율 거시경제 지표 발표에 따른 시장 변동성 확대에 대비하세요.
-- **🤖 AI/기술** (17건): 엔비디아, 삼성전자, 하이닉스 테크 동향이 시장 주도주 교체에 영향을 줄 수 있습니다.
-
-**리스크 수준 [ELEVATED]**: 주요 리스크 이벤트가 확인되었습니다. 시장 동향을 면밀히 주시하세요.
-
-### 긴급 이슈
-
-- 코스피·코스닥 매도 사이드카 동시 발동 - 이슈밸리
-- 장마감시황]오픈AI 쇼크에 코스피·코스닥 5% 급락…사이드카 연쇄 발동
-- 국내 증시 5%대 급락 마감…코스피·코스닥 동시 매도 사이드카 - 프리진경제
-
-### 주요 이슈
-
-- 삼전닉스 담은 2배 ETF, 해외서 봇물…주가 변동성 더 커질라 - 매일경제 마켓
-- 엔비디아는 10-Q 보고서를 연기하고 고객과의 관계에 대해 전 영업 책임자를 조사합니다.
-- "탄압" vs "규제 필요"…'만 14세 미만' SNS 규제 가능할까 [이정우의 중대사안
-- 외 12건
-
-### 투자자 체크포인트
-
-- 한국 기사 59건, 글로벌 기사 81건 수집
-- 한국 지수: KOSPI 5,241.55(-4.56%), KOSDAQ 711.39(-5.52%), USD/KRW 1,322.70(+0.44%)
-
-
-<div class="theme-distribution">
-<div class="theme-row"><span class="theme-label">📈 가격/시장</span><div class="bar-track"><div class="bar-fill-orange bar-fill" style="width:100%"></div></div><span class="theme-count">35건</span></div>
-<div class="theme-row"><span class="theme-label">📊 매크로/금리</span><div class="bar-track"><div class="bar-fill-blue bar-fill" style="width:49%"></div></div><span class="theme-count">17건</span></div>
-<div class="theme-row"><span class="theme-label">🤖 AI/기술</span><div class="bar-track"><div class="bar-fill-purple bar-fill" style="width:49%"></div></div><span class="theme-count">17건</span></div>
-<div class="theme-row"><span class="theme-label">🟠 비트코인</span><div class="bar-track"><div class="bar-fill-green bar-fill" style="width:11%"></div></div><span class="theme-count">4건</span></div>
-<div class="theme-row"><span class="theme-label">🏛️ 정치/정책</span><div class="bar-track"><div class="bar-fill-red bar-fill" style="width:14%"></div></div><span class="theme-count">5건</span></div>
-</div>
-
-*기사는 여러 테마에 중복 집계될 수 있음*
-
-<picture><source srcset="{{ '/assets/images/generated/market-snapshot-2026-12-06.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/market-snapshot-2026-12-06.png' | relative_url }}" alt="market-snapshot" loading="lazy" decoding="async"></picture>
-
-
----
+- KOSPI 5,241.55 (-4.56%): 뚜렷한 하락세로 리스크 관리가 필요한 구간입니다. 프로그램 매도 및 외국인 이탈 규모를 확인하세요.
+- KOSDAQ 711.39 (-5.52%).
+- 2026-12-06 주식 시장에서 140건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,241.55(-4.56%), KOSDAQ 711.39(-5.52%), USD/KRW 1,322.70(+0.44%).
+- *미국 재무부와 유럽 채권 수익률, 급여 하락 후 하락 연장 Miss WSJ*
 
 ## 테마별 주요 뉴스
 
