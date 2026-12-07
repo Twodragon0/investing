@@ -1,41 +1,5 @@
 {
   "seen": {
-    "f2054a56a1c6e5957afd860a": "2026-11-07T15:51:40",
-    "9b03a6fe2671e8aed87e3901": "2026-11-07T15:51:40",
-    "3e635732b1a0ea0aefb3cab3": "2026-11-07T15:51:40",
-    "00c832dd595783da75eb0bd5": "2026-11-07T15:51:40",
-    "f5b409a07cf9e099837f50e3": "2026-11-07T15:51:40",
-    "1460fbf00b993296c5e70586": "2026-11-07T15:51:40",
-    "eceab323b143b81324646955": "2026-11-07T15:51:40",
-    "40ac4d714a37f0624e523202": "2026-11-07T15:51:40",
-    "1a3dd639b9d6c50593b88c52": "2026-11-07T15:51:40",
-    "ff7f054b2e4115dcdc3f1104": "2026-11-07T15:51:40",
-    "6051f688cf0264ea0d180a24": "2026-11-07T15:51:40",
-    "c6a3e60d6d02927bad2dc073": "2026-11-07T15:51:40",
-    "a0cc32a8de534a1961c73c72": "2026-11-07T15:51:40",
-    "b16d7a8accb3caafa4b284ac": "2026-11-07T15:51:40",
-    "8348b7a5f75f8b81df238ebb": "2026-11-07T15:51:40",
-    "db7a2eafff9751cd0e598372": "2026-11-07T15:51:40",
-    "ba391b78d1551afd3f6062b7": "2026-11-07T15:51:40",
-    "ffd2e1cfcab939d0326c305b": "2026-11-07T15:51:40",
-    "e4d9823e1db41b14623b75c4": "2026-11-07T15:51:40",
-    "81cd858125daed2d83728d9e": "2026-11-07T15:51:40",
-    "01f25146fa1cc57912f9f3f1": "2026-11-07T15:51:40",
-    "71cde97006b7602c7f889c3e": "2026-11-07T15:51:40",
-    "d1ad764c02d4dde7c15affe0": "2026-11-07T15:51:40",
-    "b1e9f98b60738bbc9cce6cee": "2026-11-07T15:51:40",
-    "4022b0f454a7a3266f85faed": "2026-11-07T15:51:40",
-    "84c7ba46129592118ef914c9": "2026-11-07T15:51:40",
-    "4488a70cc2d39ed958e80422": "2026-11-07T15:51:40",
-    "8693ec46fcb60cd404584430": "2026-11-07T15:51:40",
-    "61b1ccde6707eee3947d0f89": "2026-11-07T15:51:40",
-    "06ae0232624cc6c4a23ce580": "2026-11-07T15:51:40",
-    "8cacfa6d598940e09efdee69": "2026-11-07T15:51:40",
-    "3ad46a1c902dc3d8f4a658a6": "2026-11-07T15:51:40",
-    "23ae580f86233c51f65a325c": "2026-11-07T15:51:40",
-    "c17e6f95ede5b00525110bd7": "2026-11-07T15:51:40",
-    "976c9fb6aa735aefe26c7408": "2026-11-07T15:51:40",
-    "5f2e74f3b54c76d659e2f33f": "2026-11-07T15:51:40",
     "ed921600613aa2aeb634cc8f": "2026-11-08T16:10:39",
     "72c636c3721a0fde829dc0d8": "2026-11-08T16:10:39",
     "b4d3f9ac968c626258347a00": "2026-11-08T16:10:39",
@@ -1161,7 +1125,51 @@
     "16c47f3df099dc1c7ca9cd61": "2026-12-06T18:05:44",
     "3faded275a18210803bee9af": "2026-12-06T18:05:44",
     "9d85ecae4fd22a6ce9e01661": "2026-12-06T18:05:44",
-    "707d4e8e74c2f5a77b41a491": "2026-12-06T18:05:44"
+    "707d4e8e74c2f5a77b41a491": "2026-12-06T18:05:44",
+    "0a515b06e73ba95ff390a371": "2026-12-07T23:10:07",
+    "3e1ccfb1572dec11e46eb3f8": "2026-12-07T23:10:07",
+    "a48d38172e87977d01a7fab8": "2026-12-07T23:10:07",
+    "5d4e518bb558f3030ab86ec1": "2026-12-07T23:10:07",
+    "1e5d12b2097cd57a29c1b9e1": "2026-12-07T23:10:07",
+    "882823ad8e0dc3fa148a2dfe": "2026-12-07T23:10:07",
+    "8839034dd27ce8742116a1ec": "2026-12-07T23:10:07",
+    "d069c65c385da2160da42a1f": "2026-12-07T23:10:07",
+    "966f256346ffb56608a2ed1a": "2026-12-07T23:10:07",
+    "c555861fbac6868b4cc4201f": "2026-12-07T23:10:07",
+    "babd1305e4c0fd23e1a503da": "2026-12-07T23:10:07",
+    "81d5280d23727cbb2ecf711b": "2026-12-07T23:10:07",
+    "22196352e679dced5bf5d2b1": "2026-12-07T23:10:07",
+    "70632a0639ef4dc0266fb0e3": "2026-12-07T23:10:07",
+    "ab721908c6a72afce65fc1e4": "2026-12-07T23:10:07",
+    "effda8dc508316f907c4b825": "2026-12-07T23:10:07",
+    "d31cf4d745bd74525693ea26": "2026-12-07T23:10:07",
+    "65bee1a8027023eb4cabc867": "2026-12-07T23:10:07",
+    "661cbd437c259d1d6d006f30": "2026-12-07T23:10:07",
+    "781285f91590df7c8df44374": "2026-12-07T23:10:07",
+    "b6537cb17a1f8b820246989d": "2026-12-07T23:10:07",
+    "b237b5e410cf7ddda7af16ad": "2026-12-07T23:10:07",
+    "25a7e128c519f33f795d872b": "2026-12-07T23:10:07",
+    "5f5fc9507213c487132442c2": "2026-12-07T23:10:07",
+    "4d0fa78902cd0a479fdc46b9": "2026-12-07T23:10:07",
+    "588bae72158395eca9037ef7": "2026-12-07T23:10:07",
+    "5807a62603b7724ada6113c1": "2026-12-07T23:10:07",
+    "0dca38a202b0f696c45206f3": "2026-12-07T23:10:07",
+    "18330e2a563ac609f68a5f08": "2026-12-07T23:10:07",
+    "4ac7635c12aed38954624c9d": "2026-12-07T23:10:07",
+    "913711d8e39e80f3d44fc62b": "2026-12-07T23:10:07",
+    "87bd29370091b20f5db98950": "2026-12-07T23:10:07",
+    "fbf41c1612062dea8aee764b": "2026-12-07T23:10:07",
+    "969d232ad1b7da3e0e888eef": "2026-12-07T23:10:07",
+    "cef5ef2bfdecb7fb146de85d": "2026-12-07T23:10:07",
+    "0cdf2112ae208ddda1b9d2b8": "2026-12-07T23:10:07",
+    "87de36288c267ca588288f92": "2026-12-07T23:10:07",
+    "0d8f28c276cf889a26bf9929": "2026-12-07T23:10:07",
+    "8c0edcaebc4a774bfa390b0c": "2026-12-07T23:10:07",
+    "b4ba8d8f88264a387880983c": "2026-12-07T23:10:07",
+    "3ed7a44176757bd23bd603bb": "2026-12-07T23:10:07",
+    "da8e6fed3efb8d57ce3da5fa": "2026-12-07T23:10:07",
+    "4d2c34736216502b8ca7b70e": "2026-12-07T23:10:07",
+    "a3171d2f23f97876fb59a054": "2026-12-07T23:10:07"
   },
   "titles": [
     [
@@ -21163,6 +21171,182 @@
     [
       "정치인 거래정책 리포트 20261207",
       "2026-12-07"
+    ],
+    [
+      "아리스타 네트웍스 울랄 ceo 자사주 5990만 달러 매도 데이터투자",
+      "2026-12-08"
+    ],
+    [
+      "shoulder innovations si customer chief blues trust sold 11967 shares at an average of 2620 stock titan",
+      "2026-12-08"
+    ],
+    [
+      "ring energy rei ceo mckinney bought 50000 shares for 495k at 099 quantisnow",
+      "2026-12-08"
+    ],
+    [
+      "stock options granted to tactical resources treo cfo shen were listed to expire on the grant date stock titan",
+      "2026-12-08"
+    ],
+    [
+      "bkng sec form cert filed by booking holdings inc quantisnow",
+      "2026-12-08"
+    ],
+    [
+      "watermark utilities cwt engineering vp peters had 41 and 40 shares withheld for taxes at 5076 each stock titan",
+      "2026-12-08"
+    ],
+    [
+      "primis financial frst director saunders bought 500 shares for 6560 at 1312 quantisnow",
+      "2026-12-08"
+    ],
+    [
+      "as two stock awards vested watermark utilities cwt withheld 75 and 73 of mortensens shares for taxes stock titan",
+      "2026-12-08"
+    ],
+    [
+      "watermark utilities cwt withholds 30 and 29 of controller scanlons shares for taxes as awards vest stock titan",
+      "2026-12-08"
+    ],
+    [
+      "thermo fisher ceo casper sells 20000 shares stock titan",
+      "2026-12-08"
+    ],
+    [
+      "at reynolds reyn smith withheld 469 shares at 2591 each for taxes tied to retirement eligibility stock titan",
+      "2026-12-08"
+    ],
+    [
+      "a grant of 122300 stock units to tactical resources treo ceo sundher vests jan 3 2028 stock titan",
+      "2026-12-08"
+    ],
+    [
+      "at tactical resources treo director mukhijas 52300 stock units vest on january 3 2028 stock titan",
+      "2026-12-08"
+    ],
+    [
+      "after gifting 343 shares visa v general counsel julie b rottenberg held 25659 shares directly stock titan",
+      "2026-12-08"
+    ],
+    [
+      "at watermark utilities cwt bunting had 71 and 69 shares withheld for taxes as stock awards vested stock titan",
+      "2026-12-08"
+    ],
+    [
+      "gen digital gen coo ko sold 32284 shares at a weighted average of 3207 per share stock titan",
+      "2026-12-08"
+    ],
+    [
+      "stock markets are tuning out trump on tariffs the economist",
+      "2026-12-08"
+    ],
+    [
+      "americans have rebuked donald trumps tariffs australian trade minister says politico",
+      "2026-12-08"
+    ],
+    [
+      "trump threatens tariffs of up to 300 without us factories upi",
+      "2026-12-08"
+    ],
+    [
+      "statistically president donald trumps tariffs are failing the us economy and stock market the motley fool",
+      "2026-12-08"
+    ],
+    [
+      "howard lutnick says us workers are building great trucks but trumps immigration crackdown is sending",
+      "2026-12-08"
+    ],
+    [
+      "美 연준 금리결정 횟수 줄인다지만 한은 금통위 회의 축소 불필요",
+      "2026-12-08"
+    ],
+    [
+      "김진일 금통위원 포워드 가이던스 양날의 검반클릭 소신 재확인 에너지경제신문",
+      "2026-12-08"
+    ],
+    [
+      "금리 결정 회의 줄이는 美 연준김진일 금통위원 한은 변화 없어 아이뉴스24",
+      "2026-12-08"
+    ],
+    [
+      "한은 금통위원 높은 불확실성 아래 양날의 검점도표 개선 필요성 검토",
+      "2026-12-08"
+    ],
+    [
+      "김진일 금통위원 미국 연준처럼 금통위 회의 줄일 필요 없어",
+      "2026-12-08"
+    ],
+    [
+      "김진일 한은 금통위원 서브프라임 모기지 실수 반복 안 돼고금리 선호 세계일보",
+      "2026-12-08"
+    ],
+    [
+      "김진일 금통위원 금리 결정 회의 줄일 필요 없어 wwwebncokr",
+      "2026-12-08"
+    ],
+    [
+      "예상하기 힘든 불확실성 시대강한 성장률 전망 금통위 내부서도 이견",
+      "2026-12-08"
+    ],
+    [
+      "ai concerns rattle investors ahead of fed rate decision",
+      "2026-12-08"
+    ],
+    [
+      "the feds looming interest rate increase is the easy part what comes next will be harder",
+      "2026-12-08"
+    ],
+    [
+      "as the fed prepares to raise rates again debate deepens over 2027 pace",
+      "2026-12-08"
+    ],
+    [
+      "the fed is set to raise rates this week its next move is less clear",
+      "2026-12-08"
+    ],
+    [
+      "trump demands giant fed rate cut days before an expected hike",
+      "2026-12-08"
+    ],
+    [
+      "gold retreats from over twoweek high fed rate decision in focus",
+      "2026-12-08"
+    ],
+    [
+      "fed expected to raise rates in december with more hikes possibly ahead usa today",
+      "2026-12-08"
+    ],
+    [
+      "trump blames fed for dead housing market demands immediate major rate cut the hill",
+      "2026-12-08"
+    ],
+    [
+      "us treasury yields steady",
+      "2026-12-08"
+    ],
+    [
+      "buy any dip following the fed meeting the market has already done the central banks job analyst says",
+      "2026-12-08"
+    ],
+    [
+      "the fed is about to make a big mistake trump isnt the only critic investors business daily",
+      "2026-12-08"
+    ],
+    [
+      "trump calls for giant rate cut ahead of federal reserve meeting al jazeera",
+      "2026-12-08"
+    ],
+    [
+      "should you open a cd account before the next fed meeting",
+      "2026-12-08"
+    ],
+    [
+      "wall street is worried the fed is about to wreck the economy because its relying on old data fortune",
+      "2026-12-08"
+    ],
+    [
+      "정치인 거래정책 리포트 20261208",
+      "2026-12-08"
     ]
   ],
   "seen_urls": {}
