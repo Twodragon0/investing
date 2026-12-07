@@ -33,51 +33,13 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-07 - 주식 뉴스 요약 이�
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 주식 시장 긴급: 코스피·코스닥 매도 사이드카 동시 발동 - 이슈밸리 - 118건 분석</strong><ul><li>📊 <strong>매크로/금리</strong>: 연준, 인플레이션 주목</li><li>🤖 <strong>AI/기술</strong>: 엔비디아, 반도체 동향 주시</li><li>📈 <strong>가격/시장</strong>: 비건뉴스, 외국인 이슈 부각</li><li>🟣 <strong>DeFi</strong>: 엔비디아, 인플레이션 주목</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE9rU0RRbi1OdV9LRElwUW5oMk9JRGZHb1QwbEpwWnRnemFOU3RJTThWZ3lsWXBjMW9kMlJMekdNSndjZXpYcWpXQU9xR1MyaDVyaGV1aV8xeGRLcEZhM01jdU5QejlXMlpGYWw4YkxB?oc=5">코스피·코스닥 매도 사이드카 동시 발동 - 이슈밸리</a> <span class="p0-desc">코스피·코스닥 매도 사이드카 동시 발동 이슈밸리</span></li><li><a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TaU04Q1UyRVpCdkZGcmVTNlF2RmM0T0VnYkhiUE1icmlpTXc1ejZTNzk5TUlzVm5KSm4zWXV6STZWTVpzTVZPNTJIZEl5dk5HSHdj?oc=5">미국 연준 12월 금리 결정 임박…한국 경제 영향 주목 - 패트론타임스</a> <span class="p0-desc">미국 연준 12월 금리 결정 임박…한국 경제 영향 주목 패트론타임스</span></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: 코스피·코스닥 매도 사이드카 동시 발동 - 이슈밸리 
-외 P0 긴급 이슈 1건이 추가 감지되었습니다. 총 118건의 뉴스 중 P1 주요 이슈도 9건 확인됩니다.
-
-### 테마별 동향
-
-- **📊 매크로/금리** (15건): 연준, 인플레이션, 국채 매크로 변수 (15건) — 금리·환율 방향성이 자산 배분에 핵심 변수입니다.
-- **🤖 AI/기술** (13건): 엔비디아, 반도체, 선물 테크 동향이 시장 주도주 교체에 영향을 줄 수 있습니다.
-- **📈 가격/시장** (28건): 비건뉴스, 외국인, 순매수 시장 흐름이 활발하며, 주요 가격대에서의 매물 분포를 살펴보세요.
-
-**리스크 수준 [MODERATE]**: 일부 주의 이벤트가 있으나, 전반적으로 안정적인 상황입니다.
-
-### 긴급 이슈
-
-- 코스피·코스닥 매도 사이드카 동시 발동 - 이슈밸리
-- 미국 연준 12월 금리 결정 임박…한국 경제 영향 주목 - 패트론타임스
-
-### 주요 이슈
-
-- 반도체 수출 7000억달러 시대…삼성전자·SK하이닉스 실적 기대 커진다
-- S&P 500 및 나스닥 100가지 전망: 이번 주 주목해야 할 주요 주식 시장 뉴스 - 주
-- S&P 500: 나스닥의 경고 및 연준 플러시가 매수가 될 수 있는 이유(Technica
-- 외 6건
-
-### 투자자 체크포인트
-
-- 한국 기사 51건, 글로벌 기사 67건 수집
-- 한국 지수: KOSPI 5,241.55(-4.56%), KOSDAQ 711.39(-5.52%), USD/KRW 1,316.59(-0.02%)
-
-
-<div class="theme-distribution">
-<div class="theme-row"><span class="theme-label">📊 매크로/금리</span><div class="bar-track"><div class="bar-fill-orange bar-fill" style="width:54%"></div></div><span class="theme-count">15건</span></div>
-<div class="theme-row"><span class="theme-label">🤖 AI/기술</span><div class="bar-track"><div class="bar-fill-blue bar-fill" style="width:46%"></div></div><span class="theme-count">13건</span></div>
-<div class="theme-row"><span class="theme-label">📈 가격/시장</span><div class="bar-track"><div class="bar-fill-purple bar-fill" style="width:100%"></div></div><span class="theme-count">28건</span></div>
-<div class="theme-row"><span class="theme-label">🟣 DeFi</span><div class="bar-track"><div class="bar-fill-green bar-fill" style="width:32%"></div></div><span class="theme-count">9건</span></div>
-<div class="theme-row"><span class="theme-label">🔴 보안/해킹</span><div class="bar-track"><div class="bar-fill-red bar-fill" style="width:14%"></div></div><span class="theme-count">4건</span></div>
-</div>
-
-*기사는 여러 테마에 중복 집계될 수 있음*
-
-<picture><source srcset="{{ '/assets/images/generated/market-snapshot-2026-12-07.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/market-snapshot-2026-12-07.png' | relative_url }}" alt="market-snapshot" loading="lazy" decoding="async"></picture>
-
-
----
+- KOSPI 5,241.55 (-4.56%): 뚜렷한 하락세로 리스크 관리가 필요한 구간입니다. 프로그램 매도 및 외국인 이탈 규모를 확인하세요.
+- KOSDAQ 711.39 (-5.52%).
+- 2026-12-07 주식 시장에서 118건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,241.55(-4.56%), KOSDAQ 711.39(-5.52%), USD/KRW 1,316.59(-0.02%).
+- *나스닥 및 NYSE Arca는 연중무휴 일요일 오후 9시에 거래를 시작합니다.*
 
 ## 테마별 주요 뉴스
 

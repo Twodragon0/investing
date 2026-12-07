@@ -31,12 +31,13 @@ image_alt: "소셜 미디어 동향 - 2026-12-06 - 소셜 미디어 뉴스 요�
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 소셜 긴급: 연준 금리 결정을 앞두고 11월 미국 일자리 6,000개 감소 - 21건 분석</strong><ul><li>🏛️ <strong>정치/정책</strong>: 이재명, 정부 관련 7건</li><li>📊 <strong>매크로/금리</strong>: 연준, 금리 주목</li><li>📈 <strong>가격/시장</strong>: 코스피, 외국인 이슈 부각</li><li>🟠 <strong>비트코인</strong>: 비트코인 주목</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE83MzJ5OEQzcUZGa1lwWGkyU3FJMlJlUmRmYXlWdnJqUW04RGVwRk5Vb2l0WXhqLUtxbjNRd0dsQ1Y3aDRJRmxHZjdFTFdjMkNSbFJRRkdSZkVUcUk?oc=5">연준 금리 결정을 앞두고 11월 미국 일자리 6,000개 감소</a> <span class="p0-desc">연준 금리 결정을 앞두고 11월 미국 일자리 6,000개 감소 BBC</span></li><li><a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxOZVFDUF9neHZnVmN3MDlXc2VHN2NYNUtrVlVIN3gxbUM4ZDFnX3RxR1JENG5HZkdRY1h3X1dVSUp2OGJITEk5Qm5DQTBvYU51dGQwU091enNTLXhKNGotcUp6X0xWSExSMXhua1Z2WWhjODJRWDlXWXdIbGJkdzdDV21nREZSTmM2MEE?oc=5">연준 금리 결정: 12월 인상이 예상됩니다. 다음은 무엇입니까?</a> <span class="p0-desc">연준 금리 결정: 12월 인상이 예상됩니다. 다음은 무엇입니까? Barron's</span></li></ul></div>
 
+
 ## 전체 뉴스 요약
 
-오늘 수집된 총 21건 중 텔레그램 0건, 소셜 1건, 정치·경제 20건으로 주요 이슈를 정리했습니다.
+오늘 수집된 총 21건 중 텔레그램 0건, 소셜 1건, 정치·경제 20건으로 다양한 이슈가 주요 화제입니다.
 
 **핵심 신호 정리**
-- 주요 테마: 주요 이슈
+- 주요 테마: 다양한 이슈
 - 긴급 알림 2건에 대한 선별 모니터링
 
 ## 주요 소셜 미디어 트렌드

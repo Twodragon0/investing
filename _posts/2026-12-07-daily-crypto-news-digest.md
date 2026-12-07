@@ -41,41 +41,13 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-07 - 암호화폐 뉴스 요
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 암호화폐 긴급: “비트코인 다 팔았다”…4만달러대로 폭락, ‘부자 아빠’도 손절했다는데 - 매일경제 마켓 - 86건 분석</strong><ul><li>🟠 <strong>비트코인</strong>: 비트코인, 공포 주목</li><li>📈 <strong>가격/시장</strong>: 팔았다, 붕괴 동향 주시</li><li>🏦 <strong>거래소</strong>: 25건 수집</li><li>🤖 <strong>AI/기술</strong>: 11건 수집</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTFBybFM0cUJkOUwxc09ZeFVXTkRZd1V2eVo2LXJRb09TbmRlc09pNVB0NTNyTkh0bUI5MUJTdmVaMWxLMnNJbHdJelFZOVMxTWlFd0E?oc=5">“비트코인 다 팔았다”…4만달러대로 폭락, ‘부자 아빠’도 손절했다는데 - 매일경제 마켓</a> <span class="p0-desc">“비트코인 다 팔았다”…4만달러대로 폭락, ‘부자 아빠’도 손절했다는데 매일경제 마켓</span></li><li><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wTmVGTjZWTXV3dHhLSXBVVWdaQ1lpWldsSVMwMkJhS2k3TUVTdWNiaUNxcXp4RXRuUzJ1VkFtbXFwSXljemljb0ptQ3VEbUNfTW4zZDNn?oc=5">기요사키, AI 해킹 우려에 코인 100% 매도…“예방일 뿐 다시 살 수 있다” - 위키트리</a> <span class="p0-desc">기요사키, AI 해킹 우려에 코인 100% 매도…“예방일 뿐 다시 살 수 있다” 위키트리</span></li><li><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTFByVGd0ckFpcjlaUDlSOTA3R3lUUWY3YktQamt6Wm1ic05WLXNVdjZfd252WHJzbjB1d1ZPVHZFdkVmdkhUOWs0QVNvZVZoZXdFeGJELWxGejhZRDQ?oc=5">비트코인, 암호체계 무력화 우려에 급락 - KBS 뉴스</a> <span class="p0-desc">비트코인, 암호체계 무력화 우려에 급락 KBS 뉴스</span></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: “비트코인 다 팔았다”…4만달러대로 폭락, ‘부자 아빠’도 손절했다는데 - 매일경제 마켓 
-외 P0 긴급 이슈 9건이 추가 감지되었습니다. 총 86건의 뉴스 중 P1 주요 이슈도 4건 확인됩니다.
-
-### 테마별 동향
-
-- **🟠 비트코인** (36건): 비트코인, 공포, 암호체계 가격 흐름과 온체인 지표 변화를 함께 확인하세요.
-- **📈 가격/시장** (28건): 팔았다, 붕괴, 우려 가격 변동 (28건) — 거래량 대비 변동폭을 확인하고 진입 타이밍을 점검하세요.
-- **🏦 거래소** (25건): binance, bstocks, support 관련 지표와 수급 흐름을 함께 확인하세요.
-
-**리스크 수준 [CRITICAL]**: 시장 긴급 상황이 감지되었습니다. 포트폴리오 점검을 권고합니다.
-
-### 긴급 이슈
-
-- “비트코인 다 팔았다”…4만달러대로 폭락, ‘부자 아빠’도 손절했다는데 - 매일경제 마켓
-- 기요사키, AI 해킹 우려에 코인 100% 매도…“예방일 뿐 다시 살 수 있다” - 위키트리
-- 비트코인, 암호체계 무력화 우려에 급락 - KBS 뉴스
-
-### 주요 이슈
-
-- 오늘 암호화폐 업계에서 일어난 일은 다음과 같습니다
-- Payward는 미국 국립 신탁 은행에 대한 조건부 OCC 승인을 받았습니다.
-- Kraken의 모회사인 Payward가 국가 신탁 은행에 대한 조건부 OCC 승인을 받았습니다.
-- 외 1건
-
-### 투자자 체크포인트
-
-- **핫 키워드**: 비트코인, AI, 이더리움
-- **주요 출처**: Binance(35건), Google News KR(14건), CoinDesk(11건)
-- 시장 영향 가능성이 있는 거래소 공지 8건 포함
-- 프로모션성 거래소 공지 6건 제외
-
-<picture><source srcset="{{ '/assets/images/generated/news-briefing-crypto-2026-12-07.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/news-briefing-crypto-2026-12-07.png' | relative_url }}" alt="news-briefing" loading="lazy" decoding="async"></picture>
-
+- 총 **86건** 수집
+- 주요 테마: 🟠 비트코인, 📈 가격/시장, 🏦 거래소
+- 2026-12-07 암호화폐 핵심 뉴스: 역사가 지침이라면 이 암호화폐는 2027년에 가격이 급등할 것입니다 - The Motley Fool. 총 86건 분석, 핵심 테마는 비트코인, 가격/시장, 거래소입니다
+- *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스
 
