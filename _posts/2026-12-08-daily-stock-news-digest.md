@@ -38,7 +38,6 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-08 - 주식 뉴스 요약 이�
 
 - KOSPI 5,223.94 (-0.19%): 소폭 조정 중이나 기술적 지지선 부근에서 반등 가능성이 있습니다.
 - KOSDAQ 707.27 (-0.21%).
-- 2026-12-08 주식 시장에서 166건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,223.94(-0.19%), KOSDAQ 707.27(-0.21%), USD/KRW 1,313.38(-0.36%).
 - *Stock market today: Nasdaq and S&P 500 slide, Dow wavers as chip stocks fall, bitcoin stabilizes Yahoo Finance Stock.*
 
 ## 테마별 주요 뉴스
