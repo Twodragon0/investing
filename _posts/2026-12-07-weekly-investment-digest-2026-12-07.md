@@ -53,10 +53,11 @@ image_alt: "주간 투자 다이제스트 - 2026년 12월 07일 - 시장 분석 
 - 2026-12-07 [암호화폐 시장 종합 리포트 - 2026-12-07 | Fear 8](/market-analysis/2026/12/07/daily-crypto-market-report/) -- 현재가 $1,450.69, 24시간 +10.16% 상승, 7일 -12.73%. 시가총액 $177.39B
 - 2026-12-07 [암호화폐 시장 종합 리포트 - 2026-12-07 | Fear 8](/market-analysis/2026/12/07/daily-crypto-market-report/) -- 현재가 $295.28, 24시간 +19.10% 상승, 7일 -27.35%. 시가총액 $5.56B
 - 2026-12-07 [WorldMonitor 글로벌 인텔리전스 브리핑 - 2026-12-07](/market-analysis/2026/12/07/daily-worldmonitor-briefing/) -- 2026-12-07 글로벌 핵심 이슈: Context as Eisenkot says he has formed a new government in Israel (지정학/안보). WorldMonitor 연계 소스…
-- 2026-12-07 [WorldMonitor 글로벌 인텔리전스 브리핑 - 2026-12-07](/market-analysis/2026/12/07/daily-worldmonitor-briefing/) -- 오늘의 글로벌 리스크 스냅샷 총 수집: 20건 핵심 테마: 사회/기타, 지정학/안보, 정책/법률 집중 출처: WorldMonitor/Al Jazeera
-- 2026-12-07 [WorldMonitor 글로벌 인텔리전스 브리핑 - 2026-12-07](/market-analysis/2026/12/07/daily-worldmonitor-briefing/) -- 원문 링크 탐색 가이드 20건의 원문을 출처별로 정리했습니다. 시장 영향이 높은 이슈를 우선 확인하세요.
-- 2026-12-07 [주요 경제 캘린더 및 실적 일정 (2026-12-07)](/market-analysis/2026/12/07/fmp-economic-calendar/) -- 2026-12-07 오늘 일정 핵심: 주요 경제 이벤트 BOE 베일리 주지사 연설. 시장 지수 2종, 섹터 11개, 국채 금리 5개 만기, 경제 이벤트 26건(고·중간 중요도), 대형주 실적 1건, IPO 일정…
-- 2026-12-07 [주요 경제 캘린더 및 실적 일정 (2026-12-07)](/market-analysis/2026/12/07/fmp-economic-calendar/) -- Tue, 01 Dec 2026 16:10:02 GMT
+<div class="alert-box alert-info"><strong>오늘의 글로벌 리스크 스냅샷</strong><ul>
+<li>총 수집: N/A</li>
+<li>핵심 테마: N/A</li>
+<li>집중 출처: N/A</li>
+</ul></div>
 
 ## 암호화폐 뉴스 (8건)
 

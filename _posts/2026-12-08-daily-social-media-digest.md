@@ -30,46 +30,14 @@ image_alt: "소셜 미디어 동향 - 2026-12-08 - 소셜 미디어 뉴스 요�
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 소셜 긴급: 금은 2주 최고치에서 후퇴했습니다. 연준 요율 결정에 초점 - 19건 분석</strong><ul><li>📊 <strong>매크로/금리</strong>: 연준, 금리 관련 13건</li><li>🏛️ <strong>정치/정책</strong>: 트럼프, 인하 이슈 부각</li><li>🟠 <strong>비트코인</strong>: 비트코인, 고래 동향 주시</li><li>🤖 <strong>AI/기술</strong>: 합병, 엔비디아 이슈 부각</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1g3SFRnd1hrTlpLT2NSb3dPdFVnTlRyc2FVdGx5dUc5Y1N2MTRLWk5iZDVnYlJQeXAzZm83UlhMbzdPX3k4ZUpfWmRGTmhrTVh1aWhrbDdwamtRelUtS29mSlBmU1Q2dFc4eG9yZ0RUVWtfalhUREY0cDVUM2Qyd3NkQklkNERmb1VXNk45TVZJdUtRZDFDWlhzTDJoSXRJ?oc=5">금은 2주 최고치에서 후퇴했습니다. 연준 요율 결정에 초점</a> <span class="p0-desc">금은 2주 최고치에서 후퇴했습니다. 연준 금리 결정에 초점 Reuters</span></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: 금은 2주 최고치에서 후퇴했습니다. 연준 요율 결정에 초점 
-총 19건의 뉴스 중 P1 주요 이슈도 1건 확인됩니다.
+오늘 수집된 총 19건 중 텔레그램 0건, 소셜 1건, 정치·경제 18건으로 다양한 이슈가 주요 화제입니다.
 
-### 테마별 동향
-
-- **📊 매크로/금리** (13건): 연준, 금리, 트럼프 거시경제 지표 발표에 따른 시장 변동성 확대에 대비하세요.
-- **🏛️ 정치/정책** (6건): 트럼프, 인하, 정부 정치적 변수가 투자 심리에 작용하고 있어, 관련 섹터를 점검하세요.
-- **🟠 비트코인** (1건): 비트코인, 고래 심리 지표가 변동 중이며, 주요 지지·저항선 근접 여부를 점검하세요.
-
-**리스크 수준 [ELEVATED]**: 주요 리스크 이벤트가 확인되었습니다. 시장 동향을 면밀히 주시하세요.
-
-### 긴급 이슈
-
-- 금은 2주 최고치에서 후퇴했습니다. 연준 요율 결정에 초점
-
-### 주요 이슈
-
-- 나스닥은 테슬라 및 SpaceX 폐기 합병 협상으로 1% 하락, 엔비디아는 다시 압력을 받음: 실시간 업데이트
-
-### 투자자 체크포인트
-
-- 소셜 1건, 정치·경제 18건
-
-
-<div class="theme-distribution">
-<div class="theme-row"><span class="theme-label">📊 매크로/금리</span><div class="bar-track"><div class="bar-fill-orange bar-fill" style="width:100%"></div></div><span class="theme-count">13건</span></div>
-<div class="theme-row"><span class="theme-label">🏛️ 정치/정책</span><div class="bar-track"><div class="bar-fill-blue bar-fill" style="width:46%"></div></div><span class="theme-count">6건</span></div>
-<div class="theme-row"><span class="theme-label">🟠 비트코인</span><div class="bar-track"><div class="bar-fill-purple bar-fill" style="width:8%"></div></div><span class="theme-count">1건</span></div>
-<div class="theme-row"><span class="theme-label">🤖 AI/기술</span><div class="bar-track"><div class="bar-fill-green bar-fill" style="width:8%"></div></div><span class="theme-count">1건</span></div>
-</div>
-
-*기사는 여러 테마에 중복 집계될 수 있음*
-
-
----
-
-<picture><source srcset="{{ '/assets/images/generated/news-briefing-social-2026-12-08.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/news-briefing-social-2026-12-08.png' | relative_url }}" alt="news-briefing" loading="lazy" decoding="async"></picture>
-
+**핵심 신호 정리**
+- 주요 테마: 다양한 이슈
+- 긴급 알림 1건에 대한 선별 모니터링
 
 ## 주요 소셜 미디어 트렌드
 
