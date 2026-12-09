@@ -33,52 +33,13 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-09 - 주식 뉴스 요약 이�
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 주식 시장 긴급: 금리 - 185건 분석</strong><ul><li>📊 <strong>매크로/금리</strong>: 연준, 금리 주목</li><li>📈 <strong>가격/시장</strong>: 코스피, 코스닥 이슈 부각</li><li>🤖 <strong>AI/기술</strong>: 엔비디아 관련 10건</li><li>🏛️ <strong>정치/정책</strong>: 트럼프 동향 주시</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMi9wFBVV95cUxOWmprM3FmUUFqdGJ4ZXZLUjlucl90N0NvNzR4SXV0UEhudU9ILVVUNTRYa3lQbVk1ZXpuS0hESGxvYW9GelhOeGhXcEdWS1R0bzhvUm9Bdkx3T0VUXzV6dWV0THdyOXdveUQ5UUozRmM4M3l5MEpyVXNCbGpLMUtxd3oyalp6MWxvMy0wUEkzcU8zbDFsR1hJalhfTkxSZlFnMHZRMDREcXVNY1B6d1hKd0ctYkl4bThKVDUtSVl1UU9zdF9vSzg2LVBCblllakRPNkZISE55alhxblhSa3pNRWUtRXJna2pzTUVhWnVrQXNjQXZGUU80?oc=5">Fed meeting live updates: Federal Reserve meets for final interest rate decision of 2026, with dot plot in focus</a></li><li><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE5FckUwNXBhQi05Y0M5b3gyV19YV0ZrMVE0Uk1BVmtUcFpWRTNZZTUxVFdieGJ0Ymt5TVZkOWVrUDV0bWotMURvMW5uSFl5dTNZWVUwbEo1UVEtZGU5akVOTXRtNlZvY2hSa25UWXdBMGzSAXRBVV95cUxPRUFta2l4TkhYYWxURUpVWUNvalVzZjk1R2hvclZZcTlSQWJmamVOb25LUTRQWDJiR2E4cElYa3BKWnJDa1lDMGJ3OHdONnRZc1VOdkZ1Ukw0TXc2RXpVd1pPSXhPZkNPbWRIaUJZYmJYZU9kZg?oc=5">코스피, 美 금리 결정·AI 불확실성에 하락…5,223.94 마감 - 산경투데이</a> <span class="p0-desc">코스피, 美 금리 결정·AI 불확실성에 하락…5,223.94 마감 산경투데이</span></li><li><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxOWFNzZk9LZV90d1NMX0RTR2tUdEl6S0hYUl85WUVhci1mU2dhTDlCam1FOGgxTzFvU2VaUlpVbmVic0pvOXBLbjFfai0wRG5wMlhDX1BrOHdoWmp6V29IWlhKMjBTcG5kaHJCaFdRRzlTS0JJNFBFYXQ5YWhKLVhGYXl4TWc1LVkyM0kwQ0dkOTVZMkdGRTZJN1JJNjB4N0QwZTZOMjdHcw?oc=5">Stock market today: Dow, S&P 500, Nasdaq rebound as software stocks climb, with Fed in focus</a></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: Fed meeting live updates: Federal Reserve meets for final interest rate decision of 2026, with do. 
-외 P0 긴급 이슈 4건이 추가 감지되었습니다. 총 185건의 뉴스 중 P1 주요 이슈도 25건 확인됩니다.
-
-### 테마별 동향
-
-- **📊 매크로/금리** (34건): 연준, 금리, 채권 거시경제 지표 발표에 따른 시장 변동성 확대에 대비하세요.
-- **📈 가격/시장** (40건): 코스피, 코스닥, 외국인 시장 흐름이 활발하며, 주요 가격대에서의 매물 분포를 살펴보세요.
-- **🤖 AI/기술** (10건): 엔비디아 테크 동향이 시장 주도주 교체에 영향을 줄 수 있습니다.
-
-**리스크 수준 [ELEVATED]**: 주요 리스크 이벤트가 확인되었습니다. 시장 동향을 면밀히 주시하세요.
-
-### 긴급 이슈
-
-- Fed meeting live updates: Federal Reserve meets for final interest rate decision of 2026, with dot p
-- 코스피, 美 금리 결정·AI 불확실성에 하락…5,223.94 마감 - 산경투데이
-- Stock market today: Dow, S&P 500, Nasdaq rebound as software stocks climb, with Fed in focus
-
-### 주요 이슈
-
-- Paid to Wait: Bond ETFs in a Range-Bound 2027 - ETF Database
-- If the Stock Market Crashes in 2027, This Vanguard ETF Could Be Among the Worst
-- 日, 공항 주변 높이 규제 완화…오사카·도쿄 초고층 개발 탄력받나
-- 외 22건
-
-### 투자자 체크포인트
-
-- 한국 기사 62건, 글로벌 기사 123건 수집
-- 한국 지수: KOSPI 5,328.41(+2.34%), KOSDAQ 729.53(+3.50%), USD/KRW 1,318.17(+0.43%)
-
-
-<div class="theme-distribution">
-<div class="theme-row"><span class="theme-label">📊 매크로/금리</span><div class="bar-track"><div class="bar-fill-orange bar-fill" style="width:85%"></div></div><span class="theme-count">34건</span></div>
-<div class="theme-row"><span class="theme-label">📈 가격/시장</span><div class="bar-track"><div class="bar-fill-blue bar-fill" style="width:100%"></div></div><span class="theme-count">40건</span></div>
-<div class="theme-row"><span class="theme-label">🤖 AI/기술</span><div class="bar-track"><div class="bar-fill-purple bar-fill" style="width:25%"></div></div><span class="theme-count">10건</span></div>
-<div class="theme-row"><span class="theme-label">🏛️ 정치/정책</span><div class="bar-track"><div class="bar-fill-green bar-fill" style="width:18%"></div></div><span class="theme-count">7건</span></div>
-<div class="theme-row"><span class="theme-label">🟠 비트코인</span><div class="bar-track"><div class="bar-fill-red bar-fill" style="width:10%"></div></div><span class="theme-count">4건</span></div>
-</div>
-
-*기사는 여러 테마에 중복 집계될 수 있음*
-
-<picture><source srcset="{{ '/assets/images/generated/market-snapshot-2026-12-09.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/market-snapshot-2026-12-09.png' | relative_url }}" alt="market-snapshot" loading="lazy" decoding="async"></picture>
-
-
----
+- KOSPI 5,328.41 (+2.34%): 강한 상승세로 매수 심리가 우세합니다. 외국인·기관 순매수 여부를 확인할 필요가 있습니다.
+- KOSDAQ 729.53 (+3.50%). KOSDAQ이 KOSPI 대비 강세로, 중소형주·성장주 선호 심리가 반영됩니다.
+- 2026-12-09 주식 시장에서 185건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,328.41(+2.34%), KOSDAQ 729.53(+3.50%), USD/KRW 1,318.17(+0.43%).
+- *하락 출발하는 코스피·코스닥.*
 
 ## 테마별 주요 뉴스
 

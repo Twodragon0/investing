@@ -41,41 +41,13 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-09 - 암호화폐 뉴스 요
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 암호화폐 긴급: 암호화폐 폭락은 스위스에서 해당 부문의 문제를 악화시킵니다 - SWI swissinfo.ch - 102건 분석</strong><ul><li>🟠 <strong>비트코인</strong>: 비트코인, 폭락 관련 50건</li><li>🏦 <strong>거래소</strong>: 28건 수집</li><li>📈 <strong>가격/시장</strong>: 폭락, 암호화폐 주목</li><li>🔴 <strong>보안/해킹</strong>: 13건 수집</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxNZE1uRDZHOFNtREdaX3ZUeUxVaDNBdHZvTTJXYWQzWTZjTzFzdjZGelppcTlmRURBb3NuMHZnbmdXUFYwdURZMnZTaUtWbUE1MHNFMHlhb3djSFlBU1pGazJlZmN1WERmcXRsMllyMTJSTTIwMFY3WFh2RDV3YWJWYVctTjQzX003amtJUUxjSVpfYWcyQnpXdXNRY3FvdkZvY0I2WC1YbWhGT2dqcHRXUWRYYlZ3V1Y4UTVDcw?oc=5">암호화폐 폭락은 스위스에서 해당 부문의 문제를 악화시킵니다 - SWI swissinfo.ch</a> <span class="p0-desc">암호화폐 폭락은 스위스에서 해당 부문의 문제를 악화시킵니다 SWI swissinfo.ch</span></li><li><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BZXJhSXlkZm1uXzg5a2Q2eXZCbnNxUzlSWG4xSERvRVI4X1lkUmhSMHBhX2thLWtVNHhmdUo0RHJ1Z2RGX24zMHMzemFRU2JyeDc0bWwyZnRmdw?oc=5">‘물타기일까’···비트코인 급락→거래대금 급증, ‘김치프리미엄’ 연중 최고</a> <span class="p0-desc">‘물타기일까’···비트코인 급락→거래대금 급증, ‘김치프리미엄’ 연중 최고. 급락 관련 보도.</span></li><li><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JOEFSTGI1dU9OZmp3bFJ2Z1BpTFlRcy0wX2M3Y1R6UlV0cWhOWHlEVTl1TnZTQzN1U2xXVGVNZU5GQWl3NjU4VnNfUTZKV2gwREE?oc=5">“비트코인 다 팔았다”…4만달러대로 폭락, ‘부자 아빠’도 손절했다는데</a> <span class="p0-desc">“비트코인 다 팔았다”…4만달러대로 폭락, ‘부자 아빠’도 손절했다는데 매일경제</span></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: 암호화폐 폭락은 스위스에서 해당 부문의 문제를 악화시킵니다 - SWI swissinfo.ch 
-외 P0 긴급 이슈 9건이 추가 감지되었습니다. 총 102건의 뉴스 중 P1 주요 이슈도 10건 확인됩니다.
-
-### 테마별 동향
-
-- **🟠 비트코인** (50건): 비트코인, 폭락, 암호화폐 관련 (50건) 보도 — 거래량과 펀딩비 추이에 주목할 구간입니다.
-- **🏦 거래소** (28건): binance, quantum, coinbase 이슈가 시장 구조 변화의 신호일 수 있어 심층 분석이 권장됩니다.
-- **📈 가격/시장** (30건): 폭락, 암호화폐, 달러 시장 흐름이 활발하며, 주요 가격대에서의 매물 분포를 살펴보세요.
-
-**리스크 수준 [CRITICAL]**: 시장 긴급 상황이 감지되었습니다. 포트폴리오 점검을 권고합니다.
-
-### 긴급 이슈
-
-- 암호화폐 폭락은 스위스에서 해당 부문의 문제를 악화시킵니다 - SWI swissinfo.ch
-- ‘물타기일까’···비트코인 급락→거래대금 급증, ‘김치프리미엄’ 연중 최고
-- “비트코인 다 팔았다”…4만달러대로 폭락, ‘부자 아빠’도 손절했다는데
-
-### 주요 이슈
-
-- ETF 특징주] 비트코인 폭락은 '곁다리' 카지노로 변해가는 월가 - 뉴스핌
-- ECB은 34개 회사에 채택됨에 따라 Pontes DLT 플랫폼에 대한 2027년 5월 테스트를 설정합니다.
-- 오늘 암호화폐 업계에서 일어난 일은 다음과 같습니다
-- 외 7건
-
-### 투자자 체크포인트
-
-- **핫 키워드**: 비트코인, AI, 이더리움
-- **주요 출처**: Binance(35건), Cointelegraph(15건), Decrypt(15건)
-- 시장 영향 가능성이 있는 거래소 공지 8건 포함
-- 프로모션성 거래소 공지 6건 제외
-
-<picture><source srcset="{{ '/assets/images/generated/news-briefing-crypto-2026-12-09.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/news-briefing-crypto-2026-12-09.png' | relative_url }}" alt="news-briefing" loading="lazy" decoding="async"></picture>
-
+- 총 **102건** 수집
+- 주요 테마: 🟠 비트코인, 🏦 거래소, 📈 가격/시장
+- 2026-12-09 암호화폐 핵심 뉴스: 비트코인은 거의 3년 내 최저치를 유지하지만 AI 위험에 대한 우려는 지속됩니다.. 총 102건 분석, 핵심 테마는 비트코인, 거래소, 가격/시장입니다
+- *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스
 
