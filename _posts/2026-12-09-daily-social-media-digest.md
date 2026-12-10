@@ -30,12 +30,13 @@ image_alt: "소셜 미디어 동향 - 2026-12-09 - 소셜 미디어 뉴스 요�
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 소셜 긴급: 연준은 금리 인상으로 설정되었습니다. 더 큰 질문은 얼마나 더 많은가입니다. - 38건 분석</strong><ul><li>📊 <strong>매크로/금리</strong>: 연준, 금리 이슈 부각</li><li>🏛️ <strong>정치/정책</strong>: 트럼프, 이재명 동향 주시</li><li>📈 <strong>가격/시장</strong>: 금통위원, 양날 주목</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVXVOQzRFR1N4UDN2QmdLaTJfUEpTaW5iQ09PMlVaMnhWaGpwLWQzMml2TWREQjNsNE9LQ1VENmR4Mlh4ODJvZHBJYm9FMUNmSm92NW1md2tvSjhrQk5aN2VFb3hIckw1TXBOVDRSVTFoaUxBRGY4VzZpNS1zNzhhZldrOVFUd2RLczZB?oc=5">연준은 금리 인상으로 설정되었습니다. 더 큰 질문은 얼마나 더 많은가입니다.</a></li><li><a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5">거래자들이 연준의 올해 최종 금리 결정에 대비하면서 금은 하락세를 보이고 있습니다.</a> <span class="p0-desc">트레이더들이 연준의 올해 최종 금리 결정에 대비하면서 금은 하락세 Reuters</span></li><li><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxQNGZxV2k1UWlVLUhzSl8tQUh6bWNTMVNRVFZNQ1RpcEJVTVpMM3l4eFg2Q0FVVFNYeW9pVUVKRHBuYVZUcXVjUms1LWZYVzZoTEpDdVhHd0Y1LXd1akxWaFpINy1KalhGMmVsb0RRZXBxUXRuQ2VzQUlXd3hKR2VJS3JrRUtQYjdRS2swRk5GNTJhTDl0Z1BCZFBGS3NVS2VaSDh6WGVDYUNZU2c3YlBlVGln?oc=5">Fed preview: Three things to watch beyond the rate decision - Saxo</a></li></ul></div>
 
+
 ## 전체 뉴스 요약
 
-오늘 수집된 총 38건 중 텔레그램 0건, 소셜 0건, 정치·경제 38건으로 주요 이슈를 정리했습니다.
+오늘 수집된 총 38건 중 텔레그램 0건, 소셜 0건, 정치·경제 38건으로 다양한 이슈가 주요 화제입니다.
 
 **핵심 신호 정리**
-- 주요 테마: 주요 이슈
+- 주요 테마: 다양한 이슈
 - 긴급 알림 3건에 대한 선별 모니터링
 
 ## 정치·경제 동향

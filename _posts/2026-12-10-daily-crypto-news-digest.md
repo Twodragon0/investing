@@ -41,40 +41,13 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-10 - 암호화폐 뉴스 요
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 암호화폐 긴급: 비트코인 후원자가 FUD로 FUD에 맞서 싸우면서 Cloudflare 주식 슬라이드 - 91건 분석</strong><ul><li>🟠 <strong>비트코인</strong>: 비트코인, 구글 동향 주시</li><li>🏦 <strong>거래소</strong>: 26건 수집</li><li>📈 <strong>가격/시장</strong>: 매도세 동향 주시</li><li>🤖 <strong>AI/기술</strong>: 구글 이슈 부각</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud">비트코인 후원자가 FUD로 FUD에 맞서 싸우면서 Cloudflare 주식 슬라이드</a> <span class="p0-desc">Crypto Twitter는 Cloudflare에게 CEO Matthew Prince에게 자신의 약을 맛보게 하여 회사 주식이 개장 전에 5% 이상 하락하자 가짜 해킹 소문을 퍼뜨.</span></li><li><a href="https://decrypt.co/384859/binance-hack-pushed-crypto-up-the-agenda-says-global-watchdog-fatf">바이낸스 글로벌 감시 FATF는 해킹으로 암호화폐를 '의제'로 밀어 넣었다고 말합니다.</a> <span class="p0-desc">FATF의 자일스 톰슨(Giles Thomson) 회장은 감시단이 아직 암호화폐 표준을 시행하지 않은 국가에 대해 "간단하고 예리한 검토"를 시작했다고 말했습니다.</span></li><li><a href="https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound">비트코인은 시장이 연준 금리 결정을 기다리면서 $50,000를 회수합니다.</a> <span class="p0-desc">비트코인은 구매자들이 $51,570의 실현 가격을 되찾기 위해 주말 최저치에서 $10,000를 반등했습니다.</span></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: 비트코인 후원자가 FUD로 FUD에 맞서 싸우면서 Cloudflare 주식 슬라이드 
-외 P0 긴급 이슈 4건이 추가 감지되었습니다. 총 91건의 뉴스 중 P1 주요 이슈도 6건 확인됩니다.
-
-### 테마별 동향
-
-- **🟠 비트코인** (35건): 비트코인, 구글, $50K 심리 지표가 변동 중이며, 주요 지지·저항선 근접 여부를 점검하세요.
-- **🏦 거래소** (26건): binance, bstocks, tokenized 이슈에 대한 시장 반응을 모니터링할 필요가 있습니다.
-- **📈 가격/시장** (18건): 매도세 시장 흐름이 활발하며, 주요 가격대에서의 매물 분포를 살펴보세요.
-
-**리스크 수준 [ELEVATED]**: 주요 리스크 이벤트가 확인되었습니다. 시장 동향을 면밀히 주시하세요.
-
-### 긴급 이슈
-
-- 비트코인 후원자가 FUD로 FUD에 맞서 싸우면서 Cloudflare 주식 슬라이드
-- 바이낸스 글로벌 감시 FATF는 해킹으로 암호화폐를 '의제'로 밀어 넣었다고 말합니다.
-- 비트코인은 시장이 연준 금리 결정을 기다리면서 $50,000를 회수합니다.
-
-### 주요 이슈
-
-- 비트코인 ETF 구매자는 BTC 테스트 $50,000로 이틀 만에 $632M로 돌아왔습니다.
-- 오전 회의록: 노동부가 암호화폐에 대한 401(k) 문을 열다
-- 외 3건
-
-### 투자자 체크포인트
-
-- **핫 키워드**: 비트코인, AI, 이더리움
-- **주요 출처**: Binance(35건), Decrypt(15건), Cointelegraph(15건)
-- 시장 영향 가능성이 있는 거래소 공지 8건 포함
-- 프로모션성 거래소 공지 6건 제외
-
-<picture><source srcset="{{ '/assets/images/generated/news-briefing-crypto-2026-12-10.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/news-briefing-crypto-2026-12-10.png' | relative_url }}" alt="news-briefing" loading="lazy" decoding="async"></picture>
-
+- 총 **91건** 수집
+- 주요 테마: 🟠 비트코인, 🏦 거래소, 📈 가격/시장
+- 2026-12-10 암호화폐 핵심 뉴스: EU, 러시아 제재 패키지에서 암호화폐 거래소 KuCoin 금지 제안, 문서에 나와 있음. 총 91건 분석, 핵심 테마는 비트코인, 거래소, 가격/시장입니다
+- *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스
 
