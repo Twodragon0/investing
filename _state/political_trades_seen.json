@@ -1,34 +1,5 @@
 {
   "seen": {
-    "57f4c1c61d89d1743574a4b5": "2026-11-09T19:59:13",
-    "5c341bc7580c743fd13785f5": "2026-11-09T19:59:13",
-    "c18c0b4a1c4de00a76cdb9d2": "2026-11-09T19:59:13",
-    "e7bbea2e38cdb9b42f80bb7f": "2026-11-09T19:59:13",
-    "c4a040ea06437d024c91964b": "2026-11-09T19:59:13",
-    "a7363d002a0af7f2fde75f1d": "2026-11-09T19:59:13",
-    "5f51a8e03274a3b3ad439dea": "2026-11-09T19:59:13",
-    "881d664dd4ea9a1617aebc4c": "2026-11-09T19:59:13",
-    "13b0fd4255e68ee5a9cc3ab1": "2026-11-09T19:59:13",
-    "3e546fc7c32298ee219dcc58": "2026-11-09T19:59:13",
-    "5e6d94c5b200fa3a8d4271be": "2026-11-09T19:59:13",
-    "2a48807ba4b23fd0284193b0": "2026-11-09T19:59:13",
-    "2a794ba29de776204ab5cdf8": "2026-11-09T19:59:13",
-    "4c54a43ab814cd83f2b70547": "2026-11-09T19:59:13",
-    "d660e6e70a753f0e2df21dda": "2026-11-09T19:59:13",
-    "dfbc380f95401661ebd7e181": "2026-11-09T19:59:13",
-    "029f8c59fea5bbbae269fe43": "2026-11-09T19:59:13",
-    "42c0538818f200121ee01abc": "2026-11-09T19:59:13",
-    "a749c9394010c0630ac37ed6": "2026-11-09T19:59:13",
-    "ad38af36c9b23129161cf2a3": "2026-11-09T19:59:13",
-    "0583aab7040f3038e2329183": "2026-11-09T19:59:13",
-    "7d4d26306d36e76360940b78": "2026-11-09T19:59:13",
-    "67e9679af64f69b62c92edbf": "2026-11-09T19:59:13",
-    "1c733639fce5341e626d61d0": "2026-11-09T19:59:13",
-    "672bd32b13b037aea815d00b": "2026-11-09T19:59:13",
-    "da65438092235356930053c2": "2026-11-09T19:59:13",
-    "c3cfe54c7a4a9c4c14205c28": "2026-11-09T19:59:13",
-    "551963d900b12de8f0f244ea": "2026-11-09T19:59:13",
-    "1f32e3c30b2d2f27f36eb024": "2026-11-09T19:59:13",
     "79ed4034aab5b834a8d4fb48": "2026-11-10T17:14:09",
     "c5f02781d48f07ac2ffb68e0": "2026-11-10T17:14:09",
     "aeb214ed427f05f814f47c4f": "2026-11-10T17:14:09",
@@ -1187,7 +1158,56 @@
     "32357764f0b75123e1a3c7e3": "2026-12-08T21:32:23",
     "d421d8b63811cdec081bff0b": "2026-12-08T21:32:23",
     "b5a288edfd96fc57a2904cd4": "2026-12-08T21:32:23",
-    "8692d1ee551ccf213e7cb6b9": "2026-12-08T21:32:23"
+    "8692d1ee551ccf213e7cb6b9": "2026-12-08T21:32:23",
+    "6303fd1c8c7c93d3f97540f0": "2026-12-10T00:18:33",
+    "7cc8c9efbf2b8980a61041c9": "2026-12-10T00:18:33",
+    "dc0acfd8edb7f63d823279c8": "2026-12-10T00:18:33",
+    "8d9f427e0619d843a781fe61": "2026-12-10T00:18:33",
+    "118bd7db0bc50b40cfe79fa4": "2026-12-10T00:18:33",
+    "f26d66c97b086bebc862abf8": "2026-12-10T00:18:33",
+    "b5cd295f662916e4aed61652": "2026-12-10T00:18:33",
+    "d4bd97d65505d5971e508ef6": "2026-12-10T00:18:33",
+    "c3dd01f4af12db2363138986": "2026-12-10T00:18:33",
+    "0322b19c6e9bbe895a4ced3c": "2026-12-10T00:18:33",
+    "f0d2f6820e3ea2bf0add2d0e": "2026-12-10T00:18:33",
+    "fad19b865508e945c60c571e": "2026-12-10T00:18:33",
+    "9da1cd1dc07cb9818c9b8989": "2026-12-10T00:18:33",
+    "36e6f5209332d64b0d19e76b": "2026-12-10T00:18:33",
+    "4b601fe3a391a5d784a9faa0": "2026-12-10T00:18:33",
+    "d9e2beab273f660d48716029": "2026-12-10T00:18:33",
+    "5290d5962d80a3ab3d1f78d5": "2026-12-10T00:18:33",
+    "7b117c84af89c000f8b99df4": "2026-12-10T00:18:33",
+    "5d70174b0517bc98d07a7708": "2026-12-10T00:18:33",
+    "83ddb38b8b29cffe2487c5d7": "2026-12-10T00:18:33",
+    "26c6fcc873b667bad59971d0": "2026-12-10T00:18:33",
+    "95776fe458fd38b8723ea1e2": "2026-12-10T00:18:33",
+    "5903f52badb2fe71aa7afdcc": "2026-12-10T00:18:33",
+    "186cf12a0a7b442f8ae63d7c": "2026-12-10T00:18:33",
+    "726d450a19dbfb9f537acf76": "2026-12-10T00:18:33",
+    "a348730983eabbb1f4d47148": "2026-12-10T00:18:33",
+    "8aca195efd496413d28fc766": "2026-12-10T00:18:33",
+    "cac4e1acede311d3670631d9": "2026-12-10T00:18:33",
+    "b4c02095cbe898a8d4daa870": "2026-12-10T00:18:33",
+    "a0e60215dfa956175e6fcc3f": "2026-12-10T00:18:33",
+    "2044858e55b1fe7d7f6068a0": "2026-12-10T00:18:33",
+    "e063383204113d6b2098b474": "2026-12-10T00:18:33",
+    "6d065d571d9e6661ca50c220": "2026-12-10T00:18:33",
+    "9551b74ac9eded9e6c141cd2": "2026-12-10T00:18:33",
+    "885cfb30eacb90bd88e7d4bf": "2026-12-10T00:18:33",
+    "f6a6b2d4aedd9176bd1fd714": "2026-12-10T00:18:33",
+    "b4505fbe27faa4ed6c8bb72f": "2026-12-10T00:18:33",
+    "8b040ad88025a5fed2f4caf7": "2026-12-10T00:18:33",
+    "e2c3f60d22e54019419fecd3": "2026-12-10T00:18:33",
+    "58fbe07dff71018e1296afad": "2026-12-10T00:18:33",
+    "db325ae192cadc527edc0e01": "2026-12-10T00:18:33",
+    "c56c34a418c0517c762e1b0e": "2026-12-10T00:18:33",
+    "5dfd7346344406c13e18ef9e": "2026-12-10T00:18:33",
+    "529042063668bd03f6e977f6": "2026-12-10T00:18:33",
+    "a747d0c140295b43e17f30b7": "2026-12-10T00:18:33",
+    "1611721c54dd37fb44f32a62": "2026-12-10T00:18:33",
+    "b4fe108a015aa391e257debc": "2026-12-10T00:18:33",
+    "4b3c3f828abb55276b31a2c7": "2026-12-10T00:18:33",
+    "cbcdcb9821f3c6201a7189f9": "2026-12-10T00:18:33"
   },
   "titles": [
     [
@@ -21189,6 +21209,202 @@
     [
       "정치인 거래정책 리포트 20261209",
       "2026-12-09"
+    ],
+    [
+      "미 공화당 민주당 의회 장악 앞두고 의원 주식거래 제한법 처리 추진 파이낸스투데이",
+      "2026-12-10"
+    ],
+    [
+      "ro khanna stock trades and disclosures techgraph",
+      "2026-12-10"
+    ],
+    [
+      "how nancy pelosis net worth changed during her time in congress newsweek",
+      "2026-12-10"
+    ],
+    [
+      "ss innovations international ssii director adams bought 5000 shares for 6750 at 135 quantisnow",
+      "2026-12-10"
+    ],
+    [
+      "a trust overseen by director butlers spouse received 1107 hamilton beach hbb class a shares as a gift stocktitan",
+      "2026-12-10"
+    ],
+    [
+      "information services group iii director pfau received 19787 restricted stock units on dec 8 stocktitan",
+      "2026-12-10"
+    ],
+    [
+      "williams reported that the 1107 hamilton beach hbb shares acquired as a gift were held in a trust for his spouse stocktitan",
+      "2026-12-10"
+    ],
+    [
+      "three gifts totaling 3324 class a shares were reported by hamilton beach brands hbb director rankin stocktitan",
+      "2026-12-10"
+    ],
+    [
+      "circle crcl chief accounting officer schulz amends her report to add a grant of 16716 stock units stocktitan",
+      "2026-12-10"
+    ],
+    [
+      "gen digital gen coo ko sells 9641 shares at 3300 and still directly holds 702337 shares stocktitan",
+      "2026-12-10"
+    ],
+    [
+      "when a stock grant vested consensus cloud ccsi cto sullivan had 1272 shares withheld for taxes stocktitan",
+      "2026-12-10"
+    ],
+    [
+      "thermo fisher tmo ceo casper sells 9720 shares at reported prices of 69755 to 71101 stocktitan",
+      "2026-12-10"
+    ],
+    [
+      "a trust holds 1887 shares for hamilton beach hbb director williams after a gift of 1107 shares stocktitan",
+      "2026-12-10"
+    ],
+    [
+      "dollar general dg general counsel collier exercises options and sells 2103 shares at 13725 on average stocktitan",
+      "2026-12-10"
+    ],
+    [
+      "installed building products ibp external affairs president hire sells 6652 shares at 23639 to 23755 per share stocktitan",
+      "2026-12-10"
+    ],
+    [
+      "anne f rankins trust directly held 1887 hamilton beach hbb shares after a gift of 1107 shares stocktitan",
+      "2026-12-10"
+    ],
+    [
+      "hewlett packard enterprise hpe evp schultz converts stock units and dividend rights into 72053 shares stocktitan",
+      "2026-12-10"
+    ],
+    [
+      "when a stock grant vested krulich had 235 shares of consensus cloud ccsi withheld for taxes stocktitan",
+      "2026-12-10"
+    ],
+    [
+      "trump lets crypto and private equity into your retirement funds the washington post",
+      "2026-12-10"
+    ],
+    [
+      "us finalizes 401k rule allowing crypto in retirement plans even as market slides coindesk",
+      "2026-12-10"
+    ],
+    [
+      "us sec proposes changes to brokerdealer rules for crypto assets",
+      "2026-12-10"
+    ],
+    [
+      "trump just opened the door to crypto in your 401k theres a catch",
+      "2026-12-10"
+    ],
+    [
+      "401k crypto rule final safe harbor for 108t market financefeeds",
+      "2026-12-10"
+    ],
+    [
+      "crypto could soon be in your 401k under this new labor department rule change news 5 cleveland wews",
+      "2026-12-10"
+    ],
+    [
+      "재산신고 대상자 1분 만에 확인인사혁신처 공직윤리 우수사례 선정",
+      "2026-12-10"
+    ],
+    [
+      "공직자 재산등록 대상 여부 1분 만에 확인인사처 공직윤리 우수사례 3건 선정 피앤피뉴스",
+      "2026-12-10"
+    ],
+    [
+      "euro stays resilient ahead of fed interest rate decision wwwtmgmcom",
+      "2026-12-10"
+    ],
+    [
+      "euro holds firm as traders brace for fed interest rate decision fxstreet",
+      "2026-12-10"
+    ],
+    [
+      "fed interest rate decision in focus as euro stays resilient wwwtmgmcom",
+      "2026-12-10"
+    ],
+    [
+      "美 연준 12월 금리 인상 전망 우세국내 증시한은 통화정책 영향은 한양경제",
+      "2026-12-10"
+    ],
+    [
+      "美 기준금리 4대 진입 내년 두 차례 더 올린다한은 딜레마 심화 obc 뉴스",
+      "2026-12-10"
+    ],
+    [
+      "美 기준금리 오늘 새벽 결정인상 유력 한국 경제에 어떤 파장 미치나 데일리25",
+      "2026-12-10"
+    ],
+    [
+      "美 연준 추가 인상에 한은 셈법 복잡내년 1월 금통위 선택 주목 파이낸셜리뷰",
+      "2026-12-10"
+    ],
+    [
+      "집중취재 슈퍼 목요일 d1증시가계 영향은 매일경제 마켓",
+      "2026-12-10"
+    ],
+    [
+      "긴급 경제 속보 미 연준 금리 인상 425 돌파 내년 두 차례 추가 인상 시사 내외일보",
+      "2026-12-10"
+    ],
+    [
+      "美연준 만장일치 기준금리 025p 인상내년 두 차례 추가 긴축 예고 wwwgfrcokr",
+      "2026-12-10"
+    ],
+    [
+      "fed raises rates again defying trumps demand for a cut the washington post",
+      "2026-12-10"
+    ],
+    [
+      "the fed raised rates again whats next the hill",
+      "2026-12-10"
+    ],
+    [
+      "fed raises rates again and plans for more",
+      "2026-12-10"
+    ],
+    [
+      "gold hits threeweek high as fed chairman warshs dovish remarks weigh on yields",
+      "2026-12-10"
+    ],
+    [
+      "trump accuses fed of trying to kill economy after rate hike demands rate cuts",
+      "2026-12-10"
+    ],
+    [
+      "us federal reserve raises interest rates in final meeting of the year al jazeera",
+      "2026-12-10"
+    ],
+    [
+      "fed dashes hopes of gold rally after signaling more interest rate hikes",
+      "2026-12-10"
+    ],
+    [
+      "federal reserve raises rates again with 2 more hikes expected in 2027 abc news breaking news latest news and videos",
+      "2026-12-10"
+    ],
+    [
+      "fed raises rates sees more to come in 27 axios",
+      "2026-12-10"
+    ],
+    [
+      "trump accuses fed of doing everything possible to kill the economy politico",
+      "2026-12-10"
+    ],
+    [
+      "the fed is poised to hike interest rates as trump ramps up pressure for a cut",
+      "2026-12-10"
+    ],
+    [
+      "trump pressuring the federal reserve to lower interest rates ahead of its meeting pbs",
+      "2026-12-10"
+    ],
+    [
+      "정치인 거래정책 리포트 20261210",
+      "2026-12-10"
     ]
   ],
   "seen_urls": {}
