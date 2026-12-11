@@ -35,12 +35,10 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-08 - 주식 뉴스 요약 이�
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE5FckUwNXBhQi05Y0M5b3gyV19YV0ZrMVE0Uk1BVmtUcFpWRTNZZTUxVFdieGJ0Ymt5TVZkOWVrUDV0bWotMURvMW5uSFl5dTNZWVUwbEo1UVEtZGU5akVOTXRtNlZvY2hSa25UWXdBMGzSAXRBVV95cUxPRUFta2l4TkhYYWxURUpVWUNvalVzZjk1R2hvclZZcTlSQWJmamVOb25LUTRQWDJiR2E4cElYa3BKWnJDa1lDMGJ3OHdONnRZc1VOdkZ1Ukw0TXc2RXpVd1pPSXhPZkNPbWRIaUJZYmJYZU9kZg?oc=5">코스피, 美 금리 결정·AI 불확실성에 하락…5,223.94 마감 - 산경투데이</a> <span class="p0-desc">코스피, 美 금리 결정·AI 불확실성에 하락…5,223.94 마감 산경투데이</span></li><li><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE9rU0RRbi1OdV9LRElwUW5oMk9JRGZHb1QwbEpwWnRnemFOU3RJTThWZ3lsWXBjMW9kMlJMekdNSndjZXpYcWpXQU9xR1MyaDVyaGV1aV8xeGRLcEZhM01jdU5QejlXMlpGYWw4YkxB?oc=5">코스피·코스닥 매도 사이드카 동시 발동 - 이슈밸리</a> <span class="p0-desc">코스피·코스닥 매도 사이드카 동시 발동 이슈밸리</span></li><li><a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxQYkdTSElsRVRad2NzSXNPNEYzSUVMOXlnVWlIbnA5ODIwNnQ1R0M4Q3N5SDVnRGtLLWFvM0ZPZVp2aFhOcFlIUUtCLWh5YTV0U0xWcFBkbEpYTmo0Z3p0QTlpVUtOTmlEcnBwemNnMmdWbFpicFZTVFRSbUJ6Y3BqcnJfRXpxSE1fdXhNTnlvamZQTVlzdjBzNUd0VQ?oc=5">Rupee, bond yields to react to Fed rate decision and portfolio flows - Crypto Briefing</a></li></ul></div>
 
 
-
 ## 전체 뉴스 요약
 
 - KOSPI 5,223.94 (-0.19%): 소폭 조정 중이나 기술적 지지선 부근에서 반등 가능성이 있습니다.
 - KOSDAQ 707.27 (-0.21%).
-- 2026-12-08 주식 시장에서 166건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,223.94(-0.19%), KOSDAQ 707.27(-0.21%), USD/KRW 1,313.38(-0.36%).
 - *Stock market today: Nasdaq and S&P 500 slide, Dow wavers as chip stocks fall, bitcoin stabilizes Yahoo Finance Stock.*
 
 ## 테마별 주요 뉴스

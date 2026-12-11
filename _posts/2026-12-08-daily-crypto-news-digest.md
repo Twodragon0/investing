@@ -43,12 +43,10 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-08 - 암호화폐 뉴스 요
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxNZE1uRDZHOFNtREdaX3ZUeUxVaDNBdHZvTTJXYWQzWTZjTzFzdjZGelppcTlmRURBb3NuMHZnbmdXUFYwdURZMnZTaUtWbUE1MHNFMHlhb3djSFlBU1pGazJlZmN1WERmcXRsMllyMTJSTTIwMFY3WFh2RDV3YWJWYVctTjQzX003amtJUUxjSVpfYWcyQnpXdXNRY3FvdkZvY0I2WC1YbWhGT2dqcHRXUWRYYlZ3V1Y4UTVDcw?oc=5">암호화폐 폭락은 스위스에서 해당 부문의 문제를 악화시킵니다 - SWI swissinfo.ch</a> <span class="p0-desc">암호화폐 폭락은 스위스에서 해당 부문의 문제를 악화시킵니다 SWI swissinfo.ch</span></li><li><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KNlA0dmo5a2lqaFF2Y1lVNTI2dnhZSTdOZEFqVEVaUXNfNG5VVVlLclkwaGw1OUk1b0ZzY1J0MjJJcVVPU0pJbUFKaVZMeHBhYlN2RTVDN1djT0k5QWYtTdIBeEFVX3lxTE0xNmYzeUpldEM1bGV6MjNjWWxscW1SUHlnRldDdEdabnliRDdldXdPbmtQQlJOZ3Nkc0V1TVY5VjFERVZsYjNhR3JWX0VnNUR6QVQzN0tLT2xCeHNHbW5yYURka0tCcHlWakM3OExPbG80clBJRlpYRg?oc=5">AI 난제 풀이 속도에 커지는 보안 불확실성…비트코인 대응력은</a> <span class="p0-desc">AI 난제 풀이 속도에 커지는 보안 불확실성…비트코인 대응력은 뉴시스 “AI에 암호 뚫릴수 있다” 소문이 사실로… 비트코인 한달새 반토막 동아일보 "AI에 뚫린다" 공포에 비트코인.</span></li><li><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JOEFSTGI1dU9OZmp3bFJ2Z1BpTFlRcy0wX2M3Y1R6UlV0cWhOWHlEVTl1TnZTQzN1U2xXVGVNZU5GQWl3NjU4VnNfUTZKV2gwREE?oc=5">“비트코인 다 팔았다”…4만달러대로 폭락, ‘부자 아빠’도 손절했다는데</a> <span class="p0-desc">“비트코인 다 팔았다”…4만달러대로 폭락, ‘부자 아빠’도 손절했다는데 매일경제</span></li></ul></div>
 
 
-
 ## 전체 뉴스 요약
 
 - 총 **96건** 수집
 - 주요 테마: 🟠 비트코인, 🏦 거래소, 📈 가격/시장
-- 2026-12-08 암호화폐 핵심 뉴스: 비트코인은 거의 3년 내 최저치를 유지하지만 AI 위험에 대한 우려는 지속됩니다.. 총 96건 분석, 핵심 테마는 비트코인, 거래소, 가격/시장입니다
 - *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스

@@ -38,7 +38,6 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-10 - 주식 뉴스 요약 이�
 
 - KOSPI 5,391.35 (+2.53%): 강한 상승세로 매수 심리가 우세합니다. 외국인·기관 순매수 여부를 확인할 필요가 있습니다.
 - KOSDAQ 738.32 (+1.99%).
-- 2026-12-10 주식 시장에서 200건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,391.35(+2.53%), KOSDAQ 738.32(+1.99%), USD/KRW 1,316.08(-0.34%).
 - *What the latest interest rate hike from the Fed means for your wallet CNN Fed raises rates, signals two more hikes.*
 
 ## 테마별 주요 뉴스
