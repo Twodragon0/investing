@@ -1,44 +1,5 @@
 {
   "seen": {
-    "79ed4034aab5b834a8d4fb48": "2026-11-10T17:14:09",
-    "c5f02781d48f07ac2ffb68e0": "2026-11-10T17:14:09",
-    "aeb214ed427f05f814f47c4f": "2026-11-10T17:14:09",
-    "5d52673056c6c6ca820dc1fc": "2026-11-10T17:14:09",
-    "b7b85604bc5bd882db5ad764": "2026-11-10T17:14:09",
-    "85ffdb95c1d0c8e2299a91c9": "2026-11-10T17:14:09",
-    "df4bdd7f046e7b8ef455177f": "2026-11-10T17:14:09",
-    "3b7929b14850eac32ec71ddc": "2026-11-10T17:14:09",
-    "f74a449288b8dd1747068160": "2026-11-10T17:14:09",
-    "72a30bb830be1f15d31eeacb": "2026-11-10T17:14:09",
-    "d21054acff264d296d43d9b8": "2026-11-10T17:14:09",
-    "d629ed9e9bb7747e1db345ee": "2026-11-10T17:14:09",
-    "6eea4a4dd66d4abd288f8672": "2026-11-10T17:14:09",
-    "60423ab8a0cb17c92c4af40e": "2026-11-10T17:14:09",
-    "63775c93f7d906084440655d": "2026-11-10T17:14:09",
-    "d2833b4a62e83152768f1c34": "2026-11-10T17:14:09",
-    "2c145d73d1cad1eae1fd9a36": "2026-11-10T17:14:09",
-    "f75b114ca7d872d6d37b8f35": "2026-11-10T17:14:09",
-    "c8dc6043e4968583f77bdab7": "2026-11-10T17:14:09",
-    "3cb959e0d302181779b7dc96": "2026-11-10T17:14:09",
-    "cd34e0acd8d9425a280df853": "2026-11-10T17:14:09",
-    "1d05ae9dd3790288af4f0eea": "2026-11-10T17:14:09",
-    "67430786a5f812e4196f7968": "2026-11-10T17:14:09",
-    "5363b4d5107021b0eddba9f4": "2026-11-10T17:14:09",
-    "5b75591b1991ef67f0c6b4d2": "2026-11-10T17:14:09",
-    "b9f0e154d196d841096f1c84": "2026-11-10T17:14:09",
-    "bd482617996d7babaf0966a7": "2026-11-10T17:14:09",
-    "ebf8c6e2c18c5c6c8aa04f50": "2026-11-10T17:14:09",
-    "540c0dda06c054c9c262bfdf": "2026-11-10T17:14:09",
-    "f83607f0d3f073b1a5772583": "2026-11-10T17:14:09",
-    "c542e917bd08c7cedbc0f1be": "2026-11-10T17:14:09",
-    "4f41632539593859c6aeb091": "2026-11-10T17:14:09",
-    "36ac1f5f0f8cd45d4d92c2da": "2026-11-10T17:14:09",
-    "49089986704ea06f5f6cf96e": "2026-11-10T17:14:09",
-    "f0d4e21bf25e88a63248b976": "2026-11-10T17:14:09",
-    "2dc198a227688dc3e38be1b9": "2026-11-10T17:14:09",
-    "8137f0cee11c0712883f0b5b": "2026-11-10T17:14:09",
-    "05970610c2ad44ac18e986e5": "2026-11-10T17:14:09",
-    "dc1cd11080da2291de894413": "2026-11-10T17:14:09",
     "4d33a98f3a20100f7d089069": "2026-11-11T17:22:09",
     "a9075e776777fcc4006e8923": "2026-11-11T17:22:09",
     "51aa3427aea3d888f1ab1bda": "2026-11-11T17:22:09",
@@ -1207,205 +1168,71 @@
     "1611721c54dd37fb44f32a62": "2026-12-10T00:18:33",
     "b4fe108a015aa391e257debc": "2026-12-10T00:18:33",
     "4b3c3f828abb55276b31a2c7": "2026-12-10T00:18:33",
-    "cbcdcb9821f3c6201a7189f9": "2026-12-10T00:18:33"
+    "cbcdcb9821f3c6201a7189f9": "2026-12-10T00:18:33",
+    "49a2d775f0cbade855cc586a": "2026-12-11T02:50:01",
+    "cd46751dd77510c50dfb1e76": "2026-12-11T02:50:01",
+    "84ed29c7b3c86515f1df23af": "2026-12-11T02:50:01",
+    "2d44d058bba1ae268d4e7123": "2026-12-11T02:50:01",
+    "f39c161acebac57e0b1f7ebd": "2026-12-11T02:50:01",
+    "cafeeccce3899a8fc982d673": "2026-12-11T02:50:01",
+    "ddd641748c351fe14a917ebb": "2026-12-11T02:50:01",
+    "9bedca8626e8a8fc29cfe964": "2026-12-11T02:50:01",
+    "25dc74cc139f3475c7fd57d5": "2026-12-11T02:50:01",
+    "1813189ea3c97e8d635e79c4": "2026-12-11T02:50:01",
+    "7de397acb4b02da00d22d96d": "2026-12-11T02:50:01",
+    "8652fa4752debc41758d32ec": "2026-12-11T02:50:01",
+    "c84ae8220e8c14790df67e1f": "2026-12-11T02:50:01",
+    "29b7bda255c36587296fdebc": "2026-12-11T02:50:01",
+    "122bd22a05bcec962b2814aa": "2026-12-11T02:50:01",
+    "41c90f3ed21950275caa4fde": "2026-12-11T02:50:01",
+    "7105b34dd503608feb2e88ef": "2026-12-11T02:50:01",
+    "5c76a53cdd1a89ced9d40864": "2026-12-11T02:50:01",
+    "c3e1ff3f959db1191b8bcb07": "2026-12-11T02:50:01",
+    "d6f63e66aca30e9901c22e50": "2026-12-11T02:50:01",
+    "18ef0203696ebb78bd50aae3": "2026-12-11T02:50:01",
+    "a575cca6dcea3ecc7789d133": "2026-12-11T02:50:01",
+    "c82d9afed68acc2afa0b5a9d": "2026-12-11T02:50:01",
+    "860fb90a23c5b181c27a2fbd": "2026-12-11T02:50:01",
+    "d1f025ed4145a09040b02f4b": "2026-12-11T02:50:01",
+    "d60031d3475184c015730860": "2026-12-11T02:50:01",
+    "6dce7064c143abc783acacb3": "2026-12-11T02:50:01",
+    "5a4dd32f69d48280894b1b70": "2026-12-11T02:50:01",
+    "27f9f532ba811b00e03b6382": "2026-12-11T02:50:01",
+    "d45e8ddd33a4bbb7c738bee6": "2026-12-11T02:50:01",
+    "ae251aaad41de1a04a444a8e": "2026-12-11T02:50:01",
+    "319b1c09cba979294cd7af72": "2026-12-11T02:50:01",
+    "9ff33a784b92627dd40b4be5": "2026-12-11T02:50:01",
+    "d0b4d36103fbf5a56786aa03": "2026-12-11T02:50:01",
+    "d39b91113370162fa7836a1b": "2026-12-11T02:50:01",
+    "d1cbe38c9b53b853cc614c1a": "2026-12-11T02:50:01",
+    "366ee3b770c872eeac9189a0": "2026-12-11T02:50:01",
+    "4a4a7dae9dd301d93e192c12": "2026-12-11T02:50:01",
+    "bed9f68e8839c2df399f5569": "2026-12-11T02:50:01",
+    "efcb4591386dcb3403d1911c": "2026-12-11T02:50:01",
+    "ed679f5aecc62852f783ea48": "2026-12-11T02:50:01",
+    "3ced513e9515add70a8513a6": "2026-12-11T02:50:01",
+    "b93f0a2a860c610b8eb5edcf": "2026-12-11T02:50:01",
+    "9853b445f2c1f6bf60ad1814": "2026-12-11T02:50:01",
+    "926c5e72af87c8fd8934bdc1": "2026-12-11T02:50:01",
+    "16cda38b2559108e2207ff37": "2026-12-11T02:50:01",
+    "4fb8f735267bc2616dfd267e": "2026-12-11T02:50:01",
+    "97feb585d6c25d833383280b": "2026-12-11T02:50:01",
+    "19af2671804023ff755233ef": "2026-12-11T02:50:01",
+    "a5e85f0a7da8533d74973e5d": "2026-12-11T02:50:01",
+    "a2beab3e78cf6a343f6552f5": "2026-12-11T02:50:01",
+    "f5626817317e7af663e2565e": "2026-12-11T02:50:01",
+    "8b4758e8a21e45e8c664b9f9": "2026-12-11T02:50:01",
+    "5d15227cb25aaae5f7b00d13": "2026-12-11T02:50:01",
+    "6d8ed5ee915d7e1a8489068c": "2026-12-11T02:50:01",
+    "8e989ecf28b91fbbe547adcb": "2026-12-11T02:50:01",
+    "cbbe49bec8aa3d4d896c48ff": "2026-12-11T02:50:01",
+    "c340c11b29b56bdfffd6e06c": "2026-12-11T02:50:01",
+    "b642319e3539146874538def": "2026-12-11T02:50:01",
+    "593358e51ad8934d4691b446": "2026-12-11T02:50:01",
+    "a90614cbb79bc8a1eec09b53": "2026-12-11T02:50:01",
+    "938a82b39b97dc4baf626d2b": "2026-12-11T02:50:01"
   },
   "titles": [
-    [
-      "정치인 거래정책 리포트 20260524",
-      "2026-05-24"
-    ],
-    [
-      "form 4 beyond meat inc insider trading activity stock titan",
-      "2026-05-25"
-    ],
-    [
-      "lawsuit risk presidents scorn why us companies are tiptoeing into the trump tariffrefund race the business times",
-      "2026-05-25"
-    ],
-    [
-      "trump postpones ai executive order after david sacks warns of regulatory risks crypto briefing",
-      "2026-05-25"
-    ],
-    [
-      "trump signs twin executive orders to supercharge fintech innovation and crack down on financial crime castle crypto",
-      "2026-05-25"
-    ],
-    [
-      "trump delays ai executive order after tech industry pushback siliconangle",
-      "2026-05-25"
-    ],
-    [
-      "euribor forecast 2026 mortgage payment impact infoerdvelt",
-      "2026-05-25"
-    ],
-    [
-      "june fed rate decision preview next step toward a hawkish hike tradingkey",
-      "2026-05-25"
-    ],
-    [
-      "물가환율집값 3중고 한은 기준금리 인상 깜박이 켜나",
-      "2026-05-25"
-    ],
-    [
-      "글로벌 경제지표 美 1분기 gdp4월 pce 주목한국은행 기준금리 결정",
-      "2026-05-25"
-    ],
-    [
-      "n위크 한은 기준금리 결정 성장률 전망치는증시 빅 이벤트 데이 조세금융신문",
-      "2026-05-25"
-    ],
-    [
-      "주간금융이슈 신현송 한은 총재 첫 금통위 매파적 금리 동결 전망 뉴스핌",
-      "2026-05-25"
-    ],
-    [
-      "한은 매파적 동결 유력올해 인상 신호 나오나",
-      "2026-05-25"
-    ],
-    [
-      "정치인 거래정책 리포트 20260525",
-      "2026-05-25"
-    ],
-    [
-      "trumps trading volume just jumped 10x and topped all of congress combined 247 wall st",
-      "2026-05-26"
-    ],
-    [
-      "트럼프 행정명령 넘어 법안으로美 의회 비트코인 비축 확대 추진 데일리머니",
-      "2026-05-26"
-    ],
-    [
-      "fed decision in june odds defi rate",
-      "2026-05-26"
-    ],
-    [
-      "정치인 거래정책 리포트 20260526",
-      "2026-05-26"
-    ],
-    [
-      "senator makes rare stock trade may have lost big",
-      "2026-05-27"
-    ],
-    [
-      "qualcomm cofounders granddaughter sells up to 2 million in qcom stock near record high",
-      "2026-05-27"
-    ],
-    [
-      "form 4 quanta services inc insider trading activity stock titan",
-      "2026-05-27"
-    ],
-    [
-      "form 4 xoma royalty corp insider trading activity stock titan",
-      "2026-05-27"
-    ],
-    [
-      "director bentzvi avraham granted 137141 quantum cyber mynz shares stock titan",
-      "2026-05-27"
-    ],
-    [
-      "hilltop holdings hth evp adds shares through automatic dividend reinvestment stock titan",
-      "2026-05-27"
-    ],
-    [
-      "form 4 trinity industries inc insider trading activity stock titan",
-      "2026-05-27"
-    ],
-    [
-      "form 4 liquidity services inc insider trading activity stock titan",
-      "2026-05-27"
-    ],
-    [
-      "form 4 tetra technologies inc insider trading activity stock titan",
-      "2026-05-27"
-    ],
-    [
-      "one stop systems oss director sale covers taxes on rsu vesting stock titan",
-      "2026-05-27"
-    ],
-    [
-      "hilltop holdings hth director sobel adds shares through dividend reinvestment stock titan",
-      "2026-05-27"
-    ],
-    [
-      "form 4 regional management corp insider trading activity stock titan",
-      "2026-05-27"
-    ],
-    [
-      "form 4 clearpoint neuro inc insider trading activity stock titan",
-      "2026-05-27"
-    ],
-    [
-      "form 4 coronado global resources inc insider trading activity stock titan",
-      "2026-05-27"
-    ],
-    [
-      "microchip technology mchp coo logs openmarket sale of 5000 shares stock titan",
-      "2026-05-27"
-    ],
-    [
-      "regional management nyse rm director granted 3583 shares in form 4 filing stock titan",
-      "2026-05-27"
-    ],
-    [
-      "trumps new order could change xrp forever mexc",
-      "2026-05-27"
-    ],
-    [
-      "신현송 첫 금통위연내 금리인상 신호 나올까 연합뉴스tv",
-      "2026-05-27"
-    ],
-    [
-      "증권가 5월 금통위 매파적 동결인상 시그널 확인 전망",
-      "2026-05-27"
-    ],
-    [
-      "what to expect from kevin warshs fed in the first 100 days council on foreign relations",
-      "2026-05-27"
-    ],
-    [
-      "new fed chairman kevin warsh wants to break 2 fomc practices from the last 15 years and it could be bad news for stock investors the motley fool",
-      "2026-05-27"
-    ],
-    [
-      "microsoft stock price trading near 419 ahead of fed decision week",
-      "2026-05-27"
-    ],
-    [
-      "정치인 거래정책 리포트 20260527",
-      "2026-05-27"
-    ],
-    [
-      "trumps trust made a hard pivot from bonds to stocks this yearwhat the thousands of trades reveal investopedia",
-      "2026-05-28"
-    ],
-    [
-      "itron itri svp sells 216 shares to cover rsu tax withholding stock titan",
-      "2026-05-28"
-    ],
-    [
-      "form 4 phinia inc insider trading activity stock titan",
-      "2026-05-28"
-    ],
-    [
-      "new verastem nasdaq vstm director files initial form 3 ownership stock titan",
-      "2026-05-28"
-    ],
-    [
-      "stock grant lifts eog resources eog director holdings to 2367 shares stock titan",
-      "2026-05-28"
-    ],
-    [
-      "form 4a runway growth finance corp amended insider trading activity stock titan",
-      "2026-05-28"
-    ],
-    [
-      "transocean rig director awarded 30435 restricted share units as equity pay stock titan",
-      "2026-05-28"
-    ],
-    [
-      "taxrelated share sale by itron itri svp donald l reeves stock titan",
-      "2026-05-28"
-    ],
     [
       "sotera health shc director awarded 14970 rsus as equity compensation stock titan",
       "2026-05-28"
@@ -21405,6 +21232,254 @@
     [
       "정치인 거래정책 리포트 20261210",
       "2026-12-10"
+    ],
+    [
+      "hawley forces vote on stock trading ban senators block it us senate gov",
+      "2026-12-11"
+    ],
+    [
+      "how the house got to its vote banning stock buys by congress",
+      "2026-12-11"
+    ],
+    [
+      "pelosi and khanna vote against ban on congressional stock trading sfgate",
+      "2026-12-11"
+    ],
+    [
+      "why democrats voted against banning lawmakers from trading stocks the new republic",
+      "2026-12-11"
+    ],
+    [
+      "hawley to force vote on stock trading ban as house passes similar bill",
+      "2026-12-11"
+    ],
+    [
+      "fields pelosi lead congress in estimated nvidia stock holdings primexbt",
+      "2026-12-11"
+    ],
+    [
+      "democrats call gop stock trading ban weak as senate passage uncertain legis1",
+      "2026-12-11"
+    ],
+    [
+      "congress moves to curb lawmakers stock trading with new house bill the american bazaar",
+      "2026-12-11"
+    ],
+    [
+      "house passes stock trading ban for all 3 branches technology org",
+      "2026-12-11"
+    ],
+    [
+      "the house passed a stock trading ban for congress and trump with a catch 247 wall st",
+      "2026-12-11"
+    ],
+    [
+      "retail investors are watching capitol hills portfolios now techbullion",
+      "2026-12-11"
+    ],
+    [
+      "美 하원 대통령의원 주식 거래 금지법 통과 中 개미들도 관료 거래 금지하라",
+      "2026-12-11"
+    ],
+    [
+      "주식거래 금지법에 반대한 민주당 트럼프 때문이라고 포춘코리아",
+      "2026-12-11"
+    ],
+    [
+      "젠슨황 질타한 美의원들도 엔비디아 주주최대 194억원어치 보유",
+      "2026-12-11"
+    ],
+    [
+      "하원 대통령대법관연방의원 주식 매입 금지법 통과 뉴스앤포스트",
+      "2026-12-11"
+    ],
+    [
+      "하루 80회 거래 트럼프 이제 주식 못하나美 하원 공직자 주식 매수 금지법 통과 아주경제",
+      "2026-12-11"
+    ],
+    [
+      "미 하원 대통령연방의원대법관 개별 주식 신규 매입 금지법 가결 블록체인투데이",
+      "2026-12-11"
+    ],
+    [
+      "미국 하원은 의원과 공직자의 주식 매입을 금지하는 법안을 통과시켰습니다 vietnamvn",
+      "2026-12-11"
+    ],
+    [
+      "mercadolibre meli director sanders bought 3500 shares for 503m at an average 143653 quantisnow",
+      "2026-12-11"
+    ],
+    [
+      "standard biotools burstein gets 56229 shares in exchange stocktitan",
+      "2026-12-11"
+    ],
+    [
+      "talawar tx ceo schegerin meets option performance condition stocktitan",
+      "2026-12-11"
+    ],
+    [
+      "nvidia nvda executive parker received 89977 shares quantisnow",
+      "2026-12-11"
+    ],
+    [
+      "life360 director james synge sells 21168 share equivalents stocktitan",
+      "2026-12-11"
+    ],
+    [
+      "txo partners txo director simpson bought 61530 shares for 775k at an average 1259 quantisnow",
+      "2026-12-11"
+    ],
+    [
+      "talawar tx legal admin chief meets option condition stocktitan",
+      "2026-12-11"
+    ],
+    [
+      "leo 10 owner saba capital management bought 143m of shares form 4 quantisnow",
+      "2026-12-11"
+    ],
+    [
+      "hewlett packard enterprise cfo myers sells 69239 shares stocktitan",
+      "2026-12-11"
+    ],
+    [
+      "automatic data processing executive vp michaud sells shares stocktitan",
+      "2026-12-11"
+    ],
+    [
+      "agilent technologies zhang surrenders 979 shares for tax stocktitan",
+      "2026-12-11"
+    ],
+    [
+      "cineverse director brown gets 49494 shares as board pay stocktitan",
+      "2026-12-11"
+    ],
+    [
+      "caleres ceo john w schmidt buys 18900 shares stocktitan",
+      "2026-12-11"
+    ],
+    [
+      "universal technical institutes kevane earns 22894 shares stocktitan",
+      "2026-12-11"
+    ],
+    [
+      "palo alto networks director twohill gets 1146share grant stocktitan",
+      "2026-12-11"
+    ],
+    [
+      "트럼프 중대범죄 미성년자 성인 간주처벌 강화 행정명령",
+      "2026-12-11"
+    ],
+    [
+      "trump says us will extend its trade truce with china",
+      "2026-12-11"
+    ],
+    [
+      "us details proposed tariff relief for new audi plant republican senator says",
+      "2026-12-11"
+    ],
+    [
+      "trump moves to ban canada from us contracts as trade deal drags on newsweek",
+      "2026-12-11"
+    ],
+    [
+      "trump must postpone the january 2027 tariffs",
+      "2026-12-11"
+    ],
+    [
+      "congress will tackle tariffs next year the only question is how the dispatch",
+      "2026-12-11"
+    ],
+    [
+      "trump says us will extend trade truce with china al jazeera",
+      "2026-12-11"
+    ],
+    [
+      "trump says us and china will extend a trade truce set to expire jan 10 as he prepares to meet xi castanet",
+      "2026-12-11"
+    ],
+    [
+      "미국 기준금리 인상한은 추가 긴축 나서나 연합뉴스tv",
+      "2026-12-11"
+    ],
+    [
+      "미국 기준금리 왜 범위로 정할까 kb think",
+      "2026-12-11"
+    ],
+    [
+      "뉴스줌인 한미 금리차 다시 100p한은 금리 인상 압박내수 위축 우려 커진다",
+      "2026-12-11"
+    ],
+    [
+      "한미 통화긴축 후반부 진입 전망시장금리 선제 하락 관측 스페셜경제",
+      "2026-12-11"
+    ],
+    [
+      "기획 한미 금리차 1p 재확대한은 내년 초 인상 딜레마 매일일보",
+      "2026-12-11"
+    ],
+    [
+      "12월 fomc 금리 인상韓美 금리차 확대에 환율금리 부담 스트레이트뉴스",
+      "2026-12-11"
+    ],
+    [
+      "한미 금리차 다시 1p美 추가 인상 예고에 한은 부담 더파워",
+      "2026-12-11"
+    ],
+    [
+      "기준금리에서 내 통장까지은행은 어떻게 돈을 벌까 뉴스n연합",
+      "2026-12-11"
+    ],
+    [
+      "사설미국과 다른 한국의 경제 현실 금리 인상 결정도 달라야",
+      "2026-12-11"
+    ],
+    [
+      "gold set for biggest intraday drop in over one month as fed outlook weighs",
+      "2026-12-11"
+    ],
+    [
+      "watch trump weighs in on fed rate hike epstein files bill aocs senate bid pbs",
+      "2026-12-11"
+    ],
+    [
+      "trump fumes after failed pressure campaign on fed interest rates",
+      "2026-12-11"
+    ],
+    [
+      "trump blames feds insane rates policy for stock market slide the hill",
+      "2026-12-11"
+    ],
+    [
+      "trump sent email to federal reserve board members demanding interest rate cuts",
+      "2026-12-11"
+    ],
+    [
+      "fed raises interest rates despite trumps pressure heres what it means for your money wbaltv",
+      "2026-12-11"
+    ],
+    [
+      "the fed december 89 2026 fomc meeting federal reserve gov",
+      "2026-12-11"
+    ],
+    [
+      "federal reserve raises interest rates by a quarter point despite pressure from trump for cuts",
+      "2026-12-11"
+    ],
+    [
+      "what the fed rate hike means for credit cards mortgages and savings usa today",
+      "2026-12-11"
+    ],
+    [
+      "trump chastises fed chair after interest rate hike he doesnt want to take on the board",
+      "2026-12-11"
+    ],
+    [
+      "federal reserve lifts key interest rate signals more hikes to come despite trumps pressure",
+      "2026-12-11"
+    ],
+    [
+      "정치인 거래정책 리포트 20261211",
+      "2026-12-11"
     ]
   ],
   "seen_urls": {}
