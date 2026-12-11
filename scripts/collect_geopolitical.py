@@ -14,6 +14,7 @@ import sys
 import time
 from collections import Counter
 from typing import Any, Dict, List, Optional
+from urllib.parse import quote_plus
 
 import requests
 
@@ -429,6 +430,17 @@ def _tone_label(tone: Optional[float]) -> str:
     return "매우 긍정"
 
 
+# (config key, query, label) - Korean/Asia-focused world-affairs queries
+_KO_WORLD_AFFAIRS_QUERIES = [
+    ("google_news_ko_us_china", "미중 갈등", "미중 갈등"),
+    ("google_news_ko_middle_east", "중동 정세", "중동 정세"),
+    ("google_news_ko_ukraine", "우크라이나 전쟁", "우크라이나"),
+    ("google_news_ko_taiwan", "대만 해협", "대만 해협"),
+    ("google_news_ko_trade", "환율 무역 분쟁", "환율/무역 분쟁"),
+    ("google_news_ko_north_korea", "북한", "북한"),
+]
+
+
 def fetch_google_news_geopolitical() -> List[Dict[str, Any]]:
     """Fetch geopolitical risk news from Google News RSS (English + Korean)."""
     feeds = [
@@ -460,6 +472,18 @@ def fetch_google_news_geopolitical() -> List[Dict[str, Any]]:
             ["geopolitical", "risk", "korean"],
         ),
     ]
+    for key, query, label in _KO_WORLD_AFFAIRS_QUERIES:
+        feeds.append(
+            (
+                get_url(
+                    "geopolitical",
+                    key,
+                    "https://news.google.com/rss/search?q=" + quote_plus(query) + "+when:3d&hl=ko&gl=KR&ceid=KR:ko",
+                ),
+                f"Google News KR ({label})",
+                ["geopolitical", "korean", "asia"],
+            )
+        )
     return fetch_rss_feeds_concurrent(feeds)
 
 

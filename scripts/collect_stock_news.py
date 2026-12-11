@@ -254,12 +254,6 @@ def fetch_financial_rss_feeds() -> List[Dict[str, Any]]:
             "서울경제",
             ["stock", "korean", "서울경제"],
         ),
-        # 이데일리 증권
-        (
-            get_url("stock_news", "rss_edaily", "https://rss.edaily.co.kr/edaily_stock.xml"),
-            "이데일리 증권",
-            ["stock", "korean", "이데일리"],
-        ),
     ]
     return fetch_rss_feeds_concurrent(feeds)
 

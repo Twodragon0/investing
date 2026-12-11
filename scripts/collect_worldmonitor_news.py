@@ -381,8 +381,8 @@ def fetch_worldmonitor_feeds() -> List[Dict[str, Any]]:
             },
         ),
         (
-            wm_url(get_url("worldmonitor_news", "rss_guardian", "https://www.theguardian.com/world/rss")),
-            "WorldMonitor/Guardian World",
+            wm_url(get_url("worldmonitor_news", "rss_dw", "https://rss.dw.com/xml/rss-en-world")),
+            "WorldMonitor/DW News",
             ["worldmonitor", "geopolitics"],
             15,
             48,
