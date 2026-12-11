@@ -143,7 +143,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-11 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">Coinbase sets January deadline for Bitcoin quantum security upgrades</a>
-<p class="news-desc">Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI.</p>
+<p class="news-desc">코인베이스는 주요 거래소가 잠재적인 양자 컴퓨팅 위협에 대한 준비를 가속화함에 따라 고객 암호화폐 보유를 보다 안전한 지갑으로 마이그레이션할 계획입니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
@@ -155,7 +155,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-11 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://bitcoinmagazine.com/news/nasdaq-ndaq-plans-latitude-ats-a-trading" class="news-title" target="_blank" rel="noopener noreferrer">Nasdaq (NDAQ) Plans Latitude ATS, a Trading Venue for Tokenized Equities Set for Q2 2027</a>
-<p class="news-desc">Bitcoin Magazine Nasdaq (NDAQ) Plans Latitude ATS, a Trading Venue for Tokenized Equities Set for Q2 2027 Nasdaq unveiled Latitude ATS, a venue for issuer-sponsored tokenized stocks with same-day settlement planned alongside BNY and Payward, the parent company of Kraken.</p>
+<p class="news-desc">나스닥은 발행인이 후원하는 토큰화된 주식을 당일 결제할 수 있는 장소인 Latitude ATS를 BNY 및 Kraken의 모회사인 Payward와 함께 공개했습니다.</p>
 <span class="source-tag" data-source-type="default">Bitcoin Magazine</span>
 </div>
 </div>
@@ -263,7 +263,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-11 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">Ethereum weighs greater power for large validators to counter quantum threats</a>
-<p class="news-desc">Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing a key role.</p>
+<p class="news-desc">Vitalik Buterin은 대규모 검증자 사이에 거래 최종성을 집중시켜 이더리움의 양자 저항을 가속화하는 제안을 지지합니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
@@ -275,7 +275,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-11 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">Nasdaq steps up tokenization push with plans for 2027 stock trading venue</a>
-<p class="news-desc">The proposed venue would allow publicly traded companies to control whether and how their shares are tokenized while preserving investors’ shareholder rights.</p>
+<p class="news-desc">나스닥은 미국 거래소 간의 경쟁이 심화되고 토큰화된 주식 시장이 전년 대비 637% 성장함에 따라 2027년에 Latitude ATS를 출시할 계획입니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
@@ -327,7 +327,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-11 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">US inflation holds at 3.7%, offers little relief for battered crypto markets</a>
-<p class="news-desc">US consumer prices fell 0.1% in November, but persistent inflation and the prospect of further Fed rate hikes in 2027 could weigh on crypto markets.</p>
+<p class="news-desc">미국 소비자 물가는 11월에 0.1% 하락했지만, 2027년에 추가 금리 인상으로 인해 암호화폐 기업이 자금을 조달하는 것이 더 어려워질 수 있습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
