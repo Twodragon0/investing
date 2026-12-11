@@ -35,12 +35,10 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-09 - 주식 뉴스 요약 이�
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMi9wFBVV95cUxOWmprM3FmUUFqdGJ4ZXZLUjlucl90N0NvNzR4SXV0UEhudU9ILVVUNTRYa3lQbVk1ZXpuS0hESGxvYW9GelhOeGhXcEdWS1R0bzhvUm9Bdkx3T0VUXzV6dWV0THdyOXdveUQ5UUozRmM4M3l5MEpyVXNCbGpLMUtxd3oyalp6MWxvMy0wUEkzcU8zbDFsR1hJalhfTkxSZlFnMHZRMDREcXVNY1B6d1hKd0ctYkl4bThKVDUtSVl1UU9zdF9vSzg2LVBCblllakRPNkZISE55alhxblhSa3pNRWUtRXJna2pzTUVhWnVrQXNjQXZGUU80?oc=5">Fed meeting live updates: Federal Reserve meets for final interest rate decision of 2026, with dot plot in focus</a></li><li><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE5FckUwNXBhQi05Y0M5b3gyV19YV0ZrMVE0Uk1BVmtUcFpWRTNZZTUxVFdieGJ0Ymt5TVZkOWVrUDV0bWotMURvMW5uSFl5dTNZWVUwbEo1UVEtZGU5akVOTXRtNlZvY2hSa25UWXdBMGzSAXRBVV95cUxPRUFta2l4TkhYYWxURUpVWUNvalVzZjk1R2hvclZZcTlSQWJmamVOb25LUTRQWDJiR2E4cElYa3BKWnJDa1lDMGJ3OHdONnRZc1VOdkZ1Ukw0TXc2RXpVd1pPSXhPZkNPbWRIaUJZYmJYZU9kZg?oc=5">코스피, 美 금리 결정·AI 불확실성에 하락…5,223.94 마감 - 산경투데이</a> <span class="p0-desc">코스피, 美 금리 결정·AI 불확실성에 하락…5,223.94 마감 산경투데이</span></li><li><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxOWFNzZk9LZV90d1NMX0RTR2tUdEl6S0hYUl85WUVhci1mU2dhTDlCam1FOGgxTzFvU2VaUlpVbmVic0pvOXBLbjFfai0wRG5wMlhDX1BrOHdoWmp6V29IWlhKMjBTcG5kaHJCaFdRRzlTS0JJNFBFYXQ5YWhKLVhGYXl4TWc1LVkyM0kwQ0dkOTVZMkdGRTZJN1JJNjB4N0QwZTZOMjdHcw?oc=5">Stock market today: Dow, S&P 500, Nasdaq rebound as software stocks climb, with Fed in focus</a></li></ul></div>
 
 
-
 ## 전체 뉴스 요약
 
 - KOSPI 5,328.41 (+2.34%): 강한 상승세로 매수 심리가 우세합니다. 외국인·기관 순매수 여부를 확인할 필요가 있습니다.
 - KOSDAQ 729.53 (+3.50%). KOSDAQ이 KOSPI 대비 강세로, 중소형주·성장주 선호 심리가 반영됩니다.
-- 2026-12-09 주식 시장에서 185건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,328.41(+2.34%), KOSDAQ 729.53(+3.50%), USD/KRW 1,318.17(+0.43%).
 - *하락 출발하는 코스피·코스닥.*
 
 ## 테마별 주요 뉴스
