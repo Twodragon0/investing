@@ -34,10 +34,12 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-10 - 주식 뉴스 요약 이�
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 주식 시장 긴급: What the latest interest rate hike from the Fed means for your wallet - 200건 분석</strong><ul><li>📊 <strong>매크로/금리</strong>: 연준, 국채 이슈 부각</li><li>📈 <strong>가격/시장</strong>: 삼성전자, 하이닉스 주목</li><li>🤖 <strong>AI/기술</strong>: 반도체, 엔비디아 관련 18건</li><li>🏛️ <strong>정치/정책</strong>: 트럼프, 연준 이슈 부각</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxNR0VlMy1DS0M5alg0c0Y3T1lfUVAzendGdU1ZVjMtdVBHRnpPajU3Sm5UZVdaVEt0b2NVMTA1S2xaTFMxNEZtV25qX2xiaEZaWUdveElMNFBfcEs5bmlMbmY2V2tCbzRCSUtTSTRNS3pUeWtBY2ZhOWNoSDVucGh0QTg0Zw?oc=5">What the latest interest rate hike from the Fed means for your wallet</a></li><li><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQZzF0MkpoeTNSczgyTjBMQjFaZU9jNTNId2l6aG5UZV9wdmRfOUNEeVQzQ29FdTQzcW1CeHc5SENMcEZVTjR3X1pqRzJmVFJRZkxfV1VVYjQtYUdkdnd1RlJRVmpKQTJGLVBuV2l2c0hhSUh6V3FDWEZ5U3ZQQlJYbUE4M29IVmhaQWxHb1JJaHhpRW5jZGhkZGI2VGg2YnM5?oc=5">Fed Rate Decision: Inflation, Treasury Yields, And The Road Ahead (US10Y)</a></li><li><a href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZWhCT3ptQnpPdjhwNjlYck9QdE5CUnFiMVI2b0FqMzVSSFEzZTY0eUxEb1dDZzJ1dzl2cGI5eUdWdFNWRnFLU1czZm5uZjhPWkl0NGNhakNTUDduUHZWUzV1cFBCZkJabHhLUzhyUFZWMDI3c0ZLUGFmUlRqQzdURkIzcEhXYXk5ZjZKdmlWQWl0ZnY1VEo4R1Y1bUxjNXg1M0xJSHY4eEFsMk1XTm1lYkF5RG9XNHNUaE9Mb296Ri1yQ0tqZU41ZmNTNUVTUUNpYWc?oc=5">Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027</a></li></ul></div>
 
+
 ## 전체 뉴스 요약
 
 - KOSPI 5,391.35 (+2.53%): 강한 상승세로 매수 심리가 우세합니다. 외국인·기관 순매수 여부를 확인할 필요가 있습니다.
 - KOSDAQ 738.32 (+1.99%).
+- 2026-12-10 주식 시장에서 200건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,391.35(+2.53%), KOSDAQ 738.32(+1.99%), USD/KRW 1,316.08(-0.34%).
 - *What the latest interest rate hike from the Fed means for your wallet CNN Fed raises rates, signals two more hikes.*
 
 ## 테마별 주요 뉴스
