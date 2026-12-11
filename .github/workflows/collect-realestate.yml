@@ -1,0 +1,44 @@
+name: Collect Real-Estate News
+
+on:
+  schedule:
+    - cron: '28 22,4,10,16 * * *'  # KST 07:28, 13:28, 19:28, 01:28
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+  issues: write
+
+concurrency:
+  group: collect-realestate
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 1
+
+      - name: Collect real-estate news
+        uses: ./.github/actions/python-collect
+        with:
+          script: scripts/collect_realestate.py
+          install-playwright: 'false'
+          commit-message: 'chore: collect real-estate news'
+          git-add-paths: '_posts/ _state/ assets/images/'
+          skip-noop-state-commits: 'true'
+
+  alert-consecutive-failures:
+    needs: collect
+    if: failure()
+    uses: ./.github/workflows/alert-consecutive-failures.yml
+    with:
+      workflow-name: 'Collect Real-Estate News'
+      threshold: 5
+    secrets: inherit
