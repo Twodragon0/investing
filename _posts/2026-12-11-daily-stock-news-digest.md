@@ -34,10 +34,12 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-11 - 주식 뉴스 요약 이�
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 주식 시장 긴급: '66% 폭락' 신세계株에 소부장株까지…채권시장, 삼전닉스 밖 보는 이유 - KB Think - 216건 분석</strong><ul><li>📊 <strong>매크로/금리</strong>: 연준, 금리 동향 주시</li><li>📈 <strong>가격/시장</strong>: 코스피, 삼성전자 주목</li><li>🤖 <strong>AI/기술</strong>: 강세, 엔비디아 이슈 부각</li><li>🏛️ <strong>정치/정책</strong>: 트럼프, 연준 관련 17건</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMickFVX3lxTE1lTzNHZ0JDOHFEV2Zmc014QVFPQmhmV2ljSUhfU1NHbUpQd2hkSGMtRC1IcHZsS2ZBR2UxTEJYblR6SzJfSmRxN0pWUkdldWNhLVFHaDRKdGp2b1B4WFpVY3RUaDlGbkljQmZxNVYtVE9vUQ?oc=5">'66% 폭락' 신세계株에 소부장株까지…채권시장, 삼전닉스 밖 보는 이유 - KB Think</a> <span class="p0-desc">'66% 폭락' 신세계株에 소부장株까지…채권시장, 삼전닉스 밖 보는 이유 KB Think</span></li><li><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hdE5jRE1ybGNCbk5sbThtSzA0eUxMVUNRRTJKaDN3UGd0Z1FhWTJIVEhOTk9YYTF4V04yQmtmd21kRUVEQ29OM1h1OXJLU1duTVRLbGxR?oc=5">원/달러 환율 1,319.9원…미국 금리 결정 앞두고 소폭 하락 - 미주한국일보</a> <span class="p0-desc">원/달러 환율 1,319.9원…미국 금리 결정 앞두고 소폭 하락 미주한국일보</span></li><li><a href="https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html">Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’</a></li></ul></div>
 
+
 ## 전체 뉴스 요약
 
 - KOSPI 5,351.09 (+1.76%): 강한 상승세로 매수 심리가 우세합니다. 외국인·기관 순매수 여부를 확인할 필요가 있습니다.
 - KOSDAQ 733.78 (+1.36%).
+- 2026-12-11 주식 시장에서 216건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,351.09(+1.76%), KOSDAQ 733.78(+1.36%), USD/KRW 1,328.67(+0.83%).
 - *나스닥 종합 오늘: 인플레이션과 AI 자금 조달 불안으로 인해 기술에 대한 두려움이 높아짐 Yahoo Finance*
 
 ## 테마별 주요 뉴스

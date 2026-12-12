@@ -41,40 +41,13 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-12 - 암호화폐 뉴스 요
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 암호화폐 긴급: 비트코인 추가 폭락 우려…“3만 달러 초반까지 밀릴 수도” - 산경투데이 - 104건 분석</strong><ul><li>🟠 <strong>비트코인</strong>: 비트코인, 초반까지 이슈 부각</li><li>🏦 <strong>거래소</strong>: ETF 주목</li><li>📈 <strong>가격/시장</strong>: 초반까지, 후퇴 관련 22건</li><li>🔴 <strong>보안/해킹</strong>: 16건 수집</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE9kbkRZZFBDYl9WNEJRS3BoYUU1T2VxVDNNZGVUdDZDU1NxWGZnQlpxSUl0UElHWnFWXzRQYTRCSzhfX1hndUhESjJvNW0xajRLX0VmVDJSdmF1WWZ4Ty05bHBXUjJtR2MwV0xtajZDcVfSAXRBVV95cUxNQUpCQ21pbjdOTFZxMnUzRmMwQlUxbTdxckw4R0x2MXZpOTItbjkzaUdnVzBBT1dQUHRfYlB4RU1WdzU4YjhqRzVIY2Z4SVJFM2daWDU0enVKSXR5dkI3c3l0MjZxQjBCVERoa0F2TEYzVkFPdA?oc=5">비트코인 추가 폭락 우려…“3만 달러 초반까지 밀릴 수도” - 산경투데이</a> <span class="p0-desc">비트코인 추가 폭락 우려…“3만 달러 초반까지 밀릴 수도” 산경투데이</span></li><li><a href="https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound">테조스(Tezos) 공동 창업자는 퀀텀 업그레이드 후 긴급 '구조 열쇠'를 제시합니다.</a> <span class="p0-desc">Tezos 기여자들은 2026년 말 또는 2027년 초에 검증인에게 포스트퀀텀 업그레이드의 첫 번째 단계를 적용하는 것을 목표로 하고 있습니다.</span></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: 비트코인 추가 폭락 우려…“3만 달러 초반까지 밀릴 수도” - 산경투데이 
-외 P0 긴급 이슈 1건이 추가 감지되었습니다. 총 104건의 뉴스 중 P1 주요 이슈도 13건 확인됩니다.
-
-### 테마별 동향
-
-- **🟠 비트코인** (45건): 비트코인, 초반까지, 후퇴 심리 지표가 변동 중이며, 주요 지지·저항선 근접 여부를 점검하세요.
-- **🏦 거래소** (27건): ETF 관련 불확실성이 커지고 있어 리스크 관리에 유의하세요.
-- **📈 가격/시장** (22건): 초반까지, 후퇴, 달러 시장 흐름이 활발하며, 주요 가격대에서의 매물 분포를 살펴보세요.
-
-**리스크 수준 [ELEVATED]**: 주요 리스크 이벤트가 확인되었습니다. 시장 동향을 면밀히 주시하세요.
-
-### 긴급 이슈
-
-- 비트코인 추가 폭락 우려…“3만 달러 초반까지 밀릴 수도” - 산경투데이
-- 테조스(Tezos) 공동 창업자는 퀀텀 업그레이드 후 긴급 '구조 열쇠'를 제시합니다.
-
-### 주요 이슈
-
-- 비트코인 더 주저앉나. "3만달러 초반까지 추락" 경고 나왔다 - www.hidomin.com
-- 비트코인 상원의원의 최종 암호화폐 법안이 퀀텀 포크 위협에 맞서다
-- 오전 시간: 연준 하이킹, 전방 안내 제공
-- 외 10건
-
-### 투자자 체크포인트
-
-- **핫 키워드**: 비트코인, ETF, AI
-- **주요 출처**: Binance(35건), Decrypt(15건), Cointelegraph(15건)
-- 시장 영향 가능성이 있는 거래소 공지 8건 포함
-- 프로모션성 거래소 공지 6건 제외
-
-<picture><source srcset="{{ '/assets/images/generated/news-briefing-crypto-2026-12-12.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/news-briefing-crypto-2026-12-12.png' | relative_url }}" alt="news-briefing" loading="lazy" decoding="async"></picture>
-
+- 총 **104건** 수집
+- 주요 테마: 🟠 비트코인, 🏦 거래소, 📈 가격/시장
+- 2026-12-12 암호화폐 핵심 뉴스: Satoshi의 520억 달러 행운은 비트코인의 양자 싸움에 달려 있습니다. 총 104건 분석, 핵심 테마는 비트코인, 거래소, 가격/시장입니다
+- *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스
 

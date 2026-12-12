@@ -23,8 +23,11 @@ image_alt: "정치인 거래·정책 리포트 - 2026-12-11 - 정치인 거래 �
 <div class="alert-box alert-info"><strong>오늘의 핵심 키워드</strong>: **트럼프**(28회), **연준**(24회), **의회**(12회), **관세**(6회), **펠로시**(4회)</div>
 
 
+
 ## 전체 뉴스 요약
 
+- 2026-12-11 미국 의회·SEC·행정부 정치인 거래 및 정책 이벤트 — 총 61건 — 미국 의회 거래 18건, SEC 내부자 거래 15건, 트럼프 정책 8건, 중앙은행 20건
+- 1. Hawley Forces Vote on Stock Trading Ban, Senators Block It - U.S. Senate (.gov)
 
 ## 1. 미국 의회 거래 동향
 
