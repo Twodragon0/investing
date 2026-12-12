@@ -12,6 +12,13 @@ stock-news:
   url: "/stock-news/"
   description: "미국·한국 주식 시장 동향 및 종목 분석"
 
+real-estate:
+  name: "부동산 뉴스"
+  color: "cat-analysis"
+  cat_type: "analysis"
+  url: "/real-estate/"
+  description: "한국 부동산 시장 동향, 전세·매매·정책·리츠 관련 데일리 브리핑"
+
 crypto-trading-journal:
   name: "크립토 트레이딩 일지"
   color: "cat-journal"

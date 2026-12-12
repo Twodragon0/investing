@@ -210,6 +210,49 @@ stock_news:
 
 
 # ──────────────────────────────────────────────────────────────────────────────
+# 부동산 뉴스 수집기
+# ──────────────────────────────────────────────────────────────────────────────
+realestate:
+  urls:
+    google_news_realestate_general: "https://news.google.com/rss/search?q=부동산&hl=ko&gl=KR&ceid=KR:ko"
+    google_news_apartment_sales: "https://news.google.com/rss/search?q=아파트+매매&hl=ko&gl=KR&ceid=KR:ko"
+    google_news_jeonse_market: "https://news.google.com/rss/search?q=전세+시장&hl=ko&gl=KR&ceid=KR:ko"
+    google_news_rate_realestate: "https://news.google.com/rss/search?q=금리+부동산&hl=ko&gl=KR&ceid=KR:ko"
+    google_news_reits: "https://news.google.com/rss/search?q=리츠+REITs&hl=ko&gl=KR&ceid=KR:ko"
+    google_news_housing_policy: "https://news.google.com/rss/search?q=주택+정책&hl=ko&gl=KR&ceid=KR:ko"
+    rss_sedaily_realestate: "https://www.sedaily.com/RSS/RealEstate"
+    rss_maeil_realestate: "https://file.mk.co.kr/news/rss/rss_50300009.xml"
+  sources:
+    google_news_realestate_general: "Google News 부동산"
+    google_news_apartment_sales: "Google News 아파트 매매"
+    google_news_jeonse_market: "Google News 전세 시장"
+    google_news_rate_realestate: "Google News 금리·부동산"
+    google_news_reits: "Google News 리츠"
+    google_news_housing_policy: "Google News 주택 정책"
+    rss_sedaily_realestate: "서울경제 부동산"
+    rss_maeil_realestate: "매일경제 부동산"
+  keywords:
+    include:
+      - "부동산"
+      - "아파트"
+      - "주택"
+      - "전세"
+      - "월세"
+      - "매매"
+      - "분양"
+      - "청약"
+      - "재건축"
+      - "재개발"
+      - "리츠"
+      - "REIT"
+      - "금리"
+      - "주담대"
+  limits:
+    max_rows: 18
+  state_file: "realestate_seen.json"
+
+
+# ──────────────────────────────────────────────────────────────────────────────
 # 지정학 리스크 수집기
 # ──────────────────────────────────────────────────────────────────────────────
 geopolitical:
