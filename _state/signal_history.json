@@ -3598,6 +3598,27 @@
       "매크로": 0.4303
     },
     "btc_price": 46812.1015625,
-    "recorded_at": "2026-12-11T06:59:54Z"
+    "recorded_at": "2026-12-11T06:59:54Z",
+    "accuracy": {
+      "predicted_verdict": "약세",
+      "predicted_score": 33.7,
+      "actual_price_change_pct": 1.5909,
+      "actual_direction": "상승",
+      "correct": false,
+      "evaluated_at": "2026-12-12T06:58:12Z"
+    }
+  },
+  {
+    "date": "2026-12-12",
+    "composite_score": 41.1,
+    "verdict": "혼조",
+    "confidence": "medium",
+    "signal_scores": {
+      "공포·탐욕 지수": 0.245,
+      "VIX 변동성": 0.6083,
+      "매크로": 0.4298
+    },
+    "btc_price": 47556.8515625,
+    "recorded_at": "2026-12-12T06:58:12Z"
   }
 ]
