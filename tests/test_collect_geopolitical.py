@@ -125,3 +125,24 @@ def test_polymarket_section_empty_markets_shows_dash_not_zero():
     # Confirm neither the zero-count nor zero-volume strings appear
     assert "분석 대상 0" not in rendered
     assert "$0" not in rendered
+
+
+def test_google_news_geopolitical_includes_korean_world_affairs_queries(monkeypatch):
+    captured = {}
+
+    def fake_fetch(feeds):
+        captured["feeds"] = feeds
+        return []
+
+    monkeypatch.setattr(collect_geopolitical, "fetch_rss_feeds_concurrent", fake_fetch)
+    collect_geopolitical.fetch_google_news_geopolitical()
+
+    urls = [f[0] for f in captured["feeds"]]
+    ko = [u for u in urls if "hl=ko&gl=KR&ceid=KR:ko" in u]
+    assert len(ko) >= 7  # 1 existing + 6 new
+    joined = " ".join(urls)
+    for q in ["미중 갈등", "중동 정세", "우크라이나 전쟁", "대만 해협", "환율 무역 분쟁", "북한"]:
+        assert q.replace(" ", "+") in joined or quote_plus(q) in joined
+
+
+from urllib.parse import quote_plus  # noqa: E402

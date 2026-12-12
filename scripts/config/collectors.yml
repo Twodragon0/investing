@@ -199,7 +199,6 @@ stock_news:
     rss_bloomberg: "https://news.google.com/rss/search?q=site:bloomberg.com+markets+economy&hl=en-US&gl=US&ceid=US:en"
     rss_ft: "https://news.google.com/rss/search?q=site:ft.com+markets+economy&hl=en-US&gl=US&ceid=US:en"
     rss_sedaily: "https://www.sedaily.com/RSS/Economy"
-    rss_edaily: "https://rss.edaily.co.kr/edaily_stock.xml"
     rss_yahoo_finance: "https://finance.yahoo.com/news/rssindex"
     # Google News RSS 심층 분석 피드
     google_news_spx: "https://news.google.com/rss/search?q=stock+market+S%26P+500&hl=en-US&gl=US&ceid=US:en"
@@ -223,6 +222,13 @@ geopolitical:
     google_news_geo_en: "https://news.google.com/rss/search?q=geopolitical+risk+investment&hl=en&gl=US&ceid=US:en"
     google_news_conflict: "https://news.google.com/rss/search?q=military+conflict+sanctions+war&hl=en&gl=US&ceid=US:en"
     google_news_geo_kr: "https://news.google.com/rss/search?q=지정학+리스크+투자&hl=ko&gl=KR&ceid=KR:ko"
+    # 한국어/아시아 중심 세계 정세 쿼리 (Google News RSS)
+    google_news_ko_us_china: "https://news.google.com/rss/search?q=미중+갈등+when:3d&hl=ko&gl=KR&ceid=KR:ko"
+    google_news_ko_middle_east: "https://news.google.com/rss/search?q=중동+정세+when:3d&hl=ko&gl=KR&ceid=KR:ko"
+    google_news_ko_ukraine: "https://news.google.com/rss/search?q=우크라이나+전쟁+when:3d&hl=ko&gl=KR&ceid=KR:ko"
+    google_news_ko_taiwan: "https://news.google.com/rss/search?q=대만+해협+when:3d&hl=ko&gl=KR&ceid=KR:ko"
+    google_news_ko_trade: "https://news.google.com/rss/search?q=환율+무역+분쟁+when:3d&hl=ko&gl=KR&ceid=KR:ko"
+    google_news_ko_north_korea: "https://news.google.com/rss/search?q=북한+when:3d&hl=ko&gl=KR&ceid=KR:ko"
   limits:
     # Polymarket 최대 마켓 수
     polymarket_markets: 20
@@ -680,7 +686,7 @@ worldmonitor_news:
     wm_map_view: "https://finance.worldmonitor.app/?lat=20.0000&lon=0.0000&zoom=1.00&view=global&theme=dark"
     # WorldMonitor를 통해 접근하는 주요 RSS 피드
     rss_bbc: "https://feeds.bbci.co.uk/news/world/rss.xml"
-    rss_guardian: "https://www.theguardian.com/world/rss"
+    rss_dw: "https://rss.dw.com/xml/rss-en-world"
     rss_aljazeera: "https://www.aljazeera.com/xml/rss/all.xml"
     rss_cnbc: "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114"
     rss_marketwatch: "https://feeds.marketwatch.com/marketwatch/topstories/"

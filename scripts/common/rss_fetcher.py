@@ -1,6 +1,8 @@
 """Shared RSS feed fetcher used by multiple collection scripts."""
 
+import json
 import logging
+import os
 import re
 from datetime import UTC, datetime, timedelta
 from typing import Any, Dict, List, Optional
@@ -152,6 +154,55 @@ _feed_health: Dict[str, Dict[str, Any]] = {}
 def get_feed_health() -> Dict[str, Dict[str, Any]]:
     """Return a copy of the feed health stats."""
     return dict(_feed_health)
+
+
+_REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+DEFAULT_FEED_HEALTH_PATH = os.path.join(_REPO_ROOT, "_state", "feed_health.json")
+
+
+def record_feed_status(
+    url: str,
+    status: str,
+    http_code: Optional[int] = None,
+    error: Optional[str] = None,
+    path: str = DEFAULT_FEED_HEALTH_PATH,
+) -> Dict[str, Any]:
+    """Opt-in: persist one feed's status ("ok"/"error") to a JSON file.
+
+    The file maps url -> {status, http_code, error, last_checked}. Never raises
+    on I/O problems; returns the stored entry.
+    """
+    entry: Dict[str, Any] = {
+        "status": status,
+        "http_code": http_code,
+        "error": error or "",
+        "last_checked": datetime.now(UTC).isoformat(),
+    }
+    try:
+        data: Dict[str, Any] = {}
+        try:
+            with open(path, encoding="utf-8") as f:
+                loaded = json.load(f)
+            if isinstance(loaded, dict):
+                data = loaded
+        except (OSError, ValueError):
+            pass  # missing or corrupt file: start fresh
+        data[url] = entry
+        os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+        tmp_path = f"{path}.tmp"
+        with open(tmp_path, "w", encoding="utf-8") as f:
+            json.dump(data, f, ensure_ascii=False, indent=2, sort_keys=True)
+        os.replace(tmp_path, path)
+    except (OSError, ValueError) as e:
+        logger.warning("Could not write feed health to %s: %s", path, e)
+    return entry
+
+
+def dump_feed_health(path: str = DEFAULT_FEED_HEALTH_PATH) -> None:
+    """Opt-in: persist the in-memory per-run feed health as per-feed statuses."""
+    for url, stats in get_feed_health().items():
+        failed = stats.get("fail", 0) > 0 and stats.get("ok", 0) == 0
+        record_feed_status(url, "error" if failed else "ok", error=stats.get("last_error") or None, path=path)
 
 
 def _clean_rss_title(title: str) -> str:
