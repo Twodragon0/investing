@@ -156,7 +156,8 @@ def get_feed_health() -> Dict[str, Dict[str, Any]]:
     return dict(_feed_health)
 
 
-DEFAULT_FEED_HEALTH_PATH = "_state/feed_health.json"
+_REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+DEFAULT_FEED_HEALTH_PATH = os.path.join(_REPO_ROOT, "_state", "feed_health.json")
 
 
 def record_feed_status(

@@ -234,6 +234,7 @@ _MODULE_LEVEL_WRITERS: list[tuple[str, str, list[str]]] = [
     ("common/dedup.py", "REPO_ROOT", ["STATE_DIR"]),
     ("common/signal_tracker.py", "_REPO_ROOT", ["_STATE_DIR"]),
     ("common/translator.py", "_REPO_ROOT", ["_CACHE_PATH"]),
+    ("common/rss_fetcher.py", "_REPO_ROOT", ["DEFAULT_FEED_HEALTH_PATH"]),
     ("fix_post_url_summaries.py", "REPO_ROOT", ["_ATTEMPT_LOG_DEFAULT"]),
     # Read-only, but the scan covers any module-level _state path: a
     # cwd-relative default here would inspect the caller's directory instead.
