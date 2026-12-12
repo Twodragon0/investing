@@ -238,7 +238,7 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-10 - 주식 뉴스 요약 이�
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html" class="news-title" target="_blank" rel="noopener noreferrer">Senate stumbles on funding proposal, as shutdown looms</a>
-<p class="news-desc">Government funding is due to lapse at the end of the day Friday, as Congress races to pass an extension to avert a shutdown.</p>
+<p class="news-desc">의회가 폐쇄를 피하기 위해 연장안을 통과시키기 위해 경쟁함에 따라 정부 자금은 금요일 자정에 소멸될 예정입니다.</p>
 <span class="source-tag" data-source-type="finance-media">CNBC Top News</span>
 </div>
 </div>

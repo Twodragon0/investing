@@ -237,7 +237,7 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-09 - 주식 뉴스 요약 이�
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html" class="news-title" target="_blank" rel="noopener noreferrer">Congressional Republicans race to pass stock trading ban before Democrats take power</a>
-<p class="news-desc">Democrats have vowed to pass a stock trading ban early in the next Congress if Republicans fail to do so.</p>
+<p class="news-desc">민주당은 공화당이 통과하지 못할 경우 다음 의회에서 주식 거래 금지 법안을 통과시키겠다고 다짐했습니다.</p>
 <span class="source-tag" data-source-type="finance-media">CNBC Top News</span>
 </div>
 </div>

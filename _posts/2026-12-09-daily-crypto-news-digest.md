@@ -249,7 +249,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-09 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-low">LOW</span>
 <a href="https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">ApeChain plans restart after $9.9M exploit and OpenAI security checks</a>
-<p class="news-desc">Yuga Labs said a patch passed initial tests and was under external review ahead of ApeChain’s planned restart, a week after the $9.9 million exploit.</p>
+<p class="news-desc">ApeChain은 990만 달러 규모의 익스플로잇 이후 화요일에 다시 시작할 계획입니다. Yuga Labs는 OpenAI의 Daybreak Red 모델을 사용하여 네트워크 코드를 확인했습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
@@ -291,7 +291,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-09 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">Singapore’s largest bank opens its gold vault to retail with 1-gram tokens</a>
-<p class="news-desc">DBS and POSB customers can trade gold tokens through the digibank app, with each token backed by one gram of bullion in a DBS vault in Singapore.</p>
+<p class="news-desc">이제 싱가포르의 DBS 고객은 지역 DBS 금고에 보관된 금괴 1g부터 시작하여 digibank 앱을 통해 토큰화된 금을 사고 팔 수 있습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
@@ -303,7 +303,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-09 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://bitcoinmagazine.com/news/sec-proposes-rules-letting-broker-dealers" class="news-title" target="_blank" rel="noopener noreferrer">SEC Proposes Rules Letting Broker-Dealers Custody Bitcoin Alongside Stocks</a>
-<p class="news-desc">Bitcoin Magazine SEC Proposes Rules Letting Broker-Dealers Custody Bitcoin Alongside Stocks The SEC has proposed rules that would allow brokerages to custody stocks, tokenized securities, and bitcoin under unified customer protections.</p>
+<p class="news-desc">SEC은 중개회사가 통합 고객 보호 하에 주식, 토큰화된 증권 및 비트코인을 보관할 수 있도록 허용하는 규칙을 제안했습니다.</p>
 <span class="source-tag" data-source-type="default">Bitcoin Magazine</span>
 </div>
 </div>
