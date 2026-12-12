@@ -41,41 +41,11 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-11 - 암호화폐 뉴스 요
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 암호화폐 긴급: 비트코인 - 85건 분석</strong><ul><li>🟠 <strong>비트코인</strong>: 비트코인, 암호화폐 주목</li><li>🏦 <strong>거래소</strong>: 23건 수집</li><li>📈 <strong>가격/시장</strong>: 암호화폐, 코인리더스 관련 26건</li><li>🟣 <strong>DeFi</strong>: 11건 수집</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMi7gFBVV95cUxPamxFNWx3UmNqckNxV0RYeUhmNHNfQUFSZi1tbmFNa1ZrV3dORmR4VGFpcVMxWW14b2V3MGg2Yk1iYnlNa2Q3VmxRdF9ObWxMNmlIT3lQdmQ0ZS1LNTBYM2xNZmlWSVRnRUhqRFdyLTFIeDdwa3JFMURvNmtRN0VRd004SjVXSTBJSEdNMk1fUzlTZnB4WkgzWFo2WVF5TnJYdlFIMHRhNzNGLU11YUNtWU9KLWVPWklfVUo2aHkwWTU0S3FWMEwyRF96Y21vU3gtMWYxcDN4c3dGNFRiZWlqUENBZnl2M3BSOFRFZUZ3?oc=5">'Godfather of Crypto' Michael Terpin Predicted This Bitcoin Crash. Here's Where He Sees BTC Going Next. - 24/7 Wall St.</a></li><li><a href="https://news.google.com/rss/articles/CBMiSkFVX3lxTE5qbmJ0eURMSjFuR1VzU3NWX3c1X2ZyQ0tDRDVFUmY1aDFDVEI2YjhDN2pNejFoa0lBVGNHODJGcW9BLS03MHNGUHR3?oc=5">비트코인 '고금리 지옥'에 갇혔다…물가 안정은 2029년, 암호화폐 시장 또다시 급락 - 코인리더스</a> <span class="p0-desc">비트코인 '고금리 지옥'에 갇혔다…물가 안정은 2029년, 암호화폐 시장 또다시 급락 코인리더스</span></li><li><a href="https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound">Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade</a></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: 'Godfather of Crypto' Michael Terpin Predicted This Bitcoin Crash. Here's Where He Sees BTC Going. 
-외 P0 긴급 이슈 3건이 추가 감지되었습니다. 총 85건의 뉴스 중 P1 주요 이슈도 9건 확인됩니다.
-
-### 테마별 동향
-
-- **🟠 비트코인** (36건): 비트코인, 암호화폐, 코인리더스 관련 (36건) 보도 — 거래량과 펀딩비 추이에 주목할 구간입니다.
-- **🏦 거래소** (23건): binance, bstocks, cyber 관련 지표와 수급 흐름을 함께 확인하세요.
-- **📈 가격/시장** (26건): 암호화폐, 코인리더스, BTC 가격 변동 (26건) — 거래량 대비 변동폭을 확인하고 진입 타이밍을 점검하세요.
-
-**리스크 수준 [ELEVATED]**: 주요 리스크 이벤트가 확인되었습니다. 시장 동향을 면밀히 주시하세요.
-
-### 긴급 이슈
-
-- 'Godfather of Crypto' Michael Terpin Predicted This Bitcoin Crash. Here's Where He Sees BTC Going Ne
-- 비트코인 '고금리 지옥'에 갇혔다…물가 안정은 2029년, 암호화폐 시장 또다시 급락 - 코인리더스
-- Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade
-
-### 주요 이슈
-
-- 오늘 암호화폐 업계에서 일어난 일은 다음과 같습니다
-- Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading
-- Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express
-- 외 6건
-
-### 투자자 체크포인트
-
-- **핫 키워드**: 비트코인, 이더리움, AI
-- **주요 출처**: Binance(35건), Cointelegraph(15건), The Block(15건)
-- 시장 영향 가능성이 있는 거래소 공지 8건 포함
-- 프로모션성 거래소 공지 6건 제외
-
-<picture><source srcset="{{ '/assets/images/generated/news-briefing-crypto-2026-12-11.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/news-briefing-crypto-2026-12-11.png' | relative_url }}" alt="news-briefing" loading="lazy" decoding="async"></picture>
-
+- 주요 테마: 🟠 비트코인, 🏦 거래소, 📈 가격/시장
+- *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스
 

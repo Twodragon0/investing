@@ -359,7 +359,7 @@ class TestToneLabel:
 
 
 class TestFetchGoogleNews:
-    def test_passes_three_feeds_to_the_shared_fetcher(self, monkeypatch) -> None:
+    def test_passes_all_feeds_to_the_shared_fetcher(self, monkeypatch) -> None:
         captured: List[Any] = []
 
         def fake(feeds):
@@ -370,13 +370,19 @@ class TestFetchGoogleNews:
         assert geo.fetch_google_news_geopolitical() == [{"title": "지정학 뉴스"}]
 
         (feeds,) = captured
-        assert len(feeds) == 3
+        assert len(feeds) == 9
         assert all(url.startswith("https://news.google.com/rss/") for url, _label, _tags in feeds)
         labels = [label for _url, label, _tags in feeds]
         assert labels == [
             "Google News EN (Geopolitical)",
             "Google News EN (Conflict)",
             "Google News KR (지정학)",
+            "Google News KR (미중 갈등)",
+            "Google News KR (중동 정세)",
+            "Google News KR (우크라이나)",
+            "Google News KR (대만 해협)",
+            "Google News KR (환율/무역 분쟁)",
+            "Google News KR (북한)",
         ]
 
     def test_korean_feed_is_included(self, monkeypatch) -> None:

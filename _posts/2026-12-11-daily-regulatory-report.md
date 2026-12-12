@@ -28,30 +28,6 @@ image_alt: "글로벌 규제 동향 리포트 - 2026-12-11 - 규제 뉴스 요�
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 글로벌 규제: 가상자산, 금융위, 규제 관련 9건 수집</strong><ul><li>🔵 <strong>규제/정책</strong>: 가상자산, 금융위 관련 6건</li><li>📊 <strong>매크로/금리</strong>: FOMC 주목</li><li>🏦 <strong>거래소</strong>: 1건 수집</li></ul></div>
 
-## 전체 뉴스 요약
-
-총 9건의 뉴스 중 **규제/정책** 관련이 6건(67%)으로 압도적입니다. 규제/정책 관련 뉴스가 시장의 불확실성을 높이고 있습니다
-
-### 테마별 동향
-
-- **🔵 규제/정책** (6건): 가상자산, 금융위, 규제 정책 변화가 감지되어, 관련 자산 규제 리스크를 재점검하세요.
-- **📊 매크로/금리** (2건): FOMC 거시경제 지표 발표에 따른 시장 변동성 확대에 대비하세요.
-- **🏦 거래소** (1건): prediction, singapore, regulated 동향이 포트폴리오 전략에 영향을 줄 수 있어 주시가 필요합니다.
-
-**리스크 수준 [MODERATE]**: 일부 주의 이벤트가 있으나, 전반적으로 안정적인 상황입니다.
-
-### 주요 이슈
-
-- Federal Reserve issues FOMC statement
-- Federal Reserve Board and Federal Open Market Committee release economic project
-- 이억원 금융위의 '20% 지분 규제' 역설…"대주주 견제커녕 부당 개입 부추길 수도"
-- 외 1건
-
-### 투자자 체크포인트
-
-- **주요 지역**: 미국 4건, 한국 4건, 아시아 1건
-
-
 ## 핵심 요약
 - **총 수집 건수**: 9건
 - **미국**: 4건
