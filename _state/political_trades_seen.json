@@ -1,54 +1,5 @@
 {
   "seen": {
-    "e24f57ce97d24433c8c422a4": "2026-11-12T17:43:16",
-    "80335075a6a87e9c9cb15cf9": "2026-11-12T17:43:16",
-    "b45227da4a4d2c31a9dfda6e": "2026-11-12T17:43:16",
-    "961ad68848ea0ee38dece601": "2026-11-12T17:43:16",
-    "31d19bfc0c9c9bec971267d2": "2026-11-12T17:43:16",
-    "676504270df9803761dec14f": "2026-11-12T17:43:16",
-    "3a0c75367d899f4c2ebf70b6": "2026-11-12T17:43:16",
-    "0c9046b0328f9b12494b4ee2": "2026-11-12T17:43:16",
-    "93121ebe307ac747358a2668": "2026-11-12T17:43:16",
-    "c8da04e7dc0fe45d7038c1ac": "2026-11-12T17:43:16",
-    "b0e1ff4c16e4a66d7d953035": "2026-11-12T17:43:16",
-    "7882bf8f483402dedda98ac7": "2026-11-12T17:43:16",
-    "94386b5d396a52680600d6fc": "2026-11-12T17:43:16",
-    "b38c1d0fb95492d1a839401b": "2026-11-12T17:43:16",
-    "4e205b5d7b8cf08dcec24fd6": "2026-11-12T17:43:16",
-    "20663c9a11d7409f47f0ca87": "2026-11-12T17:43:16",
-    "d41c5929e504010e0f4106ba": "2026-11-12T17:43:16",
-    "9373043565402541a071ef0e": "2026-11-12T17:43:16",
-    "4745e7b556192d394fd06e15": "2026-11-12T17:43:16",
-    "3a914bd4fc6995c60e329725": "2026-11-12T17:43:16",
-    "b4b7925b62e05142634445b8": "2026-11-12T17:43:16",
-    "d78a41ee391cfe926cfa8eb9": "2026-11-12T17:43:16",
-    "a18233a775fbd1d57d9484ac": "2026-11-12T17:43:16",
-    "314322824c70c1e5b8c7c256": "2026-11-12T17:43:16",
-    "87a3d53499fc50f596bdb004": "2026-11-12T17:43:16",
-    "6d772e655aefb9f31107983b": "2026-11-12T17:43:16",
-    "aab2fe615be7e0aff3debf01": "2026-11-12T17:43:16",
-    "a58ffe00d695df702e05b5f2": "2026-11-12T17:43:16",
-    "28cde3aefbe53d1a6717627e": "2026-11-12T17:43:16",
-    "5f94ccf4360f3ccc8063d456": "2026-11-12T17:43:16",
-    "83f4a339f09f8dc179097e54": "2026-11-12T17:43:16",
-    "5d64a3e9bce399d68d8f83e4": "2026-11-12T17:43:16",
-    "fb761e53495eac92f1d2b46b": "2026-11-12T17:43:16",
-    "900770628bff7988cac69e85": "2026-11-12T17:43:16",
-    "8e30ff2e136c8078307d8561": "2026-11-12T17:43:16",
-    "2cb21c9b91559f348836b930": "2026-11-12T17:43:16",
-    "08ac7ee67a8620900d5250b6": "2026-11-12T17:43:16",
-    "59788dcb25178097c38daf61": "2026-11-12T17:43:16",
-    "f59c176d08c95ec81933dfd8": "2026-11-12T17:43:16",
-    "7e007f688ce8fbe24dfb866c": "2026-11-12T17:43:16",
-    "e3c82ea33a27f2c5e8b16139": "2026-11-12T17:43:16",
-    "dd17305ed162a842e11dc142": "2026-11-12T17:43:16",
-    "888cffeb36c26c1a9ab19285": "2026-11-12T17:43:16",
-    "75584707570d6888a37cf5c3": "2026-11-12T17:43:16",
-    "7271a0b60d1584726eba1b6f": "2026-11-12T17:43:16",
-    "2d1bafa7c82c5bc705366a94": "2026-11-12T17:43:16",
-    "f6c27b5b2dc8f3828d2fc82e": "2026-11-12T17:43:16",
-    "5845cef02fdf602c6b953eb2": "2026-11-12T17:43:16",
-    "a103e6522d158800920fb2f6": "2026-11-12T17:43:16",
     "b392a8485570fd8efc4e785b": "2026-11-13T17:20:37",
     "2b415bd172c4f90e8c9aac7c": "2026-11-13T17:20:37",
     "5c1b8deb775b08c25e7de1f0": "2026-11-13T17:20:37",
@@ -1228,169 +1179,32 @@
     "2a02144a05736e41c74e65a9": "2026-12-12T02:43:51",
     "473356a37b82b7a927a08c85": "2026-12-12T02:43:51",
     "34dd00efaf4285dcbe69ab76": "2026-12-12T02:43:51",
-    "3c780c1e623d9bc8de4e77d8": "2026-12-12T02:43:51"
+    "3c780c1e623d9bc8de4e77d8": "2026-12-12T02:43:51",
+    "e127e30a9a90ade3abee5c48": "2026-12-13T01:25:34",
+    "e2983db829c7357ca204813d": "2026-12-13T01:25:34",
+    "528b8eec1377de073a60ae80": "2026-12-13T01:25:34",
+    "1a2ad22090b90e7238f9d0c9": "2026-12-13T01:25:34",
+    "a31d92e0ec6aba15c910b28f": "2026-12-13T01:25:34",
+    "a5f3d2f3c45d09f8d8c7d464": "2026-12-13T01:25:34",
+    "512897a05c4d4788eb650ace": "2026-12-13T01:25:34",
+    "a35e1df8f72224a210025125": "2026-12-13T01:25:34",
+    "31ccc4f9f9171cb2b34672f9": "2026-12-13T01:25:34",
+    "7cb7f01e3675cca9641a126e": "2026-12-13T01:25:34",
+    "4ac8954f5711b9eaf4273bb1": "2026-12-13T01:25:34",
+    "b25a97283ee61fbb7c5c7fea": "2026-12-13T01:25:34",
+    "a37decb5f307f863d30514b4": "2026-12-13T01:25:34",
+    "4d53bccccfb8fd8e60e290cc": "2026-12-13T01:25:34",
+    "5312911975c99d5826a94626": "2026-12-13T01:25:34",
+    "69944763e70b7523090cf2e3": "2026-12-13T01:25:34",
+    "85064fb6fabcedd8919022eb": "2026-12-13T01:25:34",
+    "8445f40e15e0ba2d56554b7d": "2026-12-13T01:25:34",
+    "dfc14824a34c391c14a56c24": "2026-12-13T01:25:34",
+    "fddc6fb58649ad284f78be8e": "2026-12-13T01:25:34",
+    "763b628c7fde13362ad040cf": "2026-12-13T01:25:34",
+    "a57196e3ca2cd366fa7e5536": "2026-12-13T01:25:34",
+    "0a88a01cf30694c45f042b3e": "2026-12-13T01:25:34"
   },
   "titles": [
-    [
-      "fed rate cuts look less likely in 2026 and social security is about to feel it 247 wall st",
-      "2026-05-30"
-    ],
-    [
-      "금통위 다음 회의서 금리인상 내비쳐 애플경제",
-      "2026-05-30"
-    ],
-    [
-      "한국은행 기준금리 25 동결 연말 30까지 인상 가능성 시사 반론보도닷컴",
-      "2026-05-30"
-    ],
-    [
-      "금리 인상기 변동형 대출 늘리는 은행들주택 대출 과반이 변동",
-      "2026-05-30"
-    ],
-    [
-      "한은 기준금리 연 25로 8연속 동결",
-      "2026-05-30"
-    ],
-    [
-      "정치인 거래정책 리포트 20260530",
-      "2026-05-30"
-    ],
-    [
-      "form 4 american clean resources group inc insider trading activity stock titan",
-      "2026-05-31"
-    ],
-    [
-      "form 4 snowflake inc insider trading activity stock titan",
-      "2026-05-31"
-    ],
-    [
-      "form 4 northwest natural holding co insider trading activity stock titan",
-      "2026-05-31"
-    ],
-    [
-      "northwest natural nwn vp karney files form 4 showing no insider share activity stock titan",
-      "2026-05-31"
-    ],
-    [
-      "northwest natural vp files form 4 with no trades 124 nwn insider trading stock titan",
-      "2026-05-31"
-    ],
-    [
-      "texas instruments nasdaq txn director sells 10000 shares of stock stock titan",
-      "2026-05-31"
-    ],
-    [
-      "form 4 first united corpmd insider trading activity stock titan",
-      "2026-05-31"
-    ],
-    [
-      "northwest natural nwn vp brian fellon files form 4 with no share transactions stock titan",
-      "2026-05-31"
-    ],
-    [
-      "primoris prim legal chief sells 29707 shares keeps large trust stake stock titan",
-      "2026-05-31"
-    ],
-    [
-      "paysign pays evp joan herman sells 22534 shares under 10b51 plan stock titan",
-      "2026-05-31"
-    ],
-    [
-      "form 4 entravision communications corp insider trading activity stock titan",
-      "2026-05-31"
-    ],
-    [
-      "form 4 power integrations inc insider trading activity stock titan",
-      "2026-05-31"
-    ],
-    [
-      "한은 기준금리 연 25 유지6개월 뒤 금리 인상 전망 우세 kbs 뉴스",
-      "2026-05-31"
-    ],
-    [
-      "연내 두 차례한은 기준금리 인상 신호탄긴축시대 온다①",
-      "2026-05-31"
-    ],
-    [
-      "feds paulson affirms current policy stance no rate cut urgency crypto briefing",
-      "2026-05-31"
-    ],
-    [
-      "정치인 거래정책 리포트 20260531",
-      "2026-05-31"
-    ],
-    [
-      "how president trumps immigration order will feed the stablecoin economy bitcoin atms",
-      "2026-06-01"
-    ],
-    [
-      "how president trumps immigration order will feed the stablecoin economy bitcoin atms decrypt",
-      "2026-06-01"
-    ],
-    [
-      "trump crypto vision immigration order and stablecoin economy set stage for bitcoin cryptonews",
-      "2026-06-01"
-    ],
-    [
-      "정치인 거래정책 리포트 20260601",
-      "2026-06-01"
-    ],
-    [
-      "kaltura kltr insider sales reported multiple trades in late aprilmay 2026 stock titan",
-      "2026-06-02"
-    ],
-    [
-      "pcvx insider sales disclosed james wassil sold 11895 shares pcvx stock titan",
-      "2026-06-02"
-    ],
-    [
-      "form 4 sps commerce inc insider trading activity stock titan",
-      "2026-06-02"
-    ],
-    [
-      "form 4 beeline holdings inc insider trading activity stock titan",
-      "2026-06-02"
-    ],
-    [
-      "form 4 energy vault holdings inc insider trading activity stock titan",
-      "2026-06-02"
-    ],
-    [
-      "form 4 backblaze inc insider trading activity stock titan",
-      "2026-06-02"
-    ],
-    [
-      "form 4 intrepid potash inc insider trading activity stock titan",
-      "2026-06-02"
-    ],
-    [
-      "sera prognostics sera cco adds 3168 shares through employee stock plan stock titan",
-      "2026-06-02"
-    ],
-    [
-      "form 4 lsi industries inc insider trading activity stock titan",
-      "2026-06-02"
-    ],
-    [
-      "lyondellbasell nyse lyb evp reports form 4 with no insider trades stock titan",
-      "2026-06-02"
-    ],
-    [
-      "director at intrepid potash ipi receives 2091share restricted stock grant stock titan",
-      "2026-06-02"
-    ],
-    [
-      "director robert c connor receives 300share dds grant at 59285 stock titan",
-      "2026-06-02"
-    ],
-    [
-      "idacorp nyse ida director awarded 689share stock retainer grant stock titan",
-      "2026-06-02"
-    ],
-    [
-      "nable nabl director receives 52173 restricted stock units grant stock titan",
-      "2026-06-02"
-    ],
     [
       "leggett platt nyse leg evp granted new stock award stock titan",
       "2026-06-02"
@@ -21390,6 +21204,98 @@
     [
       "정치인 거래정책 리포트 20261212",
       "2026-12-12"
+    ],
+    [
+      "up to 303 million anthropic shares can hit the market tuesday runtimewire",
+      "2026-12-13"
+    ],
+    [
+      "archerdanielsmidland adm director mcatee received 5532 stock units quantisnow",
+      "2026-12-13"
+    ],
+    [
+      "sunoco sun executive harkness received 11073 shares quantisnow",
+      "2026-12-13"
+    ],
+    [
+      "gamesquare blue silver ventures sells 323000 shares stocktitan",
+      "2026-12-13"
+    ],
+    [
+      "unity bancorp unty cfo davies gave up 91 shares at 5453 to cover taxes or an exercise price quantisnow",
+      "2026-12-13"
+    ],
+    [
+      "public policy holding chief legal officer strum sells shares stocktitan",
+      "2026-12-13"
+    ],
+    [
+      "gamesquare director porter buys 323000 shares stocktitan",
+      "2026-12-13"
+    ],
+    [
+      "zoom communications zm executive geddes acquired 7368 shares quantisnow",
+      "2026-12-13"
+    ],
+    [
+      "southside bancshares sbsi ceo donahoe received 158 shares quantisnow",
+      "2026-12-13"
+    ],
+    [
+      "yuval yanai and hanna lerman insider filings at slgl quantisnow",
+      "2026-12-13"
+    ],
+    [
+      "microsoft msft director rainey received 124 restricted stock units quantisnow",
+      "2026-12-13"
+    ],
+    [
+      "seagate technology holdings stx executive chong acquired 379 shares quantisnow",
+      "2026-12-13"
+    ],
+    [
+      "fair isaac fico cfo weber acquired 3466 shares quantisnow",
+      "2026-12-13"
+    ],
+    [
+      "mntn ceo weisman received 400000 shares form 4 quantisnow",
+      "2026-12-13"
+    ],
+    [
+      "bets on trump tariff uturn slash cost of aluminium for us buyers",
+      "2026-12-13"
+    ],
+    [
+      "economist trump making mistakes even a firstyear student would avoid alternet",
+      "2026-12-13"
+    ],
+    [
+      "주간금융이슈 美 이어 유럽영국일본도 금리 인상 전망한은 고민 깊어져 뉴스핌",
+      "2026-12-13"
+    ],
+    [
+      "ecb boe boj rate hikes to complete g7 sweep in finale of 2026",
+      "2026-12-13"
+    ],
+    [
+      "the federal reserve just crushed the stock market heres why im not worried about 2027",
+      "2026-12-13"
+    ],
+    [
+      "charting the global economy fed signals more rate hikes in 2027",
+      "2026-12-13"
+    ],
+    [
+      "fed raises rates a quarter percent how it affects your debt and savings",
+      "2026-12-13"
+    ],
+    [
+      "us treasury yields choppy after fed rate hike",
+      "2026-12-13"
+    ],
+    [
+      "정치인 거래정책 리포트 20261213",
+      "2026-12-13"
     ]
   ],
   "seen_urls": {}
