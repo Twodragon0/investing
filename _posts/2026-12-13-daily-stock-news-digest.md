@@ -266,7 +266,7 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-13 - 주식 뉴스 요약 이�
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html" class="news-title" target="_blank" rel="noopener noreferrer">'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres</a>
-<p class="news-desc">As anticipation builds ahead of the release of "Avengers: Doomsday" and "Dune: Part Three," some moviegoers are turning to resale websites to find seats.</p>
+<p class="news-desc">'어벤져스: 둠스데이'와 '듄: 파트 3' 개봉을 앞두고 기대감이 높아지면서 일부 영화 관객들은 좌석을 찾기 위해 재판매 웹사이트를 찾고 있다.</p>
 <span class="source-tag" data-source-type="finance-media">CNBC Top News</span>
 </div>
 </div>
@@ -278,7 +278,7 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-13 - 주식 뉴스 요약 이�
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html" class="news-title" target="_blank" rel="noopener noreferrer">'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility</a>
-<p class="news-desc">High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.</p>
+<p class="news-desc">Pimco의 Jerome Schneider에 따르면, 고수익 채권 상장지수펀드는 투자자들이 격동하는 주식 시장을 탐색할 수 있는 전략적 방법입니다.</p>
 <span class="source-tag" data-source-type="finance-media">CNBC Top News</span>
 </div>
 </div>
@@ -316,7 +316,7 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-13 - 주식 뉴스 요약 이�
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html" class="news-title" target="_blank" rel="noopener noreferrer">Trump signs funding bill to avoid government shutdown</a>
-<p class="news-desc">President Donald Trump signed a stopgap measure to fund many government agencies through mid-March.</p>
+<p class="news-desc">도널드 트럼프 대통령은 3월 중순까지 많은 정부 기관에 자금을 지원하기 위한 임시 조치에 서명했습니다.</p>
 <span class="source-tag" data-source-type="finance-media">CNBC Top News</span>
 </div>
 </div>
