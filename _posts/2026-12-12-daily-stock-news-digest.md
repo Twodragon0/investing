@@ -38,7 +38,6 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-12 - 주식 뉴스 요약 이�
 
 - KOSPI 5,064.32 (-5.70%): 뚜렷한 하락세로 리스크 관리가 필요한 구간입니다. 프로그램 매도 및 외국인 이탈 규모를 확인하세요.
 - KOSDAQ 707.88 (-3.62%). KOSDAQ이 KOSPI 대비 강세로, 중소형주·성장주 선호 심리가 반영됩니다.
-- 2026-12-12 주식 시장에서 178건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,064.32(-5.70%), KOSDAQ 707.88(-3.62%), USD/KRW 1,323.70(-0.33%).
 - *Treasury Yield Curve Flattens as Markets React to Inflation, Fed Hike WSJ VIEW Fed unanimously raises rates;.*
 
 ## 테마별 주요 뉴스
