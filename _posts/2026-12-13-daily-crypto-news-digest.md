@@ -41,39 +41,13 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-13 - 암호화폐 뉴스 요
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 암호화폐 긴급: 'gg no re': 해커는 솔라나 프로토콜 Hylo에서 12초 만에 520만 달러를 벌었습니다. - 94건 분석</strong><ul><li>🟠 <strong>비트코인</strong>: 비트코인, 초반까지 동향 주시</li><li>🏦 <strong>거래소</strong>: ETF 관련 27건</li><li>📈 <strong>가격/시장</strong>: 초반까지, 달러 이슈 부각</li><li>🟣 <strong>DeFi</strong>: 15건 수집</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033">'gg no re': 해커는 솔라나 프로토콜 Hylo에서 12초 만에 520만 달러를 벌었습니다.</a></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: 'gg no re': 해커는 솔라나 프로토콜 Hylo에서 12초 만에 520만 달러를 벌었습니다. 
-총 94건의 뉴스 중 P1 주요 이슈도 11건 확인됩니다.
-
-### 테마별 동향
-
-- **🟠 비트코인** (45건): 비트코인, 초반까지, 달러 가격 흐름과 온체인 지표 변화를 함께 확인하세요.
-- **🏦 거래소** (27건): ETF 동향이 포트폴리오 전략에 영향을 줄 수 있어 주시가 필요합니다.
-- **📈 가격/시장** (23건): 초반까지, 달러, 암호화폐 가격 변동 (23건) — 거래량 대비 변동폭을 확인하고 진입 타이밍을 점검하세요.
-
-**리스크 수준 [ELEVATED]**: 주요 리스크 이벤트가 확인되었습니다. 시장 동향을 면밀히 주시하세요.
-
-### 긴급 이슈
-
-- 'gg no re': 해커는 솔라나 프로토콜 Hylo에서 12초 만에 520만 달러를 벌었습니다.
-
-### 주요 이슈
-
-- 비트코인 더 주저앉나. "3만달러 초반까지 추락" 경고 나왔다 - 경북도민일보
-- 오늘 암호화폐 업계에서 일어난 일은 다음과 같습니다
-- Mesh는 Aurex 인수를 통해 브라질로 확장하고 Pix 결제 네트워크를 활용합니다.
-- 외 8건
-
-### 투자자 체크포인트
-
-- **핫 키워드**: 비트코인, ETF, AI
-- **주요 출처**: Binance(35건), Cointelegraph(15건), The Block(15건)
-- 시장 영향 가능성이 있는 거래소 공지 8건 포함
-- 프로모션성 거래소 공지 6건 제외
-
-<picture><source srcset="{{ '/assets/images/generated/news-briefing-crypto-2026-12-13.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/news-briefing-crypto-2026-12-13.png' | relative_url }}" alt="news-briefing" loading="lazy" decoding="async"></picture>
-
+- 총 **94건** 수집
+- 주요 테마: 🟠 비트코인, 🏦 거래소, 📈 가격/시장
+- 2026-12-13 암호화폐 핵심 뉴스: 암호화폐의 다음 계산: 인공 지능, 양자 컴퓨팅 및 워싱턴 - Fortune. 총 94건 분석, 핵심 테마는 비트코인, 거래소, 가격/시장입니다
+- *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스
 

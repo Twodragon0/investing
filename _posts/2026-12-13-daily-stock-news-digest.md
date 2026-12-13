@@ -33,52 +33,13 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-13 - 주식 뉴스 요약 이�
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 주식 시장 긴급: 삼성전자·SK하이닉스 폭락 후 美 반도체 4.24% 급반등…14일 월요일 증시는 - 데일리25 - 147건 분석</strong><ul><li>📈 <strong>가격/시장</strong>: 달러, 반도체 동향 주시</li><li>📊 <strong>매크로/금리</strong>: 달러, 환율 주목</li><li>🤖 <strong>AI/기술</strong>: 반도체, 수출 이슈 부각</li><li>🏦 <strong>거래소</strong>: IPO, 변동성 이슈 부각</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTFA1QjVweUsxMlRodTRod3FMVVFaMlJhRFlNS0h0anQ3UW0yWVAxUEZmU2Uwa29MbXlZa1BqaEl5UFBTVjU2MmxxUTZfMjU5VjVQZWN2akIzb3hsenBtMUtnb21UbVBENGszUWVELWZn?oc=5">삼성전자·SK하이닉스 폭락 후 美 반도체 4.24% 급반등…14일 월요일 증시는 - 데일리25</a> <span class="p0-desc">삼성전자·SK하이닉스 폭락 후 美 반도체 4.24% 급반등…14일 월요일 증시는 데일리25</span></li><li><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxOci1rQUpKT1VlR1N5VTFhaHFvNl9wTVdpS1dwa0NyODhFMGFDdDBaMDlLRmIzYzRSZndiSTF4dm95YkJtWVZHclMxTTNBSWNueFZIVFh5YjFzSzh1VnFJUTM4MlFtNzkzRGx3anVKakR1UGxubUh2Zk9rQTR2OGE3bnVXVDZVZGRVWERXM1drUmJuT1RLRHJpaHVRVy11WXBlejF3S3FiOEFDa05QdlV4X1NBa0tCaGs?oc=5">Worried About a Stock Market Crash in 2027? Here’s the One Thing Warren Buffett Wants Investors to Remember.</a></li><li><a href="https://www.investing.com/news/stock-market-news/sk-hynix-leveraged-etf-crash-triggers-regulatory-crackdown-across-asia-5083753">SK Hynix leveraged ETF crash triggers regulatory crackdown across Asia</a></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: 삼성전자·SK하이닉스 폭락 후 美 반도체 4.24% 급반등…14일 월요일 증시는 - 데일리25 
-외 P0 긴급 이슈 5건이 추가 감지되었습니다. 총 147건의 뉴스 중 P1 주요 이슈도 14건 확인됩니다.
-
-### 테마별 동향
-
-- **📈 가격/시장** (30건): 달러, 반도체, 환율 가격 변동 (30건) — 거래량 대비 변동폭을 확인하고 진입 타이밍을 점검하세요.
-- **📊 매크로/금리** (18건): 달러, 환율, 국채 거시경제 지표 발표에 따른 시장 변동성 확대에 대비하세요.
-- **🤖 AI/기술** (17건): 반도체, 수출, 삼전닉스 기술 이슈 (17건) — 반도체·AI 섹터 실적 영향과 밸류에이션을 점검하세요.
-
-**리스크 수준 [ELEVATED]**: 주요 리스크 이벤트가 확인되었습니다. 시장 동향을 면밀히 주시하세요.
-
-### 긴급 이슈
-
-- 삼성전자·SK하이닉스 폭락 후 美 반도체 4.24% 급반등…14일 월요일 증시는 - 데일리25
-- Worried About a Stock Market Crash in 2027? Here’s the One Thing Warren Buffett Wants Investors to R
-- SK Hynix leveraged ETF crash triggers regulatory crackdown across Asia
-
-### 주요 이슈
-
-- 1700조 몸값 인정받을까…오픈AI, 내년 초 상장 서두른다
-- 'Not crawl under your desk' situation, but Janus Henderson Investors delivers bu
-- More inflation data, AI earnings next week as hopes of a year-end rally dim
-- 외 11건
-
-### 투자자 체크포인트
-
-- 한국 기사 48건, 글로벌 기사 99건 수집
-- 한국 지수: KOSPI 5,064.32(-5.70%), KOSDAQ 707.88(-3.62%), USD/KRW 1,323.70(-0.33%)
-
-
-<div class="theme-distribution">
-<div class="theme-row"><span class="theme-label">📈 가격/시장</span><div class="bar-track"><div class="bar-fill-orange bar-fill" style="width:100%"></div></div><span class="theme-count">30건</span></div>
-<div class="theme-row"><span class="theme-label">📊 매크로/금리</span><div class="bar-track"><div class="bar-fill-blue bar-fill" style="width:60%"></div></div><span class="theme-count">18건</span></div>
-<div class="theme-row"><span class="theme-label">🤖 AI/기술</span><div class="bar-track"><div class="bar-fill-purple bar-fill" style="width:57%"></div></div><span class="theme-count">17건</span></div>
-<div class="theme-row"><span class="theme-label">🏦 거래소</span><div class="bar-track"><div class="bar-fill-green bar-fill" style="width:30%"></div></div><span class="theme-count">9건</span></div>
-<div class="theme-row"><span class="theme-label">🏛️ 정치/정책</span><div class="bar-track"><div class="bar-fill-red bar-fill" style="width:30%"></div></div><span class="theme-count">9건</span></div>
-</div>
-
-*기사는 여러 테마에 중복 집계될 수 있음*
-
-<picture><source srcset="{{ '/assets/images/generated/market-snapshot-2026-12-13.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/market-snapshot-2026-12-13.png' | relative_url }}" alt="market-snapshot" loading="lazy" decoding="async"></picture>
-
-
----
+- KOSPI 5,064.32 (-5.70%): 뚜렷한 하락세로 리스크 관리가 필요한 구간입니다. 프로그램 매도 및 외국인 이탈 규모를 확인하세요.
+- KOSDAQ 707.88 (-3.62%). KOSDAQ이 KOSPI 대비 강세로, 중소형주·성장주 선호 심리가 반영됩니다.
+- 2026-12-13 주식 시장에서 147건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,064.32(-5.70%), KOSDAQ 707.88(-3.62%), USD/KRW 1,323.70(-0.33%).
+- *미국 재무부, 연준 금리 인상 이후 고르지 못한 수익률 WSJ*
 
 ## 테마별 주요 뉴스
 
