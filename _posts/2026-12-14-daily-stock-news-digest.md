@@ -252,7 +252,7 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-14 - 주식 뉴스 요약 이�
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html" class="news-title" target="_blank" rel="noopener noreferrer">Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows</a>
-<p class="news-desc">Democrats have homed in on Trump and his family's financial dealings, including the president's unprecedented volume of stock trades.</p>
+<p class="news-desc">민주당원들은 대통령의 전례 없는 주식 거래량을 포함하여 트럼프과 그의 가족의 금융 거래에 집중했습니다.</p>
 <span class="source-tag" data-source-type="finance-media">CNBC Top News</span>
 </div>
 </div>
@@ -264,7 +264,7 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-14 - 주식 뉴스 요약 이�
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html" class="news-title" target="_blank" rel="noopener noreferrer">Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit</a>
-<p class="news-desc">President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.</p>
+<p class="news-desc">도널드 트럼프 대통령은 월요일 플로리다에서 열리는 G20 정상회담에서 베트남과 무역 협정에 서명할 예정입니다.</p>
 <span class="source-tag" data-source-type="finance-media">CNBC Top News</span>
 </div>
 </div>
@@ -276,7 +276,7 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-14 - 주식 뉴스 요약 이�
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://www.cnbc.com/2026/12/13/jd-vance-employer-trump-accounts.html" class="news-title" target="_blank" rel="noopener noreferrer">Vance calls on all Fortune 100 CEOs to support Trump Accounts</a>
-<p class="news-desc">At the G20 Business Roundtable, Vice ⁠President JD Vance urged top executives to fund Trump Accounts for their employees’ children.</p>
+<p class="news-desc">G20 비즈니스 라운드테이블에서 JD 밴스 부회장은 최고 경영진에게 직원 자녀를 위한 트럼프 계좌에 자금을 지원하도록 촉구했습니다.</p>
 <span class="source-tag" data-source-type="finance-media">CNBC Top News</span>
 </div>
 </div>

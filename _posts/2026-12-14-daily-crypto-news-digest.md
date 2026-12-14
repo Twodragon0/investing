@@ -293,7 +293,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-14 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">Hylo offers 10% bounty to recover funds after $9.86M Solana exploit</a>
-<p class="news-desc">The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.</p>
+<p class="news-desc">Hylo는 해킹 후 자금을 복구하기 위해 10% 현상금을 제공합니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
