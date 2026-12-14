@@ -14,7 +14,6 @@ description: "508주에서 4,008주로: 이번 주 최대 내부자 수표는 WH
 image_alt: "정치인 거래·정책 리포트 - 2026-12-14 - 정치인 거래 뉴스 요약 이미지"
 ---
 
-<picture><source srcset="{{ '/assets/images/generated/news-briefing-political-2026-12-14.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/news-briefing-political-2026-12-14.png' | relative_url }}" alt="news-briefing-political" loading="lazy" decoding="async"></picture>
 
 
 **2026-12-14** 정치권 핵심 이슈: **508주에서 4,008주로: 이번 주 최대 내부자 수표는 WHO 주식을 거의 소유하지 않은 이사로부터 나왔습니다 - Quantisnow**. 미국 의회·SEC·행정부·중앙은행 거래·정책 이벤트 총 **10건** (SEC 내부자 거래 2건, 트럼프 정책 2건, 중앙은행 6건)을 종합 정리합니다
@@ -25,15 +24,11 @@ image_alt: "정치인 거래·정책 리포트 - 2026-12-14 - 정치인 거래 �
 
 <div class="alert-box alert-info"><strong>오늘의 핵심 키워드</strong>: **연준**(4회), **트럼프**(2회), **관세**(2회), **내부자**(2회)</div>
 
+
 ## 전체 뉴스 요약
 
-오늘 정치인 거래·정책 분야에서 총 **10건**의 뉴스가 수집되었습니다. 세부 구성은 SEC 내부자 거래 2건, 트럼프 정책 2건, 중앙은행 6건입니다.
-
-**트럼프 정책** 관련으로는 Vietnam to cut tariffs on US industrial goods to zero, US trade chief says Reuters 등의 소식이 포착되었으며, 행정명령과 관세 정책 변화가 글로벌 시장 심리에 직접적 영향을 미치고 있습니다.
-
-**중앙은행 정책**에서는 ECB Interest Rate Decisions: Impact on the Euro and Markets IG 관련 뉴스가 수집되었으며, 금리 결정은 채권·주식·암호화폐 시장 전반에 파급 효과를 줍니다.
-
----
+- 2026-12-14 정치권 핵심 이슈: 508주에서 4,008주로: 이번 주 최대 내부자 수표는 WHO 주식을 거의 소유하지 않은 이사로부터 나왔습니다 - Quantisnow. 미국 의회·SEC·행정부·중앙은행 거래·정책 이벤트 총 10건 (SEC 내부자 거래 2건, 트럼프 정책…
+- 1. 베트남, 미국 산업제품에 대한 관세를 0으로 인하할 것이라고 미국 무역장관이 밝혔습니다 베트남, 미국 산업제품에 대한 관세를 0으로 인하할 것이라고 미국 무역장관이 Reuters통신에 밝혔다
 
 ## 1. 트럼프 행정명령/정책
 

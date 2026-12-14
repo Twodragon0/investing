@@ -16,29 +16,6 @@ image_alt: "블록체인 보안 리포트 - 2026-12-14 - 보안 뉴스 요약 �
 
 블록체인 보안 9건 분석. 주목 사건: **[Security] Hylo offers 10% bounty to recover funds after $9.**.
 
-## 전체 뉴스 요약
-
-**긴급**: [Security] Hylo offers 10% bounty to recover funds after $9.86M Solana exploit 
-외 P0 긴급 이슈 8건이 추가 감지되었습니다. 총 9건의 뉴스 중 긴급 이슈를 중심으로 시장 움직임을 분석합니다.
-
-### 테마별 동향
-
-- **🔴 보안/해킹** (9건): security, exploit, manipulation 보안 사고가 보고되어, 관련 프로토콜·거래소의 대응을 주시하세요.
-- **🔷 이더리움** (3건): exploit, compromised, private 네트워크 업데이트와 L2 확장이 가격에 미칠 영향을 주시하세요.
-- **🟣 DeFi** (2건): $9.86M, 솔라나 탈중앙 금융 이슈가 부각되며 유동성 풀 리밸런싱 여부에 주목하세요.
-
-**리스크 수준 [CRITICAL]**: 시장 긴급 상황이 감지되었습니다. 포트폴리오 점검을 권고합니다.
-
-### 긴급 이슈
-
-- [Security] Hylo offers 10% bounty to recover funds after $9.86M Solana exploit
-- [Security] Hylo Protocol exploit: Spot Price Manipulation
-- [보안] Astroport 악용: 현물 가격 조작
-
-### 투자자 체크포인트
-
-- 보안 사건 9건, 보안 뉴스 0건
-
 ## 핵심 요약
 
 - **보안 사고/뉴스**: 총 9건

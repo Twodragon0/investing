@@ -29,41 +29,14 @@ image_alt: "소셜 미디어 동향 - 2026-12-14 - 소셜 미디어 뉴스 요�
 <div class="stat-item"><div class="stat-value">🟡 주의</div><div class="stat-label">시장 경계</div></div>
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 소셜 트렌드: 연준, 금리 관련 14건 포착</strong><ul><li>📊 <strong>매크로/금리</strong>: 연준, 금리 관련 9건</li><li>🟠 <strong>비트코인</strong>: BTC, 비트코인 주목</li><li>🏛️ <strong>정치/정책</strong>: 대통령, 금리 관련 3건</li><li>📈 <strong>가격/시장</strong>: 5건 수집</li></ul></div>
+
 ## 전체 뉴스 요약
 
-총 14건의 뉴스 중 **매크로/금리** 관련이 9건(64%)으로 압도적입니다. 금리/경제 관련 이슈가 투자 심리에 큰 영향을 미치고 있습니다
+오늘 수집된 총 14건 중 텔레그램 0건, 소셜 1건, 정치·경제 13건으로 다양한 이슈가 주요 화제입니다.
 
-### 테마별 동향
-
-- **📊 매크로/금리** (9건): 연준, 금리 거시경제 지표 발표에 따른 시장 변동성 확대에 대비하세요.
-- **🟠 비트코인** (1건): BTC, 비트코인, 고래 심리 지표가 변동 중이며, 주요 지지·저항선 근접 여부를 점검하세요.
-- **🏛️ 정치/정책** (3건): 대통령, 금리 정치 이슈 (3건) — 정책 불확실성이 시장 방향성에 영향을 줄 수 있습니다.
-
-**리스크 수준 [ELEVATED]**: 주요 리스크 이벤트가 확인되었습니다. 시장 동향을 면밀히 주시하세요.
-
-### 주요 이슈
-
-- '책상 밑으로 기어 들어가지 마세요' 상황이지만 Janus Henderson Investors는 성장에 대한 우려가 높아지면서 강세장 경고를 전
-
-### 투자자 체크포인트
-
-- 소셜 1건, 정치·경제 13건
-
-
-<div class="theme-distribution">
-<div class="theme-row"><span class="theme-label">📊 매크로/금리</span><div class="bar-track"><div class="bar-fill-orange bar-fill" style="width:100%"></div></div><span class="theme-count">9건</span></div>
-<div class="theme-row"><span class="theme-label">🟠 비트코인</span><div class="bar-track"><div class="bar-fill-blue bar-fill" style="width:11%"></div></div><span class="theme-count">1건</span></div>
-<div class="theme-row"><span class="theme-label">🏛️ 정치/정책</span><div class="bar-track"><div class="bar-fill-purple bar-fill" style="width:33%"></div></div><span class="theme-count">3건</span></div>
-<div class="theme-row"><span class="theme-label">📈 가격/시장</span><div class="bar-track"><div class="bar-fill-green bar-fill" style="width:56%"></div></div><span class="theme-count">5건</span></div>
-</div>
-
-*기사는 여러 테마에 중복 집계될 수 있음*
-
-
----
-
-<picture><source srcset="{{ '/assets/images/generated/news-briefing-social-2026-12-14.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/news-briefing-social-2026-12-14.png' | relative_url }}" alt="news-briefing" loading="lazy" decoding="async"></picture>
-
+**핵심 신호 정리**
+- 주요 테마: 다양한 이슈
+- 긴급 알림 없음에 대한 선별 모니터링
 
 ## 주요 소셜 미디어 트렌드
 

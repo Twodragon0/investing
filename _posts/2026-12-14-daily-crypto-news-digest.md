@@ -41,39 +41,13 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-14 - 암호화폐 뉴스 요
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 암호화폐 긴급: Sports betting reportedly linked to increases in US bankruptcy, suicide - 48건 분석</strong><ul><li>🟠 <strong>비트코인</strong>: 비트코인, 코인리더스 관련 28건</li><li>📈 <strong>가격/시장</strong>: ETF 주목</li><li>🏦 <strong>거래소</strong>: ETF, 배분 이슈 부각</li><li>🔷 <strong>이더리움</strong>: 이더리움, 달러 동향 주시</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound">Sports betting reportedly linked to increases in US bankruptcy, suicide</a></li><li><a href="https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound">Hylo offers 10% bounty to recover funds after $9.86M Solana exploit</a></li><li><a href="https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033">'gg no re': 해커는 솔라나 프로토콜 Hylo에서 12초 만에 520만 달러를 벌었습니다.</a></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: Sports betting reportedly linked to increases in US bankruptcy, suicide 
-외 P0 긴급 이슈 2건이 추가 감지되었습니다. 총 48건의 뉴스 중 P1 주요 이슈도 2건 확인됩니다.
-
-### 테마별 동향
-
-- **🟠 비트코인** (28건): 비트코인, 코인리더스 관련 (28건) 보도 — 거래량과 펀딩비 추이에 주목할 구간입니다.
-- **📈 가격/시장** (13건): ETF, 암호화폐 가격 변동 (13건) — 거래량 대비 변동폭을 확인하고 진입 타이밍을 점검하세요.
-- **🏦 거래소** (4건): ETF, 배분 관련 지표와 수급 흐름을 함께 확인하세요.
-
-**리스크 수준 [CRITICAL]**: 시장 긴급 상황이 감지되었습니다. 포트폴리오 점검을 권고합니다.
-
-### 긴급 이슈
-
-- Sports betting reportedly linked to increases in US bankruptcy, suicide
-- Hylo offers 10% bounty to recover funds after $9.86M Solana exploit
-- 'gg no re': 해커는 솔라나 프로토콜 Hylo에서 12초 만에 520만 달러를 벌었습니다.
-
-### 주요 이슈
-
-- 오늘 암호화폐 업계에서 일어난 일은 다음과 같습니다
-- Binance Will Support the Capital Gains Distribution of iShares MSCI South Korea
-
-### 투자자 체크포인트
-
-- **핫 키워드**: 비트코인, AI, ETF
-- **주요 출처**: Google News KR(14건), Google News EN(11건), Cointelegraph(10건)
-- 시장 영향 가능성이 있는 거래소 공지 4건 포함
-- 프로모션성 거래소 공지 1건 제외
-
-<picture><source srcset="{{ '/assets/images/generated/news-briefing-crypto-2026-12-14.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/news-briefing-crypto-2026-12-14.png' | relative_url }}" alt="news-briefing" loading="lazy" decoding="async"></picture>
-
+- 총 **48건** 수집
+- 주요 테마: 🟠 비트코인, 📈 가격/시장, 🏦 거래소
+- 2026-12-14 암호화폐 핵심 뉴스: 비트코인이 아닙니다. 이더리움이 아닙니다. 이것은 2027년 최고의 암호화폐가 될 것입니다. - The Motley Fool. 총 48건 분석, 핵심 테마는 비트코인, 가격/시장, 거래소입니다
+- *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스
 
