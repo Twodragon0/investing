@@ -206,7 +206,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-15 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">Bitcoin ETFs draw $571M in first weekly inflows in seven weeks</a>
-<p class="news-desc">US spot Bitcoin ETFs ended a six-week outflow streak, though investors resumed withdrawals following the Federal Reserve’s interest rate hike.</p>
+<p class="news-desc">미국 현물 비트코인 ETF는 Fidelity가 주도하여 주간 순 유입에서 5억 7,100만 달러를 기록했으며, Ether ETF는 유출 연속을 11주로 늘렸습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
@@ -218,7 +218,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-15 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://bitcoinmagazine.com/news/fed-officials-call-for-more-rate-hikes" class="news-title" target="_blank" rel="noopener noreferrer">Fed Officials Call for More Rate Hikes as Kashkari Says Crypto Has ‘No Actual Use Case’</a>
-<p class="news-desc">Bitcoin Magazine Fed Officials Call for More Rate Hikes as Kashkari Says Crypto Has ‘No Actual Use Case’ St.</p>
+<p class="news-desc">세인트루이스 연준 대통령 Alberto Musalem은 미니애폴리스 연준 대통령 Neel Kashkari가 암호화폐는 사용 사례가 없다고 말한 다음 날 "봄까지" 더 많은 금리 인상이 필요하다고 말했습니다.</p>
 <span class="source-tag" data-source-type="default">Bitcoin Magazine</span>
 </div>
 </div>
@@ -240,7 +240,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-15 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">Etherscan discloses server breach linked to Microsoft vulnerabilities</a>
-<p class="news-desc">The Ethereum blockchain explorer is applying security patches and rotating credentials as it investigates whether user data was compromised.</p>
+<p class="news-desc">보안 연구원들이 수천 대의 서버에 영향을 미치는 광범위한 공격을 보고함에 따라 Etherscan은 두 가지 마이크로소프트 취약점과 관련된 서버 악용을 확인했습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
@@ -252,7 +252,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-15 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">Drift’s $150M recovery plan falls apart as successor exchange shuts down</a>
-<p class="news-desc">The decentralized exchange, relaunched as Velocity, is shutting down after failing to generate enough trading revenue to unlock recovery funding from Tether and other partners.</p>
+<p class="news-desc">Velocity는 재출시 후 불과 3개월 만에 운영을 중단하고 Drift Protocol 해킹 피해자를 위한 테더 지원 복구 자금 지원 약속을 종료합니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
@@ -264,7 +264,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-15 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">Bitwise lines up 10 crypto ETPs for Italy’s retail market</a>
-<p class="news-desc">Bitwise’s planned listings coincide with Borsa Italiana’s opening of crypto-linked investment products to retail investors on Jan. 11.</p>
+<p class="news-desc">Bitwise는 1월 11일부터 Borsa Italiana에 비트코인, XRP 및 Hyperliquid 제품을 포함하여 소매 투자자를 위한 10개의 암호화폐 ETP를 상장할 계획입니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
