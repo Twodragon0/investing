@@ -14,7 +14,6 @@ description: "정치인 거래·정책 동향 41건 수집. SEC 내부자 17건,
 image_alt: "정치인 거래·정책 리포트 - 2026-12-15 - 정치인 거래 뉴스 요약 이미지"
 ---
 
-<picture><source srcset="{{ '/assets/images/generated/news-briefing-political-2026-12-15.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/news-briefing-political-2026-12-15.png' | relative_url }}" alt="news-briefing-political" loading="lazy" decoding="async"></picture>
 
 
 **2026-12-15** 미국 의회·SEC·행정부 정치인 거래 및 정책 이벤트 — 총 **41건** — SEC 내부자 거래 17건, 트럼프 정책 8건, 중앙은행 16건
@@ -25,15 +24,11 @@ image_alt: "정치인 거래·정책 리포트 - 2026-12-15 - 정치인 거래 �
 
 <div class="alert-box alert-info"><strong>오늘의 핵심 키워드</strong>: **연준**(16회), **트럼프**(9회), **관세**(9회), **SEC(미국증권거래위원회)**(6회), **내부자**(2회)</div>
 
+
 ## 전체 뉴스 요약
 
-오늘 정치인 거래·정책 분야에서 총 **41건**의 뉴스가 수집되었습니다. 세부 구성은 SEC 내부자 거래 17건, 트럼프 정책 8건, 중앙은행 16건입니다.
-
-**트럼프 정책** 관련으로는 US signs trade deals with Vietnam and India at G20 BBC Trump, Vietnamese President Lam sign trade document at G20 summit Reuters US, Vietnam Reach Trade Deal Cutting Tariffs on American Goods 등의 소식이 포착되었으며, 행정명령과 관세 정책 변화가 글로벌 시장 심리에 직접적 영향을 미치고 있습니다.
-
-**중앙은행 정책**에서는 한은 기준금리 3.25% 인상 이후… 15일 의사록 공개, 내년 1월이 분수령 이뉴스코리아 관련 뉴스가 수집되었으며, 금리 결정은 채권·주식·암호화폐 시장 전반에 파급 효과를 줍니다.
-
----
+- 2026-12-15 미국 의회·SEC·행정부 정치인 거래 및 정책 이벤트 — 총 41건 — SEC 내부자 거래 17건, 트럼프 정책 8건, 중앙은행 16건
+- 1. 미국, G20에서 베트남, 인도와 무역협정 체결 미국, G20에서 베트남 및 인도와 무역 협정 체결 BBC 트럼프, 람 베트남 대통령, G20 정상회담에서 무역 문서 서명 Reuters 미국, 베트남 미국 상품에 대한 관세 인하 무역 협정 체결 Bloomberg
 
 ## 1. 트럼프 행정명령/정책
 

@@ -41,41 +41,13 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-16 - 암호화폐 뉴스 요
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 암호화폐 긴급: 비트코인 4만5천 달러대로 급락…AI·금리 불안에 가상자산 투자심리 위축 By Investing.com - Investing.com 한국어 - 87건 분석</strong><ul><li>🟠 <strong>비트코인</strong>: 비트코인, 암호화폐 동향 주시</li><li>📈 <strong>가격/시장</strong>: 암호화폐, 트럼프 동향 주시</li><li>🏦 <strong>거래소</strong>: 10건 수집</li><li>🔴 <strong>보안/해킹</strong>: 14건 수집</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE1lQU9SczZNQ3NLY0JIU1hxWF9MNTgtOUQwRGZZaWdaekRva1dDYVlVSGRvVEtVLU42TEVfNDV0M3c1bFhZYXlscUlKWU52djdWamZTa3ZBSmhxWUtVTUVfWE5vbDJJemt2QW9JTkhiQUljNms?oc=5">비트코인 4만5천 달러대로 급락…AI·금리 불안에 가상자산 투자심리 위축 By Investing.com - Investing.com 한국어</a> <span class="p0-desc">비트코인 4만5천 달러대로 급락…AI·금리 불안에 가상자산 투자심리 위축 By Investing.com Investing.com 한국어</span></li><li><a href="https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik">Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK</a></li><li><a href="https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound">Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK</a></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: 비트코인 4만5천 달러대로 급락…AI·금리 불안에 가상자산 투자심리 위축 By Investing.com - Investing.com 한국어 
-외 P0 긴급 이슈 3건이 추가 감지되었습니다. 총 87건의 뉴스 중 P1 주요 이슈도 6건 확인됩니다.
-
-### 테마별 동향
-
-- **🟠 비트코인** (41건): 비트코인, 암호화폐, 달러대 가격 흐름과 온체인 지표 변화를 함께 확인하세요.
-- **📈 가격/시장** (26건): 암호화폐, 트럼프, 달러대 시장 흐름이 활발하며, 주요 가격대에서의 매물 분포를 살펴보세요.
-- **🏦 거래소** (10건): binance, coinbase, delist 관련 보도가 이어지고 있어 관련 포지션 점검이 필요합니다.
-
-**리스크 수준 [CRITICAL]**: 시장 긴급 상황이 감지되었습니다. 포트폴리오 점검을 권고합니다.
-
-### 긴급 이슈
-
-- 비트코인 4만5천 달러대로 급락…AI·금리 불안에 가상자산 투자심리 위축 By Investing.com - Investing.com 한국어
-- Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK
-- Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK
-
-### 주요 이슈
-
-- 코인 시황] 비트코인 강제 매도세 일단락됐나…현물 ETF 7주 만에 순유입 - 뉴스핌
-- Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Cente
-- The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain
-- 외 3건
-
-### 투자자 체크포인트
-
-- **핫 키워드**: 비트코인, 이더리움, AI
-- **주요 출처**: Google News KR(15건), Decrypt(15건), Cointelegraph(15건)
-- 시장 영향 가능성이 있는 거래소 공지 3건 포함
-- 프로모션성 거래소 공지 2건 제외
-
-<picture><source srcset="{{ '/assets/images/generated/news-briefing-crypto-2026-12-16.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/news-briefing-crypto-2026-12-16.png' | relative_url }}" alt="news-briefing" loading="lazy" decoding="async"></picture>
-
+- 총 **87건** 수집
+- 주요 테마: 🟠 비트코인, 📈 가격/시장, 🏦 거래소
+- 2026-12-16 암호화폐 핵심 뉴스: 트럼프 차남, 암호화폐 부진에 재산 80% 증발…10억달러 손실. 총 87건 분석, 핵심 테마는 비트코인, 가격/시장, 거래소입니다
+- *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스
 

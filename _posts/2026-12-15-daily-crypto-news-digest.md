@@ -41,39 +41,12 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-15 - 암호화폐 뉴스 요
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 암호화폐 긴급: AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies - 74건 분석</strong><ul><li>🟠 <strong>비트코인</strong>: 비트코인, 암호화폐 동향 주시</li><li>📈 <strong>가격/시장</strong>: 달러대, 우려 이슈 부각</li><li>📊 <strong>매크로/금리</strong>: 연준 주목</li><li>🏦 <strong>거래소</strong>: 옵션 주목</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government">AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies</a></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies 
-총 74건의 뉴스 중 P1 주요 이슈도 5건 확인됩니다.
-
-### 테마별 동향
-
-- **🟠 비트코인** (43건): 비트코인, 암호화폐, 달러대 가격 흐름과 온체인 지표 변화를 함께 확인하세요.
-- **📈 가격/시장** (15건): 달러대, 우려, 곤두박질 시장 흐름이 활발하며, 주요 가격대에서의 매물 분포를 살펴보세요.
-- **📊 매크로/금리** (5건): 연준, 금리 매크로 변수 (5건) — 금리·환율 방향성이 자산 배분에 핵심 변수입니다.
-
-**리스크 수준 [ELEVATED]**: 주요 리스크 이벤트가 확인되었습니다. 시장 동향을 면밀히 주시하세요.
-
-### 긴급 이슈
-
-- AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies
-
-### 주요 이슈
-
-- 코인 시황] 비트코인 강제 매도세 일단락됐나…현물 ETF 7주 만에 순유입 - 뉴스핌
-- ETF 특징주] 비트코인 펀드 연준 금리 인상 뒤 자금 '썰물' - 뉴스핌
-- 오늘의 암호화폐: 비트코인·이더리움·XRP, ETF 바닥 수준 엇갈리는 가운데 대체로 횡보 - www.tmgm.com
-- 외 2건
-
-### 투자자 체크포인트
-
-- **핫 키워드**: 비트코인, AI, ETF
-- **주요 출처**: Cointelegraph(15건), Google News KR(14건), The Block(14건)
-- 시장 영향 가능성이 있는 거래소 공지 2건 포함
-- 프로모션성 거래소 공지 3건 제외
-
-<picture><source srcset="{{ '/assets/images/generated/news-briefing-crypto-2026-12-15.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/news-briefing-crypto-2026-12-15.png' | relative_url }}" alt="news-briefing" loading="lazy" decoding="async"></picture>
-
+- 주요 테마: 🟠 비트코인, 📈 가격/시장, 📊 매크로/금리
+- 2026-12-15 암호화폐 시장 74건 분석 — 핵심 테마: 비트코인, 가격/시장, 매크로/금리
+- *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스
 

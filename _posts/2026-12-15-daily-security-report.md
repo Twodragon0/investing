@@ -16,29 +16,6 @@ image_alt: "블록체인 보안 리포트 - 2026-12-15 - 보안 뉴스 요약 �
 
 블록체인 보안 11건 분석. 주목 사건: **[Security] Etherscan discloses server breach linked to Micro** / 보안 뉴스 헤드라인: 이더스캔, MS IIS 보안 결함 악용한 해킹에 서버 뚫려 - CEO Economy.
 
-## 전체 뉴스 요약
-
-**긴급**: [Security] Hylo offers 10% bounty to recover funds after $9.86M Solana exploit 
-외 P0 긴급 이슈 8건이 추가 감지되었습니다. 총 11건의 뉴스 중 긴급 이슈를 중심으로 시장 움직임을 분석합니다.
-
-### 테마별 동향
-
-- **🔴 보안/해킹** (11건): security, exploit, manipulation 보안 사고가 보고되어, 관련 프로토콜·거래소의 대응을 주시하세요.
-- **🟣 DeFi** (2건): $9.86M, 솔라나 탈중앙 금융 이슈가 부각되며 유동성 풀 리밸런싱 여부에 주목하세요.
-- **📈 가격/시장** (2건): manipulation, exploit, spot 가격 변동 (2건) — 거래량 대비 변동폭을 확인하고 진입 타이밍을 점검하세요.
-
-**리스크 수준 [CRITICAL]**: 시장 긴급 상황이 감지되었습니다. 포트폴리오 점검을 권고합니다.
-
-### 긴급 이슈
-
-- [Security] Hylo offers 10% bounty to recover funds after $9.86M Solana exploit
-- [Security] Choice Exchange CLMM exploit: Unknown
-- [Security] Hylo Protocol exploit: Spot Price Manipulation
-
-### 투자자 체크포인트
-
-- 보안 사건 10건, 보안 뉴스 1건
-
 ## 핵심 요약
 
 - **보안 사고/뉴스**: 총 11건

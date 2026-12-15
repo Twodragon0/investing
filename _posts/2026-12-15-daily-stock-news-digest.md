@@ -33,50 +33,13 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-15 - 주식 뉴스 요약 이�
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 주식 시장 긴급: 삼성전자, 장중 시총 1000조원 붕괴…SK하이닉스도 4%대 급락 - 177건 분석</strong><ul><li>📈 <strong>가격/시장</strong>: 코스피, 코스닥 이슈 부각</li><li>🤖 <strong>AI/기술</strong>: 엔비디아, 반도체주 이슈 부각</li><li>📊 <strong>매크로/금리</strong>: 환율, 인플레이션 관련 13건</li><li>🔴 <strong>보안/해킹</strong>: 실적, 무역 이슈 부각</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WcE14Xzg0Z0N3V2dLRl9SMEdwaVdZTXlLVUtWdGM0ZE5Kd3VFbFExN3FRaFRRY19LLVlJRi1hNk9xWjhwem1aa1ZPSV9OVTNhQVdtY0ttT2lkTjY5MFRCN9IBeEFVX3lxTE5BU19kcHo3TVF6d0NoWkRRdDM0dE9DZTdQSFVQUlpOQjlIWjlDUXk0VTFIV0ROclZsSGZ1cm82WWNHTWZYZ2V6VHZuVHJvQzl6dkFuTGVTOWNfNjFSbkswQXA5eml0V04yWFpEd1ZvVEFiekNWdzF0cA?oc=5">삼성전자, 장중 시총 1000조원 붕괴…SK하이닉스도 4%대 급락</a> <span class="p0-desc">삼성전자, 장중 시총 1000조원 붕괴…SK하이닉스도 4%대 급락 뉴시스</span></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: 삼성전자, 장중 시총 1000조원 붕괴…SK하이닉스도 4%대 급락 
-총 177건의 뉴스 중 P1 주요 이슈도 25건 확인됩니다.
-
-### 테마별 동향
-
-- **📈 가격/시장** (54건): 코스피, 코스닥, 한강타임즈 시장 흐름이 활발하며, 주요 가격대에서의 매물 분포를 살펴보세요.
-- **🤖 AI/기술** (26건): 엔비디아, 반도체주, 실적 기술 이슈 (26건) — 반도체·AI 섹터 실적 영향과 밸류에이션을 점검하세요.
-- **📊 매크로/금리** (13건): 환율, 인플레이션, 국채 매크로 변수 (13건) — 금리·환율 방향성이 자산 배분에 핵심 변수입니다.
-
-**리스크 수준 [ELEVATED]**: 주요 리스크 이벤트가 확인되었습니다. 시장 동향을 면밀히 주시하세요.
-
-### 긴급 이슈
-
-- 삼성전자, 장중 시총 1000조원 붕괴…SK하이닉스도 4%대 급락
-
-### 주요 이슈
-
-- 신현송, FOMC 후 환율 안정에 한은 '호미질' 효과 묻자 "어느 정도 작용" - KB Think
-- S&P 500 관세 울화와 2018년 매도를 반복합니다. 다음은 호황인가 아니면 불황인가?
-- 2026년 12월 14일 주식 시장: Dow, S&P 500 및 나스닥은 급격히 하락하여 마감됩니다.
-- 외 22건
-
-### 투자자 체크포인트
-
-- 한국 기사 55건, 글로벌 기사 122건 수집
-- 한국 지수: KOSPI 5,010.04(-2.17%), KOSDAQ 740.52(+1.44%), USD/KRW 1,339.35(+1.13%)
-
-
-<div class="theme-distribution">
-<div class="theme-row"><span class="theme-label">📈 가격/시장</span><div class="bar-track"><div class="bar-fill-orange bar-fill" style="width:100%"></div></div><span class="theme-count">54건</span></div>
-<div class="theme-row"><span class="theme-label">🤖 AI/기술</span><div class="bar-track"><div class="bar-fill-blue bar-fill" style="width:48%"></div></div><span class="theme-count">26건</span></div>
-<div class="theme-row"><span class="theme-label">📊 매크로/금리</span><div class="bar-track"><div class="bar-fill-purple bar-fill" style="width:24%"></div></div><span class="theme-count">13건</span></div>
-<div class="theme-row"><span class="theme-label">🔴 보안/해킹</span><div class="bar-track"><div class="bar-fill-green bar-fill" style="width:37%"></div></div><span class="theme-count">20건</span></div>
-<div class="theme-row"><span class="theme-label">🏛️ 정치/정책</span><div class="bar-track"><div class="bar-fill-red bar-fill" style="width:9%"></div></div><span class="theme-count">5건</span></div>
-</div>
-
-*기사는 여러 테마에 중복 집계될 수 있음*
-
-<picture><source srcset="{{ '/assets/images/generated/market-snapshot-2026-12-15.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/market-snapshot-2026-12-15.png' | relative_url }}" alt="market-snapshot" loading="lazy" decoding="async"></picture>
-
-
----
+- KOSPI 5,010.04 (-2.17%): 뚜렷한 하락세로 리스크 관리가 필요한 구간입니다. 프로그램 매도 및 외국인 이탈 규모를 확인하세요.
+- KOSDAQ 740.52 (+1.44%). KOSDAQ이 KOSPI 대비 강세로, 중소형주·성장주 선호 심리가 반영됩니다.
+- 2026-12-15 주식 시장에서 177건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,010.04(-2.17%), KOSDAQ 740.52(+1.44%), USD/KRW 1,339.35(+1.13%).
+- *META_TITLE_QUOTE 야후 파이낸스*
 
 ## 테마별 주요 뉴스
 
