@@ -45,7 +45,6 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-15 - 암호화폐 뉴스 요
 ## 전체 뉴스 요약
 
 - 주요 테마: 🟠 비트코인, 📈 가격/시장, 📊 매크로/금리
-- 2026-12-15 암호화폐 시장 74건 분석 — 핵심 테마: 비트코인, 가격/시장, 매크로/금리
 - *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스
@@ -225,7 +224,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-15 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">Drift’s $150M recovery plan falls apart as successor exchange shuts down</a>
-<p class="news-desc">Velocity는 재출시 후 불과 3개월 만에 운영을 중단하고 Drift Protocol 해킹 피해자를 위한 테더 지원 복구 자금 지원 약속을 종료합니다.</p>
+<p class="news-desc">Velocity는 재출시 후 불과 3개월 만에 운영을 중단하고 Drift Protocol 해킹 피경쟁 우위를 위한 테더 지원 복구 자금 지원 약속을 종료합니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
