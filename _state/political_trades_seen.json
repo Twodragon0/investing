@@ -1,32 +1,5 @@
 {
   "seen": {
-    "6b11c3dc532cad6b101d375f": "2026-11-15T16:31:17",
-    "7808cfc7c7534ac334026db0": "2026-11-15T16:31:17",
-    "0fc4e1fb62f5ac0238ee7c5c": "2026-11-15T16:31:17",
-    "582cd93f126f5d3ec434c03f": "2026-11-15T16:31:17",
-    "bec751bfe0193208faa2ab77": "2026-11-15T16:31:17",
-    "dcdfac6753d4cb3bdfa4fe21": "2026-11-15T16:31:17",
-    "d50df9585d87a58936e93d07": "2026-11-15T16:31:17",
-    "c44b52904c9a65fb8d4d80e9": "2026-11-15T16:31:17",
-    "33954e51b686be5b9ca28c4a": "2026-11-15T16:31:17",
-    "593b0d188b0999fe84d409e5": "2026-11-15T16:31:17",
-    "3658eb59abe2581488a28f15": "2026-11-15T16:31:17",
-    "8eb59d33c8efa72a5a977d75": "2026-11-15T16:31:17",
-    "55515e439755dfac32a8b5bc": "2026-11-15T16:31:17",
-    "f12c521c6e2e76ece388ced8": "2026-11-15T16:31:17",
-    "a229ca40e5cf38e236637ef7": "2026-11-15T16:31:17",
-    "6000f41ba719dcb83130ab07": "2026-11-15T16:31:17",
-    "23da61af24f1cce5e5628f92": "2026-11-15T16:31:17",
-    "fba60e5517a5a926a26d3437": "2026-11-15T16:31:17",
-    "32bf3c969f04d66104d8ea9a": "2026-11-15T16:31:17",
-    "e3a45b3de433bf54cd6ddb3d": "2026-11-15T16:31:17",
-    "61fa6461f36b0b486f28e3f2": "2026-11-15T16:31:17",
-    "d7d7adfd4b910c5c1affaa06": "2026-11-15T16:31:17",
-    "52f03942b0a8bc8b7a8668f1": "2026-11-15T16:31:17",
-    "256e277b52e119c0f80ef82d": "2026-11-15T16:31:17",
-    "03f753f6a662099e2ab6ac01": "2026-11-15T16:31:17",
-    "785bed65b6c153bf0dd92bad": "2026-11-15T16:31:17",
-    "408d94795afa947395dc9a09": "2026-11-15T16:31:17",
     "57a06e3aa470dfed27842502": "2026-11-16T19:47:42",
     "c6566bddfc6ae9ab54331ddc": "2026-11-16T19:47:42",
     "f379487376ab2010f8964e5e": "2026-11-16T19:47:42",
@@ -1163,177 +1136,46 @@
     "d7cabf3a0296e13410674d1d": "2026-12-15T06:57:14",
     "5bd0ecd09ead684ff96b251b": "2026-12-15T06:57:14",
     "c6bf923bca65f869e6dfb786": "2026-12-15T06:57:14",
-    "b61a2dcfa88c5f8f6cdceaa9": "2026-12-15T06:57:14"
+    "b61a2dcfa88c5f8f6cdceaa9": "2026-12-15T06:57:14",
+    "4599da885a3e54a1b5d1c869": "2026-12-16T04:31:59",
+    "4126cf68cefd08111a2edec1": "2026-12-16T04:31:59",
+    "ff38a14ed7cb5229d7beba43": "2026-12-16T04:31:59",
+    "3730376548d4331a05aebc6a": "2026-12-16T04:31:59",
+    "59477cd652737b23c50db70a": "2026-12-16T04:31:59",
+    "5789e245096d8f5b7ed41fa7": "2026-12-16T04:31:59",
+    "3f850c1894bdb002788c4396": "2026-12-16T04:31:59",
+    "d451e33a3c31fd77fa2dfede": "2026-12-16T04:31:59",
+    "b6efe4e258424e56fbe2a052": "2026-12-16T04:31:59",
+    "a188c44acae53eeacd62f84f": "2026-12-16T04:31:59",
+    "6234a6a14322523a221a39e4": "2026-12-16T04:31:59",
+    "64cac92e4018243e352f40fa": "2026-12-16T04:31:59",
+    "416cc80b171628f82750f89d": "2026-12-16T04:31:59",
+    "cfc139025c6a7acd5c5765c1": "2026-12-16T04:31:59",
+    "a31c48457222394147dd3ba4": "2026-12-16T04:31:59",
+    "426b501a430e8e76d6c65846": "2026-12-16T04:31:59",
+    "60660d00056f87f56fa96617": "2026-12-16T04:31:59",
+    "d674ffebc71c26923ddc7baa": "2026-12-16T04:31:59",
+    "6925e3271f0c494b7a2dc2ed": "2026-12-16T04:31:59",
+    "9b59464a85f26112830699ca": "2026-12-16T04:31:59",
+    "9fc5c95010f28e8d0f620f04": "2026-12-16T04:31:59",
+    "50e9f16d16027ca76f47f1ad": "2026-12-16T04:31:59",
+    "0425bfa1c64fbe2511464e71": "2026-12-16T04:31:59",
+    "a0469bd7bf61b9537006dfcd": "2026-12-16T04:31:59",
+    "95a55378dbeee9b7fa33a225": "2026-12-16T04:31:59",
+    "611ec5b3a21520deca9ab1e6": "2026-12-16T04:31:59",
+    "3a3dcf8dc61b611e9757d613": "2026-12-16T04:31:59",
+    "80e84b32bcfd936aac6fdc86": "2026-12-16T04:31:59",
+    "2ee21a7a78d8ae154beeb19a": "2026-12-16T04:31:59",
+    "270ea16f749e4548954f06db": "2026-12-16T04:31:59",
+    "a8bfb2f77aef58e3df1e23a9": "2026-12-16T04:31:59",
+    "0d4e95b9fed24c9105064833": "2026-12-16T04:31:59",
+    "05d505b085607ff8895ff6c0": "2026-12-16T04:31:59",
+    "a3eb0bc4e6daf5a44bc12fc2": "2026-12-16T04:31:59",
+    "8c032ddf1d67ef318a8a63f1": "2026-12-16T04:31:59",
+    "fb085e45b4326801e5c3c0db": "2026-12-16T04:31:59",
+    "d6fbf8e4d33d84eb8400b4f4": "2026-12-16T04:31:59"
   },
   "titles": [
-    [
-      "form 4 brc inc insider trading activity stock titan",
-      "2026-06-04"
-    ],
-    [
-      "form 4 enveric biosciences inc insider trading activity stock titan",
-      "2026-06-04"
-    ],
-    [
-      "form 4 penske automotive group inc insider trading activity stock titan",
-      "2026-06-04"
-    ],
-    [
-      "form 4 worthington steel inc insider trading activity stock titan",
-      "2026-06-04"
-    ],
-    [
-      "form 4 southside bancshares inc insider trading activity stock titan",
-      "2026-06-04"
-    ],
-    [
-      "forgent power fps insiders report large share sale and internal equity shifts stock titan",
-      "2026-06-04"
-    ],
-    [
-      "form 4 alector inc insider trading activity stock titan",
-      "2026-06-04"
-    ],
-    [
-      "form 4 vistance networks inc insider trading activity stock titan",
-      "2026-06-04"
-    ],
-    [
-      "form 4 digitalbridge group inc insider trading activity stock titan",
-      "2026-06-04"
-    ],
-    [
-      "form 4 gerdau sa insider trading activity stock titan",
-      "2026-06-04"
-    ],
-    [
-      "forgent power nasdaq fps insiders log 486mshare sale and major holding shifts stock titan",
-      "2026-06-04"
-    ],
-    [
-      "트럼프 ai 보안검증 행정명령 서명초안 대비 검증기간 줄어들어",
-      "2026-06-04"
-    ],
-    [
-      "trump looks to balance lead over china and national security with ai order south china morning post",
-      "2026-06-04"
-    ],
-    [
-      "trump makes some tariff changes the arkansas democratgazette",
-      "2026-06-04"
-    ],
-    [
-      "이태경의 토지와 자유 금리 인상 기조 명확히 천명한 한국은행 민중의소리",
-      "2026-06-04"
-    ],
-    [
-      "mortgage rates fall to 628 ahead of june fed meeting",
-      "2026-06-04"
-    ],
-    [
-      "정치인 거래정책 리포트 20260604",
-      "2026-06-04"
-    ],
-    [
-      "congress trade representative tim walberg just disclosed new stock trades quiver quantitative",
-      "2026-06-05"
-    ],
-    [
-      "republican rep daniel webster violated the stock act again news of the united states notus",
-      "2026-06-05"
-    ],
-    [
-      "ebay ebay insider sells multiple share blocks via goldman sachs stock titan",
-      "2026-06-05"
-    ],
-    [
-      "form 4 science applications international corp insider trading activity stock titan",
-      "2026-06-05"
-    ],
-    [
-      "paypal pypl accounting chief sells 552 shares in openmarket trade stock titan",
-      "2026-06-05"
-    ],
-    [
-      "biotechne tech executive reports rsu exercise tax withholding and corrected holdings stock titan",
-      "2026-06-05"
-    ],
-    [
-      "form 4 kestra medical technologies ltd insider trading activity stock titan",
-      "2026-06-05"
-    ],
-    [
-      "form 4 calumet inc de insider trading activity stock titan",
-      "2026-06-05"
-    ],
-    [
-      "form 4 bioventus inc insider trading activity stock titan",
-      "2026-06-05"
-    ],
-    [
-      "form 4 tripadvisor inc insider trading activity stock titan",
-      "2026-06-05"
-    ],
-    [
-      "form 4 aramark insider trading activity stock titan",
-      "2026-06-05"
-    ],
-    [
-      "form 4 opal fuels inc insider trading activity stock titan",
-      "2026-06-05"
-    ],
-    [
-      "director sheri rhodes sells 6328 formfactor form shares stock titan",
-      "2026-06-05"
-    ],
-    [
-      "no trades reported as sera prognostics nasdaq sera director files form 4 stock titan",
-      "2026-06-05"
-    ],
-    [
-      "form 4 entegris inc insider trading activity stock titan",
-      "2026-06-05"
-    ],
-    [
-      "root root director receives 2864share restricted stock grant in form 4 filing stock titan",
-      "2026-06-05"
-    ],
-    [
-      "from mastercard to meliá the companies leaving cuba after trumps executive order nbc 6 south florida",
-      "2026-06-05"
-    ],
-    [
-      "trump signs order directing customs crackdown amid trade gaps",
-      "2026-06-05"
-    ],
-    [
-      "trump threatens new tariffs on uk for failure to stop forced labour the times",
-      "2026-06-05"
-    ],
-    [
-      "trump customs order tightens us import scrutiny as tariff fight broadens seafoodnews",
-      "2026-06-05"
-    ],
-    [
-      "us eyes new tariffs for china eu mexico and more after labor probes supply chain dive",
-      "2026-06-05"
-    ],
-    [
-      "us should follow ecb rate decision after growth warning thestreet pro",
-      "2026-06-05"
-    ],
-    [
-      "navarro to fed dont even think about rate hikes the hill",
-      "2026-06-05"
-    ],
-    [
-      "정치인 거래정책 리포트 20260605",
-      "2026-06-05"
-    ],
-    [
-      "美공화당 의원 주식거래 금지 법안에 예측시장 관련 내용 추가한다올여름 표결 블루밍비트",
-      "2026-06-06"
-    ],
     [
       "nancy pelosis micron trade missed 86 million gain after early exit micron technology nasdaqmu",
       "2026-06-06"
@@ -21333,6 +21175,154 @@
     [
       "정치인 거래정책 리포트 20261215",
       "2026-12-15"
+    ],
+    [
+      "nancy pelosi announces new investment but its not stock tesla nasdaqtsla intel nasdaqintc",
+      "2026-12-16"
+    ],
+    [
+      "entegris stock entg opinions on congressional purchase disclosure quiver quantitative",
+      "2026-12-16"
+    ],
+    [
+      "axt ceo young reports gift activity 1046469 wel shares stocktitan",
+      "2026-12-16"
+    ],
+    [
+      "prokidney prok 10 owner control bought 8474576 shares for 10m at 118 quantisnow",
+      "2026-12-16"
+    ],
+    [
+      "ge vernova gev director angel bought 1500 shares for 104m at an average 69540 quantisnow",
+      "2026-12-16"
+    ],
+    [
+      "nextnav black sells 1878 shares for tax withholding stocktitan",
+      "2026-12-16"
+    ],
+    [
+      "elauwit connection elwt director barton bought 500 shares for 1550 at 310 quantisnow",
+      "2026-12-16"
+    ],
+    [
+      "1stdibscom cfo etergino sells 25557 shares stocktitan",
+      "2026-12-16"
+    ],
+    [
+      "unity software cfo yahes sells 47000 shares stocktitan",
+      "2026-12-16"
+    ],
+    [
+      "flagstar bank na flg director liberty 77 capital bought 5450000 shares for 501m at an average 919 quantisnow",
+      "2026-12-16"
+    ],
+    [
+      "dropbox director sivaraman granted 2812 restricted units stocktitan",
+      "2026-12-16"
+    ],
+    [
+      "commercial vehicle group cvgi director niew bought 20000 shares for 49k at 245 quantisnow",
+      "2026-12-16"
+    ],
+    [
+      "savara withholds 27350 of lutzs shares for taxes stocktitan",
+      "2026-12-16"
+    ],
+    [
+      "crossamerica partners capl director kelso bought 320 shares for 4992 at 1560 quantisnow",
+      "2026-12-16"
+    ],
+    [
+      "life360 director hulls corrects 66031share option exercise stocktitan",
+      "2026-12-16"
+    ],
+    [
+      "pinterest chief business officer brown gets stock grant stocktitan",
+      "2026-12-16"
+    ],
+    [
+      "rimini street evp chief client officer lyskawa sells shares stocktitan",
+      "2026-12-16"
+    ],
+    [
+      "84 of leaders across the developing world say trumps tariffs made the us a worse economic partner and more see china as top economic power yahoo",
+      "2026-12-16"
+    ],
+    [
+      "us and vietnam sign trade deal after vietnam approves new trump tower time magazine",
+      "2026-12-16"
+    ],
+    [
+      "us concludes tariff agreement talks with vietnam india supply chain dive",
+      "2026-12-16"
+    ],
+    [
+      "what trumps posttariff playbook should look like with china",
+      "2026-12-16"
+    ],
+    [
+      "us vietnam sign trade deal that includes boeing planes and end to nearly all tariffs on us goods",
+      "2026-12-16"
+    ],
+    [
+      "trump seeks tariffs on brazils jets which could increase us airfares without boosting us aircraft sales the conversation",
+      "2026-12-16"
+    ],
+    [
+      "xi trump split on tariffs ahead of trade talks at g20 summit",
+      "2026-12-16"
+    ],
+    [
+      "watch us and vietnam sign trade deal that ends nearly all tariffs on american goods pbs",
+      "2026-12-16"
+    ],
+    [
+      "한국은행 내년 상반기 물가 상승률 28 전망추가 금리 인상 가능성 뉴스21 통신",
+      "2026-12-16"
+    ],
+    [
+      "금리 인상 기조에 은행권 4대 예금 상품 속출수신상품 매력도",
+      "2026-12-16"
+    ],
+    [
+      "금리 올리긴 했지만 금통위 고심의 흔적추가 인상의 조건은",
+      "2026-12-16"
+    ],
+    [
+      "한은 금통위 11월 금리인상 때 속도조절 이견 팽팽했다 내외뉴스통신",
+      "2026-12-16"
+    ],
+    [
+      "ecb interest rates december 2026 odds prediction market analysis cryptoslate",
+      "2026-12-16"
+    ],
+    [
+      "eurusd signal drops below 50 retracement ahead of ecb decision talkmarkets howllink",
+      "2026-12-16"
+    ],
+    [
+      "feds williams says some further policy tightening likely in 2027",
+      "2026-12-16"
+    ],
+    [
+      "fed chair kevin warsh just gave wall street an unmistakable 6word clue on the future of interest rates the motley fool",
+      "2026-12-16"
+    ],
+    [
+      "feds williams says flow of data will drive future policy decisions raleigh news observer",
+      "2026-12-16"
+    ],
+    [
+      "a united fed why the dot plot signals more rate hikes in 2027",
+      "2026-12-16"
+    ],
+    [
+      "bill ackman sounds recession alarm says feds latest rate hike could push us economy over the edge",
+      "2026-12-16"
+    ],
+    [
+      "정치인 거래정책 리포트 20261216",
+      "2026-12-16"
     ]
   ],
   "seen_urls": {}
