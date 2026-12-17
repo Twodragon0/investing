@@ -33,52 +33,13 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-17 - 주식 뉴스 요약 이�
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 주식 시장 긴급: 포토] "내 주식 어쩌나"…코스피·코스닥 3퍼센트 넘게 급락 - TradingView - 193건 분석</strong><ul><li>📈 <strong>가격/시장</strong>: 코스피, 코스닥 주목</li><li>📊 <strong>매크로/금리</strong>: 연준, 환율 동향 주시</li><li>🤖 <strong>AI/기술</strong>: 반도체, ETF 동향 주시</li><li>🔴 <strong>보안/해킹</strong>: 실적 관련 15건</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QZzBEWDdFb0hJWW9VWVZkWWdBYWp0eGdvNnduN1RIQ0NyMXRFY1VJQjVTZWFGYlR2OVVSV251ZFVqbVp4Ty1qaUlDQ0dvWnZWNUVKWUxueTlFN1JDZFBXSG1SQ3pwaExM?oc=5">포토] "내 주식 어쩌나"…코스피·코스닥 3퍼센트 넘게 급락 - TradingView</a> <span class="p0-desc">[포토] "내 주식 어쩌나"…코스피·코스닥 3퍼센트 넘게 급락 TradingView</span></li><li><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zMTAtZDJrX2xZVkdIZElSVlFFMmM3QnNuNVlaOFRsUVRLRmpvVzFsWTAzSlpiNFctOGw1X2NSWENLeEZGN0hRU2VMV1R3U1d2Mmt2ckxUb1VGWUZhdW00RA?oc=5">증시 레이더] 코스피 장중 3% 급락 딛고 5,039 회복⋯삼성전자·SK하이닉스 반등 - 포커스온경제</a> <span class="p0-desc">[증시 레이더] 코스피 장중 3% 급락 딛고 5,039 회복⋯삼성전자·SK하이닉스 반등 포커스온경제</span></li><li><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE90Zm45Rl9FYVhsUWFXbEw4YjNMd3NNVVE2ZFBURm5LX3BubC0yb2JFeEw3Z0FVQmhTZWs2X2lqVGJuOExhUGl2SFpoNmlTSHhMRW9vVGtVRlZEQ0lL?oc=5">ETF 시황] 반도체 관련 상품, 수익률 상위권 독식…게임·로봇은 급락 - 뉴스핌</a> <span class="p0-desc">[ETF 시황] 반도체 관련 상품, 수익률 상위권 독식…게임·로봇은 급락 뉴스핌</span></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: 포토] "내 주식 어쩌나"…코스피·코스닥 3퍼센트 넘게 급락 - TradingView 
-외 P0 긴급 이슈 4건이 추가 감지되었습니다. 총 193건의 뉴스 중 P1 주요 이슈도 24건 확인됩니다.
-
-### 테마별 동향
-
-- **📈 가격/시장** (37건): 코스피, 코스닥, 외국인 시장 흐름이 활발하며, 주요 가격대에서의 매물 분포를 살펴보세요.
-- **📊 매크로/금리** (23건): 연준, 환율, 금리 거시경제 지표 발표에 따른 시장 변동성 확대에 대비하세요.
-- **🤖 AI/기술** (26건): 반도체, ETF, 엔비디아 테크 동향이 시장 주도주 교체에 영향을 줄 수 있습니다.
-
-**리스크 수준 [CRITICAL]**: 시장 긴급 상황이 감지되었습니다. 포트폴리오 점검을 권고합니다.
-
-### 긴급 이슈
-
-- 포토] "내 주식 어쩌나"…코스피·코스닥 3퍼센트 넘게 급락 - TradingView
-- 증시 레이더] 코스피 장중 3% 급락 딛고 5,039 회복⋯삼성전자·SK하이닉스 반등 - 포커스온경제
-- ETF 시황] 반도체 관련 상품, 수익률 상위권 독식…게임·로봇은 급락 - 뉴스핌
-
-### 주요 이슈
-
-- 시장은 연준이 과도하게 상승하고 있다고 경고하고 있습니까? - 실제 투자 조언
-- 오늘의 주식 시장: Dow는 2026년 이익을 지우고 S&P 500 및 나스닥은 엔비디아 저장소로 하락합니다.
-- 외인, 삼전·닉스 2조4779억원 던지고…반도체 ETF 사들여 - 강원도민일보
-- 외 21건
-
-### 투자자 체크포인트
-
-- 한국 기사 67건, 글로벌 기사 126건 수집
-- 한국 지수: KOSPI 5,039.69(+1.02%), KOSDAQ 732.52(-0.75%), USD/KRW 1,354.98(+1.02%)
-
-
-<div class="theme-distribution">
-<div class="theme-row"><span class="theme-label">📈 가격/시장</span><div class="bar-track"><div class="bar-fill-orange bar-fill" style="width:100%"></div></div><span class="theme-count">37건</span></div>
-<div class="theme-row"><span class="theme-label">📊 매크로/금리</span><div class="bar-track"><div class="bar-fill-blue bar-fill" style="width:62%"></div></div><span class="theme-count">23건</span></div>
-<div class="theme-row"><span class="theme-label">🤖 AI/기술</span><div class="bar-track"><div class="bar-fill-purple bar-fill" style="width:70%"></div></div><span class="theme-count">26건</span></div>
-<div class="theme-row"><span class="theme-label">🔴 보안/해킹</span><div class="bar-track"><div class="bar-fill-green bar-fill" style="width:41%"></div></div><span class="theme-count">15건</span></div>
-<div class="theme-row"><span class="theme-label">🏛️ 정치/정책</span><div class="bar-track"><div class="bar-fill-red bar-fill" style="width:22%"></div></div><span class="theme-count">8건</span></div>
-</div>
-
-*기사는 여러 테마에 중복 집계될 수 있음*
-
-<picture><source srcset="{{ '/assets/images/generated/market-snapshot-2026-12-17.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/market-snapshot-2026-12-17.png' | relative_url }}" alt="market-snapshot" loading="lazy" decoding="async"></picture>
-
-
----
+- KOSPI 5,039.69 (+1.02%): 소폭 상승하며 안정적 흐름을 보이고 있습니다. 거래량 동반 여부가 추세 지속의 열쇠입니다.
+- KOSDAQ 732.52 (-0.75%). KOSDAQ이 KOSPI 대비 약세로, 대형주 중심의 안전 선호 흐름이 나타나고 있습니다.
+- 2026-12-17 주식 시장에서 193건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,039.69(+1.02%), KOSDAQ 732.52(-0.75%), USD/KRW 1,354.98(+1.02%).
+- *연준 불안으로 인해 채권 수익률이 높아짐에 따라 주가 하락 Barchart.com*
 
 ## 테마별 주요 뉴스
 
