@@ -41,41 +41,13 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-18 - 암호화폐 뉴스 요
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 암호화폐 긴급: 암호화폐] 비트코인, 2주 만에 26% 급락…3년 만에 알트코인보다 더 떨어졌다 - 굿모닝베트남미디어 - 81건 분석</strong><ul><li>🟠 <strong>비트코인</strong>: 비트코인, 달러 이슈 부각</li><li>📈 <strong>가격/시장</strong>: 달러, BTC 주목</li><li>🏦 <strong>거래소</strong>: 공급 동향 주시</li><li>🟣 <strong>DeFi</strong>: SEC, 증권 관련 15건</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE5OTGZuWHU4aVcyYlU2RjYycDVCWnk3eXdTTG02TXB3U0hiUHVuRW5QeDluTWhhOWg4SmhaWm5kaWQxcXZFNzJQVjZ4U1JEbDZQamowZWx1ZGdVdVM1X1B4ZzROZTUzN1NOdFNjUTJOZ2U?oc=5">암호화폐] 비트코인, 2주 만에 26% 급락…3년 만에 알트코인보다 더 떨어졌다 - 굿모닝베트남미디어</a> <span class="p0-desc">[암호화폐] 비트코인, 2주 만에 26% 급락…3년 만에 알트코인보다 더 떨어졌다 굿모닝베트남미디어</span></li><li><a href="https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound">AI이 보안 위협을 재편하면서 암호화폐 도난은 2026년 100억 달러 기록을 세웠습니다.</a> <span class="p0-desc">새로운 AI 모델의 출시와 코드 관련 암호화폐 익스플로잇의 증가가 동시에 발생하면서 북한 해커로 의심되는 2026년에는 약 80억 달러를 훔쳤습니다.</span></li><li><a href="https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound">Fireblocks는 자사의 보안 도구가 잠재적인 암호화폐 도난을 5억 달러 예방했다고 주장합니다.</a> <span class="p0-desc">Fireblocks는 9월 이후 조사한 API 주요 손상 사고의 절반 이상에서 AI 기반 공격 도구를 탐지했습니다.</span></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: 암호화폐] 비트코인, 2주 만에 26% 급락…3년 만에 알트코인보다 더 떨어졌다 - 굿모닝베트남미디어 
-외 P0 긴급 이슈 7건이 추가 감지되었습니다. 총 81건의 뉴스 중 P1 주요 이슈도 10건 확인됩니다.
-
-### 테마별 동향
-
-- **🟠 비트코인** (38건): 비트코인, 달러, 암호화폐 관련 (38건) 보도 — 거래량과 펀딩비 추이에 주목할 구간입니다.
-- **📈 가격/시장** (24건): 달러, BTC, 코인 가격 변동 (24건) — 거래량 대비 변동폭을 확인하고 진입 타이밍을 점검하세요.
-- **🏦 거래소** (13건): 공급 이슈가 시장 구조 변화의 신호일 수 있어 심층 분석이 권장됩니다.
-
-**리스크 수준 [CRITICAL]**: 시장 긴급 상황이 감지되었습니다. 포트폴리오 점검을 권고합니다.
-
-### 긴급 이슈
-
-- 암호화폐] 비트코인, 2주 만에 26% 급락…3년 만에 알트코인보다 더 떨어졌다 - 굿모닝베트남미디어
-- AI이 보안 위협을 재편하면서 암호화폐 도난은 2026년 100억 달러 기록을 세웠습니다.
-- Fireblocks는 자사의 보안 도구가 잠재적인 암호화폐 도난을 5억 달러 예방했다고 주장합니다.
-
-### 주요 이슈
-
-- KuCoin은 러시아 제재 혐의를 "거부"하고 EU 법적 도전을 계획합니다.
-- 코인 시황] 비트코인, 4만3000달러선으로 후퇴…美 추가 긴축·ETF 자금 이탈에 '휘청' - 뉴스핌
-- 오늘 암호화폐 업계에서 일어난 일은 다음과 같습니다
-- 외 7건
-
-### 투자자 체크포인트
-
-- **핫 키워드**: 비트코인, AI, ETF
-- **주요 출처**: Cointelegraph(15건), Decrypt(15건), The Block(15건)
-- 시장 영향 가능성이 있는 거래소 공지 2건 포함
-- 프로모션성 거래소 공지 3건 제외
-
-<picture><source srcset="{{ '/assets/images/generated/news-briefing-crypto-2026-12-18.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/news-briefing-crypto-2026-12-18.png' | relative_url }}" alt="news-briefing" loading="lazy" decoding="async"></picture>
-
+- 총 **81건** 수집
+- 주요 테마: 🟠 비트코인, 📈 가격/시장, 🏦 거래소
+- 2026-12-18 암호화폐 핵심 뉴스: 트럼프는 암호화폐로 큰돈을 벌었습니다. 이제 수십억 달러의 가족 재산이 증발하고 있습니다.. 총 81건 분석, 핵심 테마는 비트코인, 가격/시장, 거래소입니다
+- *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스
 

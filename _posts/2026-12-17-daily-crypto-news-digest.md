@@ -42,10 +42,12 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-17 - 암호화폐 뉴스 요
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 암호화폐 긴급: 보고서에 따르면 2026년 전 세계 암호화폐 절도의 83%는 북한이 주도했다 - upi - 83건 분석</strong><ul><li>🟠 <strong>비트코인</strong>: 비트코인, 달러 관련 44건</li><li>📈 <strong>가격/시장</strong>: 달러, 암호화폐 주목</li><li>🏦 <strong>거래소</strong>: 12건 수집</li><li>🟣 <strong>DeFi</strong>: 엔비디아 주목</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxPUFB3SzloTVljMzlYMDl4YVhoZVRvOGxYbDlGTHFSYTJsQUlfaVR0U0tVRkhwUWFpcVJaM2d2bnJYTkFpaDR6SjdIUk1fT1F0emh1RTJELVo3QTlBLThRazJLazFKa25CNEYzN0lRVG1mcVdHeFRMZGNwd3ZXUDFhSWJfM1E3c3FER3l5MlFtYzN1eC14empUeDk1QVdmVXMzOWxMQ2NINnJTVW1VTXByelN3eWwwSlhmMFI2MVpsa9IBxAFBVV95cUxQTnBid3kwQXRJVlVFcnMwczhjUDdFTm93eHR3N0tnV0ZfTk15eHhEdEs2ZkxJRjN2WEhiVEdJci1zWV9vUUx6b0djM0tjbXhyb1dsbXo2WUd0OV9CZzVDbEhoUHFyZF9JbERJd1ViV3VuUlFHb2tmQzNoU2hLVG92eEFlVjlHaktmbFp6aWVKdEZsMEVOdzRJUUVfMW9IM3U0aWt3dmpGbGxweGgwMmQwVUFydmpTNHZvVU52YTh2Q1N6aFN2?oc=5">보고서에 따르면 2026년 전 세계 암호화폐 절도의 83%는 북한이 주도했다 - upi</a> <span class="p0-desc">upi 보고서에 따르면 2026년 전 세계 암호화폐 절도의 83%는 북한이 주도</span></li><li><a href="https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw">미국 법무부는 마이크로소프트 결함을 악용하는 AI 기반 해커들에게 피해를 입었습니다.</a> <span class="p0-desc">법무부의 비상 통신 시스템은 이미 수십 개 국가의 정부 및 기업 서버를 손상시킨 AI 지원 사이버 공격의 증가로 피해를 입은 것으로 알려졌습니다.</span></li><li><a href="https://bitcoinmagazine.com/news/justice-department-emergency-alert-system">AI 기반 사이버 공격으로 법무부 긴급 경보 시스템 타격</a> <span class="p0-desc">비트코인 Magazine 법무부 긴급 경보 시스템, AI 기반 사이버 공격 AI 기반 도구를 사용하는 해커들은 정부 서버에 대한 일련의 공격의 일환으로 직원을 위한 법무부의 긴급.</span></li></ul></div>
 
+
 ## 전체 뉴스 요약
 
 - 총 **83건** 수집
 - 주요 테마: 🟠 비트코인, 📈 가격/시장, 🏦 거래소
+- 2026-12-17 암호화폐 핵심 뉴스: 디지털자산 연일 약세.비트코인 4만4000달러에 스트래티지도 ‘판단 착오’ 인정 - Chosunbiz. 총 83건 분석, 핵심 테마는 비트코인, 가격/시장, 거래소입니다
 - *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스
