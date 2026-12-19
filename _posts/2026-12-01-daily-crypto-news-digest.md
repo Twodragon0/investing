@@ -43,11 +43,9 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-01 - 암호화폐 뉴스 요
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZGxiX254TXhJZVhPN0Y2VW03cjJyR2x3Q0l0N3hBMHpaNks4WlFsMWF1WTlTVURyY1JXSXB0SUcwQVBSUlZZa0dhSVdGWERGSjctcWVwUnBRRTBaZmV6bm5lakVqTGFfSG5OaDZiVENlVnl1QkM5UlBYWTc4RXotNVo1V2pUM0hZUEZ2SWNsWnRZXzJEZ3J6cHREVFllV2FNdVdfRXlMQUxBMlRQemxHbHZuSXQ0Qm120gG7AUFVX3lxTFBPbXh0RDZfZzgzVl9OZFlHSXIyTk5rcFJnZjJsTFZjWnY3WHJRUV9RZk43OWJkcGI5S0pOTk1CVkVwZUFGYjRNT0swOGNkbmVOc3pQT3BwcDhZMlhqWWxJd1hJQjhIWDd6al9mRHhxT1dnVjNHbWcwQ3JJci1BNlo1c2tvd1Y0ZjRWZ2o2LTgxcGJpLTN1d1l2WDlCMUltb3VjZGpCR2YzTHhTQUs0T3FVYzVEVnozSWdkZ0E?oc=5">Abu Dhabi court gives US orders priority in $6.3B North Korea Binance hack case - VOA - Voice of America English News</a></li><li><a href="https://news.google.com/rss/articles/CBMizgJBVV95cUxQTm5CdURZR0c3VnBpZ0s0aGN3MjRMcHVkWktVVnFaRy1ySWpXcC16NG1qNjVpTTNxbGFzWVBqbUR2d1NzWU4zOVJfMFo0UTZubkpIZ2tJZHpJWHhoMklqeFNaNlZ4ajdIdndJeTdMTXdQOUtlNE5oZDJ5aDFkZk0zenVEMFZya1pIRUI1RDduNjAyWlpPZ3hDU3U2MFM3MUtCQVBRcC0tSU02dHo1OC1XZVowc3JtbjhRV0hYS3RlbTFqOXk2RmEtczdBMGFvOEgzU2hrRVo3YjRwcXVVTFkyQkt3Z1Q2aGlHMmw5OXNTTTFYWWhsdTY3VzFHU3pHWmZnYUdzQlc3QTZ1WXRTelRaeEJpV2hDTlF5alM2cmNtcXZzU0xqNTAzUTI1dUotcl9MclFicUFvcGRFMjljVDR2MkJkTFp4U0lQWVM4UzRB?oc=5">비트코인 폭락, 암호화폐 10개 기업 손실 US$360억 돌파 - IDNFinancials</a> <span class="p0-desc">비트코인 폭락, 암호화폐 10개 기업 손실 US$360억 돌파 IDNFinancials</span></li><li><a href="https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound">Cosmos Hub validators halt blockchain to patch security flaw</a></li></ul></div>
 
 
-
 ## 전체 뉴스 요약
 
 - 주요 테마: 🟠 비트코인, 🏦 거래소, 📈 가격/시장
-- 2026-12-01 암호화폐 시장 116건 분석 — 핵심 테마: 비트코인, 거래소, 가격/시장
 - *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스
