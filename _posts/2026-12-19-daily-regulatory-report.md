@@ -28,26 +28,6 @@ image_alt: "글로벌 규제 동향 리포트 - 2026-12-19 - 규제 뉴스 요�
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 글로벌 규제: 집행 관련 9건 수집</strong><ul><li>🔵 <strong>규제/정책</strong>: 집행 관련 6건</li><li>🤖 <strong>AI/기술</strong>: 1건 수집</li><li>🏦 <strong>거래소</strong>: 1건 수집</li><li>🟣 <strong>DeFi</strong>: 1건 수집</li></ul></div>
 
-## 전체 뉴스 요약
-
-총 9건의 뉴스 중 **규제/정책** 관련이 6건(67%)으로 압도적입니다. 규제 동향이 시장 참여자들의 주요 관심사입니다
-
-### 테마별 동향
-
-- **🔵 규제/정책** (6건): 집행 규제 움직임 (6건) — 시장 접근성과 유동성에 직접적 영향이 예상됩니다.
-- **🤖 AI/기술** (1건): openai, mgx 테크 동향이 시장 주도주 교체에 영향을 줄 수 있습니다.
-- **🏦 거래소** (1건): highlighting, statistics, publishes 동향이 포트폴리오 전략에 영향을 줄 수 있어 주시가 필요합니다.
-
-**리스크 수준 [ELEVATED]**: 주요 리스크 이벤트가 확인되었습니다. 시장 동향을 면밀히 주시하세요.
-
-### 주요 이슈
-
-
-### 투자자 체크포인트
-
-- **주요 지역**: 미국 6건, 유럽 2건, 아시아 1건
-
-
 ## 핵심 요약
 - **총 수집 건수**: 9건
 - **미국**: 6건

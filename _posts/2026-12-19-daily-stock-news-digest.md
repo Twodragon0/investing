@@ -33,50 +33,13 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-19 - 주식 뉴스 요약 이�
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 주식 시장 긴급: 포토] "내 주식 어쩌나"…코스피·코스닥 3퍼센트 넘게 급락 - TradingView - 196건 분석</strong><ul><li>📈 <strong>가격/시장</strong>: 코스피, 코스닥 동향 주시</li><li>📊 <strong>매크로/금리</strong>: 환율, 금리 주목</li><li>🤖 <strong>AI/기술</strong>: 반도체, 삼성전자 동향 주시</li><li>🟠 <strong>비트코인</strong>: ETF, 옵션 이슈 부각</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VVHhxMGpnTnRhVFYwSWZPVTBDWHlxM0NiaEgzc2tpbENQb1U5WHUyNXdRTEI1cEw0dzJRZFpIaXU2SVlxTXhJTHJMT1F5LTducFVQZzVRNnhueFZGVDRUU3FkRERIVlN2?oc=5">포토] "내 주식 어쩌나"…코스피·코스닥 3퍼센트 넘게 급락 - TradingView</a> <span class="p0-desc">[포토] "내 주식 어쩌나"…코스피·코스닥 3퍼센트 넘게 급락 TradingView</span></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: 포토] "내 주식 어쩌나"…코스피·코스닥 3퍼센트 넘게 급락 - TradingView 
-총 196건의 뉴스 중 P1 주요 이슈도 31건 확인됩니다.
-
-### 테마별 동향
-
-- **📈 가격/시장** (59건): 코스피, 코스닥, 랠리 가격 변동 (59건) — 거래량 대비 변동폭을 확인하고 진입 타이밍을 점검하세요.
-- **📊 매크로/금리** (33건): 환율, 금리, 달러 거시경제 지표 발표에 따른 시장 변동성 확대에 대비하세요.
-- **🤖 AI/기술** (24건): 반도체, 삼성전자, 하이닉스 테크 동향이 시장 주도주 교체에 영향을 줄 수 있습니다.
-
-**리스크 수준 [ELEVATED]**: 주요 리스크 이벤트가 확인되었습니다. 시장 동향을 면밀히 주시하세요.
-
-### 긴급 이슈
-
-- 포토] "내 주식 어쩌나"…코스피·코스닥 3퍼센트 넘게 급락 - TradingView
-
-### 주요 이슈
-
-- 반토막 난 삼성전자 주가에 또 경고…“18만원 회복에 30년 걸릴 수도” - 데일리25
-- ‘18만 전자·120만 닉스’ 다시 보려면 30년? 반도체 전문가의 경고 - 주간조선
-- 삼성전자·SK하이닉스 2조5000억 팔고 반도체 ETF 담은 외국인…왜? - 용인신문
-- 외 28건
-
-### 투자자 체크포인트
-
-- 한국 기사 76건, 글로벌 기사 120건 수집
-- 한국 지수: KOSPI 5,150.48(+0.15%), KOSDAQ 746.92(+0.80%), USD/KRW 1,341.43(+0.11%)
-
-
-<div class="theme-distribution">
-<div class="theme-row"><span class="theme-label">📈 가격/시장</span><div class="bar-track"><div class="bar-fill-orange bar-fill" style="width:100%"></div></div><span class="theme-count">59건</span></div>
-<div class="theme-row"><span class="theme-label">📊 매크로/금리</span><div class="bar-track"><div class="bar-fill-blue bar-fill" style="width:56%"></div></div><span class="theme-count">33건</span></div>
-<div class="theme-row"><span class="theme-label">🤖 AI/기술</span><div class="bar-track"><div class="bar-fill-purple bar-fill" style="width:41%"></div></div><span class="theme-count">24건</span></div>
-<div class="theme-row"><span class="theme-label">🟠 비트코인</span><div class="bar-track"><div class="bar-fill-green bar-fill" style="width:12%"></div></div><span class="theme-count">7건</span></div>
-<div class="theme-row"><span class="theme-label">🏦 거래소</span><div class="bar-track"><div class="bar-fill-red bar-fill" style="width:8%"></div></div><span class="theme-count">5건</span></div>
-</div>
-
-*기사는 여러 테마에 중복 집계될 수 있음*
-
-<picture><source srcset="{{ '/assets/images/generated/market-snapshot-2026-12-19.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/market-snapshot-2026-12-19.png' | relative_url }}" alt="market-snapshot" loading="lazy" decoding="async"></picture>
-
-
----
+- KOSPI 5,150.48 (+0.15%): 소폭 상승하며 안정적 흐름을 보이고 있습니다. 거래량 동반 여부가 추세 지속의 열쇠입니다.
+- KOSDAQ 746.92 (+0.80%).
+- 2026-12-19 주식 시장에서 196건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,150.48(+0.15%), KOSDAQ 746.92(+0.80%), USD/KRW 1,341.43(+0.11%).
+- *10년 만기 국채가 5% CNBC 아래에 있기 때문에 국채 수익률은 거의 변하지 않습니다.*
 
 ## 테마별 주요 뉴스
 
