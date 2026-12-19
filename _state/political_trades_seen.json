@@ -1,58 +1,5 @@
 {
   "seen": {
-    "9cf78960dea8fa711a66bff3": "2026-11-19T03:47:34",
-    "a078ee34d141ac672a1a722f": "2026-11-19T03:47:34",
-    "f08e46e2fb526505b94d792e": "2026-11-19T03:47:34",
-    "0959e6d2d8aab4498595d5b1": "2026-11-19T03:47:34",
-    "20875d50e1770914f9040aa9": "2026-11-19T03:47:34",
-    "57a0a7fbdc8cbea4db24a5f1": "2026-11-19T03:47:34",
-    "8b71a38dc180850e1ba0897e": "2026-11-19T03:47:34",
-    "d5ece0428dd2df5ef5f6bcae": "2026-11-19T03:47:34",
-    "469c59c1021475bdd1a8ec28": "2026-11-19T03:47:34",
-    "d75e2dcf5c71a155a51bbab3": "2026-11-19T03:47:34",
-    "16648fb961ae73568961a451": "2026-11-19T03:47:34",
-    "86ba668d8267652e09a1e61c": "2026-11-19T03:47:34",
-    "e058fc09a7428822b2aa2506": "2026-11-19T03:47:34",
-    "3ff625c3d42fa423e40da830": "2026-11-19T03:47:34",
-    "671a1a813f83bdf5f6f6c590": "2026-11-19T03:47:34",
-    "680c38885af0d0337966c92a": "2026-11-19T03:47:34",
-    "10fb6b7f469760c43dacb7f4": "2026-11-19T03:47:34",
-    "3195061e7d0b098a789a6e3b": "2026-11-19T03:47:34",
-    "b410b83f17807565b7d2c7b6": "2026-11-19T03:47:34",
-    "81a0539c5686bdc922969f11": "2026-11-19T03:47:34",
-    "db35897e51e219def5a86b40": "2026-11-19T03:47:34",
-    "45fa687f968c738ea9f07d91": "2026-11-19T03:47:34",
-    "b7631623d79c473b70272b8a": "2026-11-19T03:47:34",
-    "1ef5936977b5a17a8f2a239a": "2026-11-19T03:47:34",
-    "e655c3992bd465ce2b9b5ac8": "2026-11-19T03:47:34",
-    "4b17f3f1786cf2a9ee712166": "2026-11-19T03:47:34",
-    "d01bf00aafcd53a10c97bba6": "2026-11-19T03:47:34",
-    "925002aa9ce08d0af40fc645": "2026-11-19T03:47:34",
-    "cea1a95d059654b2133987fe": "2026-11-19T03:47:34",
-    "0ef0c53e295f506f520aa6a6": "2026-11-19T03:47:34",
-    "76c69782e02d0f52dcb167e5": "2026-11-19T03:47:34",
-    "9614eac495e16c4cca577748": "2026-11-19T03:47:34",
-    "14bad03fccfec2e91be14dbf": "2026-11-19T03:47:34",
-    "f96995bf0d1f20ae2bd86cae": "2026-11-19T03:47:34",
-    "33c7c1955a2c8c9edeaecd32": "2026-11-19T03:47:34",
-    "873a65d84321edc1bbfce790": "2026-11-19T03:47:34",
-    "6efcd8b70d09697980d3b094": "2026-11-19T03:47:34",
-    "74f78dc953079e196b01fc10": "2026-11-19T03:47:34",
-    "829fe43f5e441d4bbd55cd4a": "2026-11-19T03:47:34",
-    "44cacd9f04f78464dbb94b1b": "2026-11-19T03:47:34",
-    "399bd38f56ab0cd320dab802": "2026-11-19T03:47:34",
-    "9f22a868db4077cd6af63fa6": "2026-11-19T03:47:34",
-    "cc24a78bf32fa07be2d2c284": "2026-11-19T03:47:34",
-    "94e23bdbbd44f19dcaa9e7c8": "2026-11-19T03:47:34",
-    "16fa6a508f611aa54b06231c": "2026-11-19T03:47:34",
-    "819f3ed877a616ace30f6d0c": "2026-11-19T03:47:34",
-    "3859febfaa80ea3293d21d3e": "2026-11-19T03:47:34",
-    "0ee65278299b1a8f33aea88b": "2026-11-19T03:47:34",
-    "d461e7d100c81edba4a77450": "2026-11-19T03:47:34",
-    "9d7c4b60ac57509881bcbae3": "2026-11-19T03:47:34",
-    "623ce100d97ed36114cd567f": "2026-11-19T03:47:34",
-    "777d47583273f433c66e079f": "2026-11-19T03:47:34",
-    "7aa4952fd0b44e76e1ee5ee7": "2026-11-19T03:47:34",
     "2f749f2e3f00da9dc40be1b7": "2026-11-19T18:30:22",
     "d371d18accd7e52d6ab65415": "2026-11-19T18:30:22",
     "bf23d06a4cf5c39d45c13723": "2026-11-19T18:30:22",
@@ -1192,7 +1139,42 @@
     "469893abf80bc4036d98e959": "2026-12-18T15:56:05",
     "e7f3b2f11cae23f0308755d7": "2026-12-18T15:56:05",
     "25ffb44d0237cee1151693fa": "2026-12-18T15:56:05",
-    "6a7f03f3c2cd8a1fe65d2b9d": "2026-12-18T15:56:05"
+    "6a7f03f3c2cd8a1fe65d2b9d": "2026-12-18T15:56:05",
+    "d27f9472d872a6193e98c8bc": "2026-12-19T15:09:01",
+    "85e9aa74a5fdc64a5dd9e15e": "2026-12-19T15:09:01",
+    "7127b372b5398984e80812b3": "2026-12-19T15:09:01",
+    "2158007fd01d425ff6a2861d": "2026-12-19T15:09:01",
+    "a4d653d1875b5b740de0146d": "2026-12-19T15:09:01",
+    "a8113014003637630cc518ca": "2026-12-19T15:09:01",
+    "0d3747583d061eb09132e628": "2026-12-19T15:09:01",
+    "2da3b449ac9df5d8b6c84844": "2026-12-19T15:09:01",
+    "777b678e02e1232459a8b6f0": "2026-12-19T15:09:01",
+    "a9bd9019dfefeeb50716f3f1": "2026-12-19T15:09:01",
+    "d6bee650bf2b000c3f8d1f7d": "2026-12-19T15:09:01",
+    "dabd01f8070fb6d3a3def7df": "2026-12-19T15:09:01",
+    "4879148c1dfb2bfaa2ad7d9b": "2026-12-19T15:09:01",
+    "67140ee74e14c4298393fbb1": "2026-12-19T15:09:01",
+    "b97631936095e0fd4dd64774": "2026-12-19T15:09:01",
+    "3faa39caa5ae5cd70fa3e21c": "2026-12-19T15:09:01",
+    "6006c8073358e55d8cda65a6": "2026-12-19T15:09:01",
+    "69d999aeabed2fa997d39531": "2026-12-19T15:09:01",
+    "af98a82b7a5bcc0f77bdfe11": "2026-12-19T15:09:01",
+    "1d5572e0d09a36bc7adbc04d": "2026-12-19T15:09:01",
+    "4d87a63b8b742941906c11bb": "2026-12-19T15:09:01",
+    "26c7c10d9af902f2542357a0": "2026-12-19T15:09:01",
+    "386eef5dca01bb2c4c92b387": "2026-12-19T15:09:01",
+    "704a636d6305c843a8bc08a2": "2026-12-19T15:09:01",
+    "817cb7b4db78c0e2aeec5a06": "2026-12-19T15:09:01",
+    "4fca26ffb41184e471ad67e2": "2026-12-19T15:09:01",
+    "b290f90e66bc4f54323de8ea": "2026-12-19T15:09:01",
+    "dd110ed05d61e572839679db": "2026-12-19T15:09:01",
+    "c41e4bd07518a918c585c138": "2026-12-19T15:09:01",
+    "657362cdbb6102103fe5615b": "2026-12-19T15:09:01",
+    "eb008379f783425cc4be3294": "2026-12-19T15:09:01",
+    "e9539548a69074705176d14c": "2026-12-19T15:09:01",
+    "39600f42ef9617bdf1d91e78": "2026-12-19T15:09:01",
+    "f52cd45a2095136b7308cd72": "2026-12-19T15:09:01",
+    "602c9cfd521d6a3b65bfff7b": "2026-12-19T15:09:01"
   },
   "titles": [
     [
@@ -21194,6 +21176,146 @@
     [
       "정치인 거래정책 리포트 20261219",
       "2026-12-19"
+    ],
+    [
+      "congresswoman shares first stock trade in 7 years heres the magnificent seven stock she now owns",
+      "2026-12-20"
+    ],
+    [
+      "nancy pelosis happy retirement news databricks stake up over 549x in new funding round",
+      "2026-12-20"
+    ],
+    [
+      "젠슨황 조사 벼르는 미국 의원들 엔비디아 주식 대거 보유",
+      "2026-12-20"
+    ],
+    [
+      "eu director mark pelizza plans to sell 26200 encore shares quantisnow",
+      "2026-12-20"
+    ],
+    [
+      "dave busters entertainment play cfo grandle received 115385 shares quantisnow",
+      "2026-12-20"
+    ],
+    [
+      "trump media technology group corp insider trading activity stocktitan",
+      "2026-12-20"
+    ],
+    [
+      "merck mrk amendment new insider david r maraldo claimed ownership of 19031 shares sec form 3 quantisnow",
+      "2026-12-20"
+    ],
+    [
+      "ebay inc insider trading activity stocktitan",
+      "2026-12-20"
+    ],
+    [
+      "taskus task amendment new insider trent pollard thrash claimed ownership of 5096 shares sec form 3 quantisnow",
+      "2026-12-20"
+    ],
+    [
+      "roboai director jin he receives restricted shares stocktitan",
+      "2026-12-20"
+    ],
+    [
+      "caseys general stores casy general counsel lindsey sold 659 shares for 497k at an average 75353 quantisnow",
+      "2026-12-20"
+    ],
+    [
+      "netskope inc insider trading activity stocktitan",
+      "2026-12-20"
+    ],
+    [
+      "powerus pusa cfo jordan received 250000 stock option option to buy quantisnow",
+      "2026-12-20"
+    ],
+    [
+      "pubmatic president of engineering kumar converts and sells stocktitan",
+      "2026-12-20"
+    ],
+    [
+      "roboai aiio amendment new insider wong adrian chun ting quantisnow",
+      "2026-12-20"
+    ],
+    [
+      "roboai director wang receives 345 class b shares stocktitan",
+      "2026-12-20"
+    ],
+    [
+      "brkb 10 owner berkshire hathaway bought 308m of shares form 4 quantisnow",
+      "2026-12-20"
+    ],
+    [
+      "asp isotopes director ryan sells 18274 shares stocktitan",
+      "2026-12-20"
+    ],
+    [
+      "gnw amendment genworth financial inc filed sec form 8k leadership update quantisnow",
+      "2026-12-20"
+    ],
+    [
+      "trump scores deal with 5thlargest us trade partner to stop sharp price spikes in 2027",
+      "2026-12-20"
+    ],
+    [
+      "judge orders trump tariff refunds in class action opposed by us",
+      "2026-12-20"
+    ],
+    [
+      "opinion we already have a trade deal trump ignores why negotiate another the globe and mail",
+      "2026-12-20"
+    ],
+    [
+      "trump could delay 50 tariffs on canadian vehicles us ambassador says",
+      "2026-12-20"
+    ],
+    [
+      "opinion trumps very bad day offers glimmer of hope for canada on trade winnipeg free press",
+      "2026-12-20"
+    ],
+    [
+      "us agrees to extend trump tariff refunds for smaller importers",
+      "2026-12-20"
+    ],
+    [
+      "us trade court orders wider tariff refunds including duties on indian goods indica news",
+      "2026-12-20"
+    ],
+    [
+      "금리만 결정하는 줄 알았는데요한은 사상 초유 파업 돌입하면 무슨 일이 일어날까 deep spot",
+      "2026-12-20"
+    ],
+    [
+      "이 대통령 한은에 정책 독립성 지방이전 예외근거 아냐 ohmynews",
+      "2026-12-20"
+    ],
+    [
+      "ecb raises key interest rates by 25 basis points as energy shock persists insight eu monitoring",
+      "2026-12-20"
+    ],
+    [
+      "ecb policymakers put further rate hike on the table",
+      "2026-12-20"
+    ],
+    [
+      "interest rate hikes cuts or a pause what to expect from the fed in 2027 morningstar",
+      "2026-12-20"
+    ],
+    [
+      "the fed just defied president trump with its 2nd rate hike of 2026 history says this is what comes next for stocks the motley fool",
+      "2026-12-20"
+    ],
+    [
+      "trump handpicked kevin warsh to run the fed 2 interest rate hikes later hes already having second thoughts 247 wall st",
+      "2026-12-20"
+    ],
+    [
+      "fed rate hikes can make debt more expensive heres how to save usa today",
+      "2026-12-20"
+    ],
+    [
+      "정치인 거래정책 리포트 20261220",
+      "2026-12-20"
     ]
   ],
   "seen_urls": {}
