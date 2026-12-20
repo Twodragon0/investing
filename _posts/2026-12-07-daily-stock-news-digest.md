@@ -35,10 +35,12 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-07 - 주식 뉴스 요약 이�
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE9rU0RRbi1OdV9LRElwUW5oMk9JRGZHb1QwbEpwWnRnemFOU3RJTThWZ3lsWXBjMW9kMlJMekdNSndjZXpYcWpXQU9xR1MyaDVyaGV1aV8xeGRLcEZhM01jdU5QejlXMlpGYWw4YkxB?oc=5">코스피·코스닥 매도 사이드카 동시 발동 - 이슈밸리</a> <span class="p0-desc">코스피·코스닥 매도 사이드카 동시 발동 이슈밸리</span></li><li><a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TaU04Q1UyRVpCdkZGcmVTNlF2RmM0T0VnYkhiUE1icmlpTXc1ejZTNzk5TUlzVm5KSm4zWXV6STZWTVpzTVZPNTJIZEl5dk5HSHdj?oc=5">미국 연준 12월 금리 결정 임박…한국 경제 영향 주목 - 패트론타임스</a> <span class="p0-desc">미국 연준 12월 금리 결정 임박…한국 경제 영향 주목 패트론타임스</span></li></ul></div>
 
 
+
 ## 전체 뉴스 요약
 
 - KOSPI 5,241.55 (-4.56%): 뚜렷한 하락세로 리스크 관리가 필요한 구간입니다. 프로그램 매도 및 외국인 이탈 규모를 확인하세요.
 - KOSDAQ 711.39 (-5.52%).
+- 2026-12-07 주식 시장에서 118건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,241.55(-4.56%), KOSDAQ 711.39(-5.52%), USD/KRW 1,316.59(-0.02%).
 - *나스닥 및 NYSE Arca는 연중무휴 일요일 오후 9시에 거래를 시작합니다.*
 
 ## 테마별 주요 뉴스

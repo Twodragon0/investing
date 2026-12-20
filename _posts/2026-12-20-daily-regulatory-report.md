@@ -28,27 +28,6 @@ image_alt: "글로벌 규제 동향 리포트 - 2026-12-20 - 규제 뉴스 요�
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 글로벌 규제: 규제/정책 관련 4건 수집</strong><ul><li>🔵 <strong>규제/정책</strong>: 3건 수집</li><li>🏦 <strong>거래소</strong>: 증권 동향 주시</li><li>🟣 <strong>DeFi</strong>: 1건 수집</li></ul></div>
 
-## 전체 뉴스 요약
-
-총 4건의 뉴스 중 **규제/정책** 관련이 3건(75%)으로 압도적입니다. 규제 동향이 시장 참여자들의 주요 관심사입니다
-
-### 테마별 동향
-
-- **🔵 규제/정책** (3건): highlighting, affirmation, requirement 정책 변화가 감지되어, 관련 자산 규제 리스크를 재점검하세요.
-- **🏦 거래소** (2건): 증권 관련 보도가 이어지고 있어 관련 포지션 점검이 필요합니다.
-- **🟣 DeFi** (1건): 특정 탈중앙 금융 이슈가 부각되며 유동성 풀 리밸런싱 여부에 주목하세요.
-
-**리스크 수준 [ELEVATED]**: 주요 리스크 이벤트가 확인되었습니다. 시장 동향을 면밀히 주시하세요.
-
-### 주요 이슈
-
-- SEC은 업데이트된 시장 통계를 발표하여 IPO 및 후속 제공에서 발생한 수익 증가를 강조합니다.
-
-### 투자자 체크포인트
-
-- **주요 지역**: 미국 4건
-
-
 ## 핵심 요약
 - **총 수집 건수**: 4건
 - **미국**: 4건

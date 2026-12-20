@@ -34,10 +34,12 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-19 - 주식 뉴스 요약 이�
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 주식 시장 긴급: 포토] "내 주식 어쩌나"…코스피·코스닥 3퍼센트 넘게 급락 - TradingView - 196건 분석</strong><ul><li>📈 <strong>가격/시장</strong>: 코스피, 코스닥 동향 주시</li><li>📊 <strong>매크로/금리</strong>: 환율, 금리 주목</li><li>🤖 <strong>AI/기술</strong>: 반도체, 삼성전자 동향 주시</li><li>🟠 <strong>비트코인</strong>: ETF, 옵션 이슈 부각</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VVHhxMGpnTnRhVFYwSWZPVTBDWHlxM0NiaEgzc2tpbENQb1U5WHUyNXdRTEI1cEw0dzJRZFpIaXU2SVlxTXhJTHJMT1F5LTducFVQZzVRNnhueFZGVDRUU3FkRERIVlN2?oc=5">포토] "내 주식 어쩌나"…코스피·코스닥 3퍼센트 넘게 급락 - TradingView</a> <span class="p0-desc">[포토] "내 주식 어쩌나"…코스피·코스닥 3퍼센트 넘게 급락 TradingView</span></li></ul></div>
 
+
 ## 전체 뉴스 요약
 
 - KOSPI 5,150.48 (+0.15%): 소폭 상승하며 안정적 흐름을 보이고 있습니다. 거래량 동반 여부가 추세 지속의 열쇠입니다.
 - KOSDAQ 746.92 (+0.80%).
+- 2026-12-19 주식 시장에서 196건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,150.48(+0.15%), KOSDAQ 746.92(+0.80%), USD/KRW 1,341.43(+0.11%).
 - *10년 만기 국채가 5% CNBC 아래에 있기 때문에 국채 수익률은 거의 변하지 않습니다.*
 
 ## 테마별 주요 뉴스
