@@ -43,10 +43,12 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-11-30 - 암호화폐 뉴스 요
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMi3gFBVV95cUxQN0RyRVpjdkc0X1ZiSXVnMmRKUHpLNXZOQUFISG4wOVBtRFRONFFLempDMkJSZjBxMmx5dG8yWkJMMS10QVlDVmpEVVlWSlRTdTVqR0tLUU5xOTBBcTE5YmxYdDVKUWVVeDIydmJlYktSSW0yRXhfWmVNeVhaLXBpTEN6SlFtSzExenFNcnNTNzRvcjdjRlFDME14R0FHSE04bmhFaDZkYlJkNm9RSDNnODA5d1hGZGJ6WWJSTjdKNkJkVG9JLTJ2ajZHRFZhVFZhQ3lsQlMxbXNPaHF3N1E?oc=5">'FTX 순간'—Donald 트럼프의 암호화 제국은 'Death Spiral'의 공포가 촉발되면서 갑자기 무너지고 있습니다. 비트코인 가격 폭락 패닉</a> <span class="p0-desc">'FTX 순간'—Donald 트럼프의 암호화 제국은 '죽음의 나선'에 대한 두려움이 촉발되면서 갑자기 무너지고 있습니다. 비트코인 가격 폭락 패닉 Forbes</span></li><li><a href="https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound">Pots Money IBS 익스플로잇으로 BNB 체인에서 USDT에 571만 달러 손실</a> <span class="p0-desc">PeckShieldAlert는 IBS가 100% 하락한 동안 도난당한 자금이 식별된 지갑에 남아 있다고 말했습니다.</span></li><li><a href="https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it">Bybit의 14억 달러 규모의 해킹 사후 분석이 준비되었습니다. 당신은 그것을 볼 수 없습니다.</a> <span class="p0-desc">Bybit의 공개 계정은 여전히 ​​2025년 예비 포렌식 보고서에 기초하고 있습니다. Rockman Zhang 최고 기술 책임자는 더 자세한 내용이 WHO 공격 바이낸스과 같은.</span></li></ul></div>
 
 
+
 ## 전체 뉴스 요약
 
 - 총 **59건** 수집
 - 주요 테마: 🏦 거래소, 🟠 비트코인, 📈 가격/시장
+- 2026-11-30 암호화폐 핵심 뉴스: 조지아 여성, 가짜 암호화폐 투자 앱에 빠져 151,000달러 돌려받다 - WSB-TV. 총 59건 분석, 핵심 테마는 거래소, 비트코인, 가격/시장입니다
 - *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스

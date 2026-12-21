@@ -41,41 +41,13 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-21 - 암호화폐 뉴스 요
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 암호화폐 긴급: "비트코인 3개 중 1개 해킹 위험권"…'디지털 金' 신화 뒤흔드는 AI - 76건 분석</strong><ul><li>🟠 <strong>비트코인</strong>: 비트코인, BTC 주목</li><li>🏦 <strong>거래소</strong>: 23건 수집</li><li>📈 <strong>가격/시장</strong>: 강세, ETF 동향 주시</li><li>🔷 <strong>이더리움</strong>: 이더리움 동향 주시</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE52Nm01WEVuYm9OcW5ITUdIenNnLWFsTjJHRGs5MmVYV1RRYVpVWW0wdGh1QktJakVPXzE2YkJpQnZjRmJqb3NOSXJkc29ETjNDTEliRldvd0lwQQ?oc=5">"비트코인 3개 중 1개 해킹 위험권"…'디지털 金' 신화 뒤흔드는 AI</a> <span class="p0-desc">"비트코인 3개 중 1개 해킹 위험권"…'디지털 金' 신화 뒤흔드는 AI 한국경제</span></li><li><a href="https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound">Bittensor는 긴급 '킬 스위치'를 사용하여 양자 저항 서명으로 업그레이드합니다.</a> <span class="p0-desc">분산형 AI 네트워크는 TAO 보유자가 지갑을 마이그레이션하지 않고도 양자 위협으로부터 핵심 인프라를 보호했다고 말합니다.</span></li><li><a href="https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215">Gala Games 해커는 연구원이 최근 Fusionist 공격에 연결하는 익스플로잇으로 450만 달러를 벌었습니다.</a> <span class="p0-desc">Gala는 이더리움 브리지를 일시 중지하여 공격을 중지하려고 시도한 것으로 보이지만 공격자는 이를 다시 켜고 배수할 수 있습니다.</span></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: "비트코인 3개 중 1개 해킹 위험권"…'디지털 金' 신화 뒤흔드는 AI 
-외 P0 긴급 이슈 2건이 추가 감지되었습니다. 총 76건의 뉴스 중 P1 주요 이슈도 5건 확인됩니다.
-
-### 테마별 동향
-
-- **🟠 비트코인** (26건): 비트코인, BTC, ETF 가격 흐름과 온체인 지표 변화를 함께 확인하세요.
-- **🏦 거래소** (23건): binance, support, bstocks 관련 지표와 수급 흐름을 함께 확인하세요.
-- **📈 가격/시장** (17건): 강세, ETF, 달러 시장 흐름이 활발하며, 주요 가격대에서의 매물 분포를 살펴보세요.
-
-**리스크 수준 [CRITICAL]**: 시장 긴급 상황이 감지되었습니다. 포트폴리오 점검을 권고합니다.
-
-### 긴급 이슈
-
-- "비트코인 3개 중 1개 해킹 위험권"…'디지털 金' 신화 뒤흔드는 AI
-- Bittensor는 긴급 '킬 스위치'를 사용하여 양자 저항 서명으로 업그레이드합니다.
-- Gala Games 해커는 연구원이 최근 Fusionist 공격에 연결하는 익스플로잇으로 450만 달러를 벌었습니다.
-
-### 주요 이슈
-
-- 비트코인 4만6,000달러 상회…ETF 자금 유출·2027년 약세 전망 부담 - Investing.com 한국어
-- 시세] 비트코인(BTC) 4만 6,447달러로 밀려났다…ETF 자금이 가를 반등 - 코인리더스
-- 비트코인·이더리움 나란히 반등했는데, ETF 자금은 왜 엇갈렸나 - 네이버 프리미엄콘텐츠
-- 외 2건
-
-### 투자자 체크포인트
-
-- **핫 키워드**: 비트코인, AI, ETF
-- **주요 출처**: Binance(35건), Google News KR(12건), Cointelegraph(11건)
-- 시장 영향 가능성이 있는 거래소 공지 8건 포함
-- 프로모션성 거래소 공지 6건 제외
-
-<picture><source srcset="{{ '/assets/images/generated/news-briefing-crypto-2026-12-21.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/news-briefing-crypto-2026-12-21.png' | relative_url }}" alt="news-briefing" loading="lazy" decoding="async"></picture>
-
+- 총 **76건** 수집
+- 주요 테마: 🟠 비트코인, 🏦 거래소, 📈 가격/시장
+- 2026-12-21 암호화폐 핵심 뉴스: 비트코인은 고통스러운 2026년 이후 내년에도 차분한 상태를 유지할 가능성이 높습니다.. 총 76건 분석, 핵심 테마는 비트코인, 거래소, 가격/시장입니다
+- *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스
 
