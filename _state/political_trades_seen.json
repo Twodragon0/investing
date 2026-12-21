@@ -1,59 +1,5 @@
 {
   "seen": {
-    "2bf701189ad964281091b2e9": "2026-11-21T16:55:55",
-    "75cb4b8241d50e0d3ca602ab": "2026-11-21T16:55:55",
-    "b68af140a30411c47d3d3dd0": "2026-11-21T16:55:55",
-    "c61980359e6026d2187ceb2f": "2026-11-21T16:55:55",
-    "6db154d8ce29d2d951344c8a": "2026-11-21T16:55:55",
-    "a1a0c09fce4e0f283cc18740": "2026-11-21T16:55:55",
-    "9f0aefb0c3ef8a6832701120": "2026-11-21T16:55:55",
-    "9d6960b542bea3a907b30ee8": "2026-11-21T16:55:55",
-    "21bdb674a22329c38ddeb664": "2026-11-21T16:55:55",
-    "7dce92b82def659bf9cbe059": "2026-11-21T16:55:55",
-    "31a0abeb58a3cd3f9a6bcc74": "2026-11-21T16:55:55",
-    "54a820128d47d20a89fdc93d": "2026-11-21T16:55:55",
-    "0ee08a40ec2f26ae3526e38d": "2026-11-21T16:55:55",
-    "d38a30e21c370171d3249ff5": "2026-11-21T16:55:55",
-    "9a6bfbefdeeaeab4ceacf45e": "2026-11-21T16:55:55",
-    "4f374551622dfb9b7a77f331": "2026-11-21T16:55:55",
-    "dcd76cae1ed9661d0b0881bd": "2026-11-21T16:55:55",
-    "e9130a9216d38787362646a4": "2026-11-21T16:55:55",
-    "5ece7f102f242ae89c92c1aa": "2026-11-21T16:55:55",
-    "d479f2a3635d1ea0b0238f1c": "2026-11-21T16:55:55",
-    "57cc0935a95ca312d2a9a515": "2026-11-21T16:55:55",
-    "4cb516ab0d3cf0774d3b33cc": "2026-11-21T16:55:55",
-    "bf8995d397524cd4b1d8ef3e": "2026-11-21T16:55:55",
-    "0e399a15bd6820626bd54c67": "2026-11-21T16:55:55",
-    "114816bad08d83feaf3061bd": "2026-11-21T16:55:55",
-    "2c68d901bdfd0e52e9cbc263": "2026-11-21T16:55:55",
-    "64d637f6548fef3f045f9587": "2026-11-21T16:55:55",
-    "fb7cdc10791a01a158771cef": "2026-11-21T16:55:55",
-    "69bd19be0e4e8427660deb84": "2026-11-21T16:55:55",
-    "a0404eeeb23be6a91f08f671": "2026-11-21T16:55:55",
-    "6f5f7d6cf2175fdf986a85d1": "2026-11-21T16:55:55",
-    "daf952ffc697409077cbdff5": "2026-11-21T16:55:55",
-    "055e5244756e1cd0f5d67fca": "2026-11-21T16:55:55",
-    "952731868146a04b4f13b94c": "2026-11-21T16:55:55",
-    "1862c2cdeb2d13aa1e2ef348": "2026-11-21T16:55:55",
-    "91d6ec59321ec98310f04208": "2026-11-21T16:55:55",
-    "998d086f81c739310f4a415f": "2026-11-21T16:55:55",
-    "2ca9d3ddce36403e3f311f61": "2026-11-21T16:55:55",
-    "dcf508a6b449c468290c2240": "2026-11-21T16:55:55",
-    "d5a3e7c03b1b23ace3bd980d": "2026-11-21T16:55:55",
-    "0e0e7c6cae9528211f74c2be": "2026-11-21T16:55:55",
-    "6cf6e0d01709344709768cb9": "2026-11-21T16:55:55",
-    "29aecd6da64feaba32bd7e35": "2026-11-21T16:55:55",
-    "11171e04256545e9871831de": "2026-11-21T16:55:55",
-    "47aa691b576c86174d5e8362": "2026-11-21T16:55:55",
-    "1a849d52979cc39e360c05fd": "2026-11-21T16:55:55",
-    "4611647c17f7b2d00999857c": "2026-11-21T16:55:55",
-    "b05b6bd54518123f47f3dfcf": "2026-11-21T16:55:55",
-    "7e71ec22eba5df34ecb2c810": "2026-11-21T16:55:55",
-    "019f72cff1fccbb8c6dcf112": "2026-11-21T16:55:55",
-    "841af7d2d73cf82885308d95": "2026-11-21T16:55:55",
-    "05d7e7548ad4ff96d0236059": "2026-11-21T16:55:55",
-    "d0846d0bae52529bcba4dffa": "2026-11-21T16:55:55",
-    "5be181c2c44e56b2aab10c7e": "2026-11-21T16:55:55",
     "cc4d4b29d901c7a16a232b5b": "2026-11-22T17:18:08",
     "2c7c45d161734d7931e36d89": "2026-11-22T17:18:08",
     "49ef17d24875140b57606c54": "2026-11-22T17:18:08",
@@ -1127,7 +1073,35 @@
     "0a8f66b4c7ff55ed016336b8": "2026-12-20T15:24:15",
     "3ed397ce843300353058e4b4": "2026-12-20T15:24:15",
     "79e616a1018ce9c4a438cf12": "2026-12-20T15:24:15",
-    "44a92d6cfd61e70dc1e823a1": "2026-12-20T15:24:15"
+    "44a92d6cfd61e70dc1e823a1": "2026-12-20T15:24:15",
+    "121dce5f3d5c82b3c7a52679": "2026-12-21T19:20:10",
+    "caf3e903f34158782c4dc033": "2026-12-21T19:20:10",
+    "f17bdc07f4c5677472e96ae4": "2026-12-21T19:20:10",
+    "0fa014fa4c8046e769cfe06e": "2026-12-21T19:20:10",
+    "5000ff42d12eea8afeae2e8c": "2026-12-21T19:20:10",
+    "446cab793c2cecfdacc0ad9a": "2026-12-21T19:20:10",
+    "84a15c396ca15db9775ba532": "2026-12-21T19:20:10",
+    "b28663f28d706f62fd4b17cf": "2026-12-21T19:20:10",
+    "017925a11c683cc59de110d1": "2026-12-21T19:20:10",
+    "2546c0e899735607948f6192": "2026-12-21T19:20:10",
+    "dbf2c6cd98805ff1698394e3": "2026-12-21T19:20:10",
+    "9cd8695ea163c91bd01cb3d8": "2026-12-21T19:20:10",
+    "e90769289699c1bcc0b8afee": "2026-12-21T19:20:10",
+    "e85da027258bb04497ba1f98": "2026-12-21T19:20:10",
+    "339cbde6946ce2e42aa329a4": "2026-12-21T19:20:10",
+    "a86c7e94dde9946676a19b1b": "2026-12-21T19:20:10",
+    "04eb54a9b1cda3a78a9a9da7": "2026-12-21T19:20:10",
+    "3245438ad7b6bcccce5a2ba4": "2026-12-21T19:20:10",
+    "5597e37b429cb81000707ff3": "2026-12-21T19:20:10",
+    "fdb7bae3f12dec1fc0d08dc8": "2026-12-21T19:20:10",
+    "639ac07ea843be7deadc28e5": "2026-12-21T19:20:10",
+    "5a6ada03c885064390f018a6": "2026-12-21T19:20:10",
+    "0f327d966f61d20bd0122b0e": "2026-12-21T19:20:10",
+    "937071d799a02301e22d5b2f": "2026-12-21T19:20:10",
+    "111b810a24b8d2b9046df1a4": "2026-12-21T19:20:10",
+    "8b9302615af87ff105227eeb": "2026-12-21T19:20:10",
+    "2d1a4ee36426ece1312256fa": "2026-12-21T19:20:10",
+    "3dda98ff370f541c87297749": "2026-12-21T19:20:10"
   },
   "titles": [
     [
@@ -21129,6 +21103,118 @@
     [
       "정치인 거래정책 리포트 20261221",
       "2026-12-21"
+    ],
+    [
+      "미국 상원은 상원의원이 직원과 연애 관계를 맺는 것을 금지하는 규칙을 발표했습니다 vietnamvn",
+      "2026-12-22"
+    ],
+    [
+      "ssc 테크놀로지스 노먼드 불랑제 이사 자사주 1만 주 매각 데이터투자",
+      "2026-12-22"
+    ],
+    [
+      "엑스에너지 제프리 클레이 셀 ceo 자사주 35만 주 매도 데이터투자",
+      "2026-12-22"
+    ],
+    [
+      "bksy sec form 144 filed by blacksky technology inc quantisnow",
+      "2026-12-22"
+    ],
+    [
+      "nb bancorp nbbk executive evangelista bought 1000 shares for 199k at 1989 quantisnow",
+      "2026-12-22"
+    ],
+    [
+      "nordson evp chro siddiqui granted stock units and options stocktitan",
+      "2026-12-22"
+    ],
+    [
+      "enact holdings still gains 210 units via dividend reinvestment stocktitan",
+      "2026-12-22"
+    ],
+    [
+      "rpid sec form 1512g filed by rapid micro biosystems inc quantisnow",
+      "2026-12-22"
+    ],
+    [
+      "sbsw sec form 6k filed by dba sibanyestillwater limited quantisnow",
+      "2026-12-22"
+    ],
+    [
+      "greenlight capital re director isaacs ira sells 5000 shares stocktitan",
+      "2026-12-22"
+    ],
+    [
+      "uranium energy uec director abraham bought 19000 shares for 100k at 527 quantisnow",
+      "2026-12-22"
+    ],
+    [
+      "progressive chief human resources officer clawson sells shares stocktitan",
+      "2026-12-22"
+    ],
+    [
+      "snn smith nephew admits 50 new ordinary shares to trading in london quantisnow",
+      "2026-12-22"
+    ],
+    [
+      "dell technologies coo clarke gifts 25500 shares stocktitan",
+      "2026-12-22"
+    ],
+    [
+      "bksy sec form 144 filed by blacksky technology inc quantisnow",
+      "2026-12-22"
+    ],
+    [
+      "enact holdings gould acquires units via dividend reinvestment stocktitan",
+      "2026-12-22"
+    ],
+    [
+      "tpl sec form 144 filed by texas pacific land corporation quantisnow",
+      "2026-12-22"
+    ],
+    [
+      "pmm sec form n23c2 filed by franklin managed municipal income trust shares of beneficial i quantisnow",
+      "2026-12-22"
+    ],
+    [
+      "wixcom director patterson gets a 4013unit stock grant stocktitan",
+      "2026-12-22"
+    ],
+    [
+      "what the next congress can do about trumps tariffs council on foreign relations",
+      "2026-12-22"
+    ],
+    [
+      "canada auto industry braces for trumps 50 tariffs",
+      "2026-12-22"
+    ],
+    [
+      "trumps tariff roller coaster how it could reshape global trade in 2027 the financial express",
+      "2026-12-22"
+    ],
+    [
+      "tis the season for ieepa tariff refunds reason magazine",
+      "2026-12-22"
+    ],
+    [
+      "uscanada talks stall with 50 auto tariff deadline two weeks away quartz",
+      "2026-12-22"
+    ],
+    [
+      "한국은행 지방 이전 갈등 격화1400명 반대 집회 이재명 대통령 협조해야 뉴스후플러스",
+      "2026-12-22"
+    ],
+    [
+      "fate of feds rateprojection chart uncertain as warsh retools public communications",
+      "2026-12-22"
+    ],
+    [
+      "the fed tightens and eases at the same time spy",
+      "2026-12-22"
+    ],
+    [
+      "정치인 거래정책 리포트 20261222",
+      "2026-12-22"
     ]
   ],
   "seen_urls": {}
