@@ -30,12 +30,13 @@ image_alt: "소셜 미디어 동향 - 2026-12-21 - 소셜 미디어 뉴스 요�
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 소셜 긴급: 주간 경제 요약: 미국 부채 경고, 시장 폭락 두려움 및 글로벌 무역 변화 - 18건 분석</strong><ul><li>📊 <strong>매크로/금리</strong>: 연준, 긴축 동향 주시</li><li>🏛️ <strong>정치/정책</strong>: 트럼프, 연준 주목</li><li>📈 <strong>가격/시장</strong>: 긴축 이슈 부각</li><li>🟠 <strong>비트코인</strong>: 채권, ETF 주목</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM1BwdkRraXlMd1NWaFpyUzZHZE81czkwX3Jna21uZ09mR2IzUmN5T2lza3lrOTM5ajhhU0NDN3VfMWtpSGRUbXlmMHJUMEFKYnVJNDlHNWVBUWZaOXNkY2swRHdGSU5BUl83ZXo5TzhIbmprc01pWktrRkNRTVVhd3RlTWw5eldUc3ZZUjZXV0YzZXdZeWhITzZmZ2F4bnFVWnBnaE1ORUN2ajB1dkYyZXpJRnY3UXROdUFKbjVsd3E?oc=5">주간 경제 요약: 미국 부채 경고, 시장 폭락 두려움 및 글로벌 무역 변화</a> <span class="p0-desc">주간 경제 요약: 미국 부채 경고, 시장 폭락 두려움 및 글로벌 무역 변화 Benzinga</span></li></ul></div>
 
+
 ## 전체 뉴스 요약
 
-오늘 수집된 총 18건 중 텔레그램 0건, 소셜 0건, 정치·경제 18건으로 주요 이슈를 정리했습니다.
+오늘 수집된 총 18건 중 텔레그램 0건, 소셜 0건, 정치·경제 18건으로 다양한 이슈가 주요 화제입니다.
 
 **핵심 신호 정리**
-- 주요 테마: 주요 이슈
+- 주요 테마: 다양한 이슈
 - 긴급 알림 1건에 대한 선별 모니터링
 
 ## 정치·경제 동향

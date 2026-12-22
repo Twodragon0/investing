@@ -33,51 +33,13 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-22 - 주식 뉴스 요약 이�
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 주식 시장 긴급: “자식 다 키웠으니 편하게 살자” 했다가 ‘빚만 1억’…5060 노후 파산 부르는 ‘이것’ - 147건 분석</strong><ul><li>📈 <strong>가격/시장</strong>: 삼성전자, 코스피 관련 30건</li><li>🤖 <strong>AI/기술</strong>: 무역 동향 주시</li><li>📊 <strong>매크로/금리</strong>: 국채, 수익률 관련 9건</li><li>🟣 <strong>DeFi</strong>: 국채, 수익률 관련 9건</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://www.sedaily.com/article/20129458">“자식 다 키웠으니 편하게 살자” 했다가 ‘빚만 1억’…5060 노후 파산 부르는 ‘이것’</a></li><li><a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxObnZyQUJVeVN0TDZmTGZnZkozVjhwU01iMExteE52NzlpNEo2YmJPVnl1RzRJd0xZWnhHbjFtNU1BM1Y3aC1QYUQ1SXNWdkVqTzBRTVlnYldEVlktOGxqdVdlcUs3TTY3bmRWSmJ6cFBQelVQVmRBcTdHNXJHYkJzYmE3MA?oc=5">New York must declare an AI emergency - New York Daily News</a></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: “자식 다 키웠으니 편하게 살자” 했다가 ‘빚만 1억’…5060 노후 파산 부르는 ‘이것’ 
-외 P0 긴급 이슈 1건이 추가 감지되었습니다. 총 147건의 뉴스 중 P1 주요 이슈도 13건 확인됩니다.
-
-### 테마별 동향
-
-- **📈 가격/시장** (30건): 삼성전자, 코스피, 코스닥 시장 흐름이 활발하며, 주요 가격대에서의 매물 분포를 살펴보세요.
-- **🤖 AI/기술** (23건): 무역, 반도체 기술 이슈 (23건) — 반도체·AI 섹터 실적 영향과 밸류에이션을 점검하세요.
-- **📊 매크로/금리** (9건): 국채, 수익률, 환율 매크로 변수 (9건) — 금리·환율 방향성이 자산 배분에 핵심 변수입니다.
-
-**리스크 수준 [MODERATE]**: 일부 주의 이벤트가 있으나, 전반적으로 안정적인 상황입니다.
-
-### 긴급 이슈
-
-- “자식 다 키웠으니 편하게 살자” 했다가 ‘빚만 1억’…5060 노후 파산 부르는 ‘이것’
-- 뉴욕은 AI 비상사태를 선포해야 합니다 - New York Daily News
-
-### 주요 이슈
-
-- “삼성전자·SK하이닉스, 실적 악화 우려 선반영…주가 반등 가능” - Chosunbiz
-- 삼성전자·SK하이닉스 엇갈린 주가…美 반도체 규제 부담 - 산경투데이
-- 삼전닉스 따라 울고 웃은 ETF.반년 새 132조 증발
-- 외 10건
-
-### 투자자 체크포인트
-
-- 한국 기사 54건, 글로벌 기사 93건 수집
-- 한국 지수: KOSPI 5,290.34(+3.28%), KOSDAQ 759.19(+1.89%), USD/KRW 1,332.64(-0.85%)
-
-
-<div class="theme-distribution">
-<div class="theme-row"><span class="theme-label">📈 가격/시장</span><div class="bar-track"><div class="bar-fill-orange bar-fill" style="width:100%"></div></div><span class="theme-count">30건</span></div>
-<div class="theme-row"><span class="theme-label">🤖 AI/기술</span><div class="bar-track"><div class="bar-fill-blue bar-fill" style="width:77%"></div></div><span class="theme-count">23건</span></div>
-<div class="theme-row"><span class="theme-label">📊 매크로/금리</span><div class="bar-track"><div class="bar-fill-purple bar-fill" style="width:30%"></div></div><span class="theme-count">9건</span></div>
-<div class="theme-row"><span class="theme-label">🟣 DeFi</span><div class="bar-track"><div class="bar-fill-green bar-fill" style="width:30%"></div></div><span class="theme-count">9건</span></div>
-<div class="theme-row"><span class="theme-label">🏛️ 정치/정책</span><div class="bar-track"><div class="bar-fill-red bar-fill" style="width:20%"></div></div><span class="theme-count">6건</span></div>
-</div>
-
-*기사는 여러 테마에 중복 집계될 수 있음*
-
-<picture><source srcset="{{ '/assets/images/generated/market-snapshot-2026-12-22.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/market-snapshot-2026-12-22.png' | relative_url }}" alt="market-snapshot" loading="lazy" decoding="async"></picture>
-
-
----
+- KOSPI 5,290.34 (+3.28%): 강한 상승세로 매수 심리가 우세합니다. 외국인·기관 순매수 여부를 확인할 필요가 있습니다.
+- KOSDAQ 759.19 (+1.89%). KOSDAQ이 KOSPI 대비 약세로, 대형주 중심의 안전 선호 흐름이 나타나고 있습니다.
+- 2026-12-22 주식 시장에서 147건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,290.34(+3.28%), KOSDAQ 759.19(+1.89%), USD/KRW 1,332.64(-0.85%).
+- *이재명 대통령이 21일 김규하 합동참모의장(사진)에 대한 임명안을 재가했다.*
 
 ## 테마별 주요 뉴스
 
