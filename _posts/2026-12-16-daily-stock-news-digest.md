@@ -35,10 +35,12 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-16 - 주식 뉴스 요약 이�
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QZzBEWDdFb0hJWW9VWVZkWWdBYWp0eGdvNnduN1RIQ0NyMXRFY1VJQjVTZWFGYlR2OVVSV251ZFVqbVp4Ty1qaUlDQ0dvWnZWNUVKWUxueTlFN1JDZFBXSG1SQ3pwaExM?oc=5">포토] "내 주식 어쩌나"…코스피·코스닥 3퍼센트 넘게 급락 - TradingView</a> <span class="p0-desc">[포토] "내 주식 어쩌나"…코스피·코스닥 3퍼센트 넘게 급락 TradingView</span></li><li><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ETno3LXlIVF9wVE9qMDFZMDdaN1lJWnhDU251WkxENTJMdUR5WDk1S191RGkzWXp6bGFrWG1UTmt3V05QVEd6a0dZdERnSWxjU3pIZGk5d2Vpdw?oc=5">초고수들, 오전장서 삼전닉스 쓸어담아…5% 급락 네카오도 매수</a> <span class="p0-desc">초고수들, 오전장서 삼전닉스 쓸어담아…5% 급락 네카오도 매수 한국경제</span></li></ul></div>
 
 
+
 ## 전체 뉴스 요약
 
 - KOSPI 5,046.85 (+1.16%): 소폭 상승하며 안정적 흐름을 보이고 있습니다. 거래량 동반 여부가 추세 지속의 열쇠입니다.
 - KOSDAQ 734.40 (-0.49%). KOSDAQ이 KOSPI 대비 약세로, 대형주 중심의 안전 선호 흐름이 나타나고 있습니다.
+- 2026-12-16 주식 시장에서 172건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,046.85(+1.16%), KOSDAQ 734.40(-0.49%), USD/KRW 1,347.98(+0.50%).
 - *핵심 생산자 가격이 연간 인플레이션 둔화를 상쇄하면서 국채수익률은 소폭 상승 Investing.com*
 
 ## 테마별 주요 뉴스

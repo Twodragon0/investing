@@ -16,6 +16,12 @@ image_alt: "시장 심리 및 리스크 지표 (2026-12-23) - 시장 분석 뉴�
 
 **2026-12-23** 기준 시장 지표 공포탐욕 43.4(fear), VIX 17.61. 10개 소스 수집.
 
+## 전체 뉴스 요약
+
+- 2026-12-23 기준 시장 지표 공포탐욕 43.4(fear), VIX 17.61. 10개 소스 수집.
+- Put/Call 비율 관련 뉴스:
+
+
 <div class="stat-grid"><div class="stat-item"><div class="stat-value">43.4</div><div class="stat-label">공포탐욕 (fear)</div></div><div class="stat-item"><div class="stat-value">17.61</div><div class="stat-label">VIX</div></div><div class="stat-item"><div class="stat-value">106.12</div><div class="stat-label">DXY</div></div><div class="stat-item"><div class="stat-value">3,608.50</div><div class="stat-label">금</div></div></div>
 
 ## 1. 시장 심리 지표

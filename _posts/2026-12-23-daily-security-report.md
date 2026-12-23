@@ -16,29 +16,6 @@ image_alt: "블록체인 보안 리포트 - 2026-12-23 - 보안 뉴스 요약 �
 
 블록체인 보안 12건 분석. 주목 사건: **[Security] Bank cyber incidents double in Europe as ECB flag** / 보안 뉴스 헤드라인: Hackers use espionage-grade iPhone exploit kits to steal cry.
 
-## 전체 뉴스 요약
-
-**긴급**: [Security] CoTrader (Bancor LM fund) exploit: Spot Price Manipulation 
-외 P0 긴급 이슈 8건이 추가 감지되었습니다. 총 12건의 뉴스 중 긴급 이슈를 중심으로 시장 움직임을 분석합니다.
-
-### 테마별 동향
-
-- **🔴 보안/해킹** (12건): security, exploit, hackers 보안 이슈 (12건) — 해킹·사기 사건이 시장 신뢰에 미칠 영향을 확인하세요.
-- **🟣 DeFi** (3건): exploit, bridge, unbacked 탈중앙 금융 이슈가 부각되며 유동성 풀 리밸런싱 여부에 주목하세요.
-- **🔷 이더리움** (4건): exploit, manipulation, synfutures 네트워크 업데이트와 L2 확장이 가격에 미칠 영향을 주시하세요.
-
-**리스크 수준 [CRITICAL]**: 시장 긴급 상황이 감지되었습니다. 포트폴리오 점검을 권고합니다.
-
-### 긴급 이슈
-
-- [Security] CoTrader (Bancor LM fund) exploit: Spot Price Manipulation
-- [Security] Jasper Vault PPO exploit: Unknown
-- [Security] TAC Cross Chain Layer exploit
-
-### 투자자 체크포인트
-
-- 보안 사건 11건, 보안 뉴스 1건
-
 ## 핵심 요약
 
 - **보안 사고/뉴스**: 총 12건

@@ -33,52 +33,13 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-23 - 주식 뉴스 요약 이�
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 주식 시장 긴급: Will the Stock Market Crash in 2027? Here's What the Data Suggests Will Happen. - 180건 분석</strong><ul><li>📈 <strong>가격/시장</strong>: 코스피, 코스닥 관련 34건</li><li>🤖 <strong>AI/기술</strong>: 엔비디아, 반도체 동향 주시</li><li>📊 <strong>매크로/금리</strong>: 금리, 국채 관련 18건</li><li>🏛️ <strong>정치/정책</strong>: 트럼프, 의회 이슈 부각</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMingFBVV95cUxOb1dpLVFsdXByanFHdkpDOW9jQ3BGZnRYcVJSOUY3V1E0UnFUWkVaTENvaGJVRmVEVGR5V3ltaVAyWE9hVFhEQmsySUhlWHhzZzZwbFUwaG01ajdNZU1BbUFSX211QzlXcHprUDQ4QTdSRV9URVVzcWhKeVRXek45elNxWWp1cEQ5dW1uTFhPZmxWNmZKOGtXcThSS3Y5UQ?oc=5">Will the Stock Market Crash in 2027? Here's What the Data Suggests Will Happen.</a></li><li><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fMlJxQWNGZml2VU9MZVlJX1pVR1ZjRi1jTk5UYlU4QUxhV183cFp2N29ITVJUNFJ6bDJCNHA0X2dfdGxLQ0x4Z1dTdDRhWHJXUjhJNTQ1OGlZbEZfdXFfZnI5STVtZms?oc=5">美 반도체 수출통제 강화에 코스피 2%대 급락.삼전·닉스 직격탄 - M이코노미뉴스</a> <span class="p0-desc">美 반도체 수출통제 강화에 코스피 2%대 급락.삼전·닉스 직격탄 M이코노미뉴스</span></li><li><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE80YWVxVjZYSzlvNEJFVkh4WVNvY3F0REF4bTQyVGlqMUdJMWtqcHN4cWV2Q3BPYjlDTkcwRUVqdk5Hcy1WalNySHNYejZzTlAxX2x5Q3lzR2V1YzlNZHRiYXY0UjdZSTlOckNDU3F0aFbSAXRBVV95cUxQQzFvSnlGdE1QZHRqSEZEVURjU2k5b0RPR28wSnpwMWZBQWFjZzBfaVRDQUhMbHh0aXp3NldsTHo4cVFzcVVZLVBYTHZraU1tSVRNQXhPa1BrZE5aNE9CdzhvLUlYeUxrODlGMFZVbUlWbklQSQ?oc=5">美 반도체 규제 여파…삼성전자 3%·SK하이닉스 5%대 급락 - 산경투데이</a> <span class="p0-desc">美 반도체 규제 여파…삼성전자 3%·SK하이닉스 5%대 급락 산경투데이</span></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: Will the Stock Market Crash in 2027? Here's What the Data Suggests Will Happen. 
-외 P0 긴급 이슈 2건이 추가 감지되었습니다. 총 180건의 뉴스 중 P1 주요 이슈도 19건 확인됩니다.
-
-### 테마별 동향
-
-- **📈 가격/시장** (34건): 코스피, 코스닥, 삼성전자 가격 변동 (34건) — 거래량 대비 변동폭을 확인하고 진입 타이밍을 점검하세요.
-- **🤖 AI/기술** (28건): 엔비디아, 반도체 테크 동향이 시장 주도주 교체에 영향을 줄 수 있습니다.
-- **📊 매크로/금리** (18건): 금리, 국채, 수익률 매크로 변수 (18건) — 금리·환율 방향성이 자산 배분에 핵심 변수입니다.
-
-**리스크 수준 [ELEVATED]**: 주요 리스크 이벤트가 확인되었습니다. 시장 동향을 면밀히 주시하세요.
-
-### 긴급 이슈
-
-- Will the Stock Market Crash in 2027? Here's What the Data Suggests Will Happen.
-- 美 반도체 수출통제 강화에 코스피 2%대 급락.삼전·닉스 직격탄 - M이코노미뉴스
-- 美 반도체 규제 여파…삼성전자 3%·SK하이닉스 5%대 급락 - 산경투데이
-
-### 주요 이슈
-
-- Prediction: This Vanguard ETF Will Beat the S&P 500 in 2027
-- “삼성전자·SK하이닉스, 실적 악화 우려 선반영…주가 반등 가능” - Chosunbiz
-- 외국인, 왜 삼전·하이닉스 던지나…"실적 정점 우려, 주가 과하게 빠져"
-- 외 16건
-
-### 투자자 체크포인트
-
-- 한국 기사 60건, 글로벌 기사 120건 수집
-- 한국 지수: KOSPI 5,173.41(-2.06%), KOSDAQ 744.27(-1.70%), USD/KRW 1,336.95(+0.36%)
-
-
-<div class="theme-distribution">
-<div class="theme-row"><span class="theme-label">📈 가격/시장</span><div class="bar-track"><div class="bar-fill-orange bar-fill" style="width:100%"></div></div><span class="theme-count">34건</span></div>
-<div class="theme-row"><span class="theme-label">🤖 AI/기술</span><div class="bar-track"><div class="bar-fill-blue bar-fill" style="width:82%"></div></div><span class="theme-count">28건</span></div>
-<div class="theme-row"><span class="theme-label">📊 매크로/금리</span><div class="bar-track"><div class="bar-fill-purple bar-fill" style="width:53%"></div></div><span class="theme-count">18건</span></div>
-<div class="theme-row"><span class="theme-label">🏛️ 정치/정책</span><div class="bar-track"><div class="bar-fill-green bar-fill" style="width:53%"></div></div><span class="theme-count">18건</span></div>
-<div class="theme-row"><span class="theme-label">🏦 거래소</span><div class="bar-track"><div class="bar-fill-red bar-fill" style="width:18%"></div></div><span class="theme-count">6건</span></div>
-</div>
-
-*기사는 여러 테마에 중복 집계될 수 있음*
-
-<picture><source srcset="{{ '/assets/images/generated/market-snapshot-2026-12-23.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/market-snapshot-2026-12-23.png' | relative_url }}" alt="market-snapshot" loading="lazy" decoding="async"></picture>
-
-
----
+- KOSPI 5,173.41 (-2.06%): 뚜렷한 하락세로 리스크 관리가 필요한 구간입니다. 프로그램 매도 및 외국인 이탈 규모를 확인하세요.
+- KOSDAQ 744.27 (-1.70%).
+- 2026-12-23 주식 시장에서 180건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,173.41(-2.06%), KOSDAQ 744.27(-1.70%), USD/KRW 1,336.95(+0.36%).
+- *10-year Treasury yield retakes 5%.*
 
 ## 테마별 주요 뉴스
 
