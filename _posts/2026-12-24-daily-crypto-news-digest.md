@@ -145,7 +145,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-24 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">Paribu puts hot wallet theft at $13.6M as withdrawals resume</a>
-<p class="news-desc">Paribu CEO Yasin Oral said hackers stole $13.6 million from the exchange’s hot wallets in 12 minutes before its security system blocked further unauthorized requests.</p>
+<p class="news-desc">터키 암호화폐 거래소 파리부(Paribu)는 보안 위반 이후 비트코인, 앱토스 및 Sui를 시작으로 정상적인 운영을 재개하기 위해 출금 복구를 시작했습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
@@ -157,7 +157,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-24 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">How to survive a merry little crypto interrogation this Christmas</a>
-<p class="news-desc">Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling.</p>
+<p class="news-desc">4명의 암호화폐 내부자가 비트코인 손실, AI, 양자 컴퓨터 및 암호화폐가 단지 도박인지에 대한 다섯 가지 크리스마스 저녁 질문을 다룹니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
@@ -169,7 +169,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-24 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">Crypto exchange Paribu to cover losses after hot wallet theft</a>
-<p class="news-desc">Paribu confirmed the incident involved unauthorized withdrawals and has pledged to cover all losses.</p>
+<p class="news-desc">터키 암호화폐 거래소 파리부(Paribu)가 자사 핫월렛에서 무단 인출로 인한 모든 고객 손실을 보상하겠다고 약속했다.</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
@@ -200,7 +200,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-24 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-low">LOW</span>
 <a href="https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">Bitcoin pares gains after rallying to $49K on Anthropic quantum review</a>
-<p class="news-desc">Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.</p>
+<p class="news-desc">비트코인은 Anthropic이 비트코인 네트워크에 양자 방지 백업 서명을 추가하라는 제안에 대한 AI 지원 검토를 발표한 후 잠시 $49,000를 넘어섰습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
@@ -212,7 +212,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-24 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works" class="news-title" target="_blank" rel="noopener noreferrer">From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works</a>
-<p class="news-desc">A tokenized stock's swap quote can differ from the share price on screen. Here's why—and how it works, from issuer to solver to wallet.</p>
+<p class="news-desc">토큰화된 주식의 스왑 견적은 화면의 주가와 다를 수 있습니다. 발급자부터 해결자, 지갑까지 그 이유와 작동 방식은 다음과 같습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>
@@ -224,7 +224,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-24 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room" class="news-title" target="_blank" rel="noopener noreferrer">Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room</a>
-<p class="news-desc">Live prices, launches and where the money's moving across Solana, Robinhood Chain and Arc. The Trenches is open, brought to you by Phantom.</p>
+<p class="news-desc">Decrypt는 WHO 라이브 온체인 거래자를 위해 구축된 밈 코인 상황실인 The Trenches를 출시했습니다. 솔라나, Robinhood Chain 및 Arc 전반에 걸쳐 무엇이 펌핑되고, 무엇이 출시되고, 자금이 어디로 이동하는지 추적하는 하나의 페이지입니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>
@@ -275,7 +275,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-24 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">Bitcoin trades near $47K as US inflation fuels rate hike expectations</a>
-<p class="news-desc">Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.</p>
+<p class="news-desc">비트코인은 미국 인플레이션이 예상을 초과하고 12월 ETF 유출이 20억 달러에 도달하고 거래자들이 크리스마스 옵션 만료를 준비함에 따라 $47,000 근처에서 거래됩니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
@@ -306,7 +306,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-24 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">Ethereum devs back PQ Orbit for post-quantum consensus upgrade</a>
-<p class="news-desc">PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.</p>
+<p class="news-desc">이더리움 개발자는 양자 컴퓨팅 위협으로부터 이더리움의 검증인 네트워크를 보호하기 위해 ETHLabs의 임시 제안인 PQ Orbit을 지원했습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
@@ -318,7 +318,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-24 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">French working group wants Paris to become a tokenized stock hub by 2030</a>
-<p class="news-desc">The proposal would require EU countries to harmonize the legal recognition of tokenized securities and enable shareholders to exercise their rights onchain.</p>
+<p class="news-desc">프랑스 실무 그룹은 2030년까지 파리를 토큰화된 주식의 유럽 허브로 만들고 EU의 블록체인 증권 파일럿 프로그램을 확장할 것을 제안했습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
@@ -330,7 +330,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-24 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">China takes another swing at Bitcoin mining, this time targets rig production</a>
-<p class="news-desc">China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.</p>
+<p class="news-desc">중국이 제안한 암호화폐 채굴 정의에는 장비 제조, 수리, 채굴장 운영이 포함되며 공개 피드백은 1월 21일까지 공개됩니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
