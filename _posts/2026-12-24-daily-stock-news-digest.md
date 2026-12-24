@@ -33,51 +33,13 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-24 - 주식 뉴스 요약 이�
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 주식 시장 긴급: 반도체 수출통제 여파에 삼성전자·SK하이닉스 급락 - 기독일보 - 166건 분석</strong><ul><li>📈 <strong>가격/시장</strong>: 하이닉스, 삼성전자 동향 주시</li><li>📊 <strong>매크로/금리</strong>: 인플레이션 동향 주시</li><li>🤖 <strong>AI/기술</strong>: 하이닉스, 엔비디아 관련 23건</li><li>🏛️ <strong>정치/정책</strong>: 트럼프, 대학생들 동향 주시</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WdG9BNUNwT0JOUUdYVk9pNWEzNUZzQkFkYlVNZml1Qmx4eUpDV3MyMmhUMWUtSE5zUW5lQjQtYVc2NVVsT3g3YTRQSUp1enFWVkZXNE5IRdIBXEFVX3lxTE1Edk5YOVk0TUdJSmE3V19pRVBld2dCZDcxZGZLSkZaYU84RkVuQzNPTnJVWll0a00wS0s0WnFSTlBGbmpjVFYxbVlMcVRvbUtjSVRCTU02RXZpelNl?oc=5">반도체 수출통제 여파에 삼성전자·SK하이닉스 급락 - 기독일보</a> <span class="p0-desc">반도체 수출통제 여파에 삼성전자·SK하이닉스 급락 기독일보</span></li><li><a href="https://www.sedaily.com/article/20130196">코스피 2.21% 급락…외국인 13거래일 연속 순매도</a></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: 반도체 수출통제 여파에 삼성전자·SK하이닉스 급락 - 기독일보 
-외 P0 긴급 이슈 1건이 추가 감지되었습니다. 총 166건의 뉴스 중 P1 주요 이슈도 11건 확인됩니다.
-
-### 테마별 동향
-
-- **📈 가격/시장** (30건): 하이닉스, 삼성전자, 코스피 가격 변동 (30건) — 거래량 대비 변동폭을 확인하고 진입 타이밍을 점검하세요.
-- **📊 매크로/금리** (28건): 인플레이션, 환율, 선물 매크로 변수 (28건) — 금리·환율 방향성이 자산 배분에 핵심 변수입니다.
-- **🤖 AI/기술** (23건): 하이닉스, 엔비디아, 삼성전자 기술 이슈 (23건) — 반도체·AI 섹터 실적 영향과 밸류에이션을 점검하세요.
-
-**리스크 수준 [ELEVATED]**: 주요 리스크 이벤트가 확인되었습니다. 시장 동향을 면밀히 주시하세요.
-
-### 긴급 이슈
-
-- 반도체 수출통제 여파에 삼성전자·SK하이닉스 급락 - 기독일보
-- 코스피 2.21% 급락…외국인 13거래일 연속 순매도
-
-### 주요 이슈
-
-- 지금 S&P 500 ETF 소유에 따른 숨겨진 위험
-- 삼성전자·SK하이닉스 주가 반등폭 축소…외국인 8조원 추정 순매도, 반도체 규제 변수는? - 톱스타뉴스
-- VYM 수익률은 약 2.4%입니다. 이 Invesco ETF 수익률은 약 4.8%이며 매월 지불하고 소유하고 있습니다.
-- 외 8건
-
-### 투자자 체크포인트
-
-- 한국 기사 58건, 글로벌 기사 108건 수집
-- 한국 지수: KOSPI 5,223.44(+1.09%), KOSDAQ 740.53(-0.48%), USD/KRW 1,337.77(+0.06%)
-
-
-<div class="theme-distribution">
-<div class="theme-row"><span class="theme-label">📈 가격/시장</span><div class="bar-track"><div class="bar-fill-orange bar-fill" style="width:100%"></div></div><span class="theme-count">30건</span></div>
-<div class="theme-row"><span class="theme-label">📊 매크로/금리</span><div class="bar-track"><div class="bar-fill-blue bar-fill" style="width:93%"></div></div><span class="theme-count">28건</span></div>
-<div class="theme-row"><span class="theme-label">🤖 AI/기술</span><div class="bar-track"><div class="bar-fill-purple bar-fill" style="width:77%"></div></div><span class="theme-count">23건</span></div>
-<div class="theme-row"><span class="theme-label">🏛️ 정치/정책</span><div class="bar-track"><div class="bar-fill-green bar-fill" style="width:53%"></div></div><span class="theme-count">16건</span></div>
-<div class="theme-row"><span class="theme-label">🔵 규제/정책</span><div class="bar-track"><div class="bar-fill-red bar-fill" style="width:37%"></div></div><span class="theme-count">11건</span></div>
-</div>
-
-*기사는 여러 테마에 중복 집계될 수 있음*
-
-<picture><source srcset="{{ '/assets/images/generated/market-snapshot-2026-12-24.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/market-snapshot-2026-12-24.png' | relative_url }}" alt="market-snapshot" loading="lazy" decoding="async"></picture>
-
-
----
+- KOSPI 5,223.44 (+1.09%): 소폭 상승하며 안정적 흐름을 보이고 있습니다. 거래량 동반 여부가 추세 지속의 열쇠입니다.
+- KOSDAQ 740.53 (-0.48%). KOSDAQ이 KOSPI 대비 약세로, 대형주 중심의 안전 선호 흐름이 나타나고 있습니다.
+- 2026-12-24 주식 시장에서 166건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,223.44(+1.09%), KOSDAQ 740.53(-0.48%), USD/KRW 1,337.77(+0.06%).
+- *Investing.com의 뜨거운 인플레이션 이후 미국 채권 수익률은 상승세를 보이고 있습니다.*
 
 ## 테마별 주요 뉴스
 
