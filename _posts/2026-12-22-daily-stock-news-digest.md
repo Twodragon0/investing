@@ -229,7 +229,7 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-22 - 주식 뉴스 요약 이�
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html" class="news-title" target="_blank" rel="noopener noreferrer">AI chip export control bills up for House vote in Nvidia scandal's wake</a>
-<p class="news-desc">Amid Nvidia CEO Jensen Huang's scandal, lawmakers have renewed a push to crack down on China's access to advanced AI chips.</p>
+<p class="news-desc">엔비디아 CEO 젠슨 황의 스캔들 속에서 국회의원들은 고급 AI 칩에 대한 중국의 접근을 단속하려는 노력을 재개했습니다.</p>
 <span class="source-tag" data-source-type="finance-media">CNBC Top News</span>
 </div>
 </div>

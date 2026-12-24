@@ -144,7 +144,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-25 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">Over 70% of surveyed Korean banks, brokers eye stablecoin deals</a>
-<p class="news-desc">A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges.</p>
+<p class="news-desc">한국은행 설문 조사에 따르면 조사 대상 금융 기관의 71%가 스테이블코인 파트너십 또는 지분 투자를 추구할 계획으로 나타났습니다. 이는 현재 16.1%에서 증가한 수치입니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
@@ -248,7 +248,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-25 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-low">LOW</span>
 <a href="https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">US Treasury finalizes rules for state oversight of stablecoins</a>
-<p class="news-desc">Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks.</p>
+<p class="news-desc">미국 재무부는 GENIUS 법에 따라 주 감독 표준을 확정하여 적격 스테이블코인 발행자에게 최대 12개월의 면책 기간을 부여했습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
@@ -260,7 +260,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-25 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">Bitcoin trades near $47K as US inflation fuels rate hike expectations</a>
-<p class="news-desc">Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.</p>
+<p class="news-desc">비트코인은 미국 인플레이션이 예상을 초과하고 12월 ETF 유출이 20억 달러에 도달하고 거래자들이 크리스마스 옵션 만료를 준비함에 따라 $47,000 근처에서 거래됩니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
@@ -272,7 +272,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-25 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://bitcoinmagazine.com/videos/shawn-owen-next-fed-print-inevitable-bitcoin-investing-outlook-2027" class="news-title" target="_blank" rel="noopener noreferrer">Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027</a>
-<p class="news-desc">Bitcoin Magazine Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027 SALT Lending co-founder and CEO Shawn Owen shares his 2027 outlook for Bitcoin investors after a volatile year.</p>
+<p class="news-desc">SALT Lending 공동 창립자이자 CEO Shawn Owen은 변동이 심한 한 해를 보낸 후 비트코인 투자자를 위한 2027년 전망을 공유합니다.</p>
 <span class="source-tag" data-source-type="default">Bitcoin Magazine</span>
 </div>
 </div>
@@ -308,7 +308,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-25 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works" class="news-title" target="_blank" rel="noopener noreferrer">From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works</a>
-<p class="news-desc">A tokenized stock's swap quote can differ from the share price on screen. Here's why—and how it works, from issuer to solver to wallet.</p>
+<p class="news-desc">토큰화된 주식의 스왑 견적은 화면의 주가와 다를 수 있습니다. 발급자부터 해결자, 지갑까지 그 이유와 작동 방식은 다음과 같습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>
@@ -320,7 +320,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-25 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://bitcoinmagazine.com/news/china-proposes-wider-crypto-mining" class="news-title" target="_blank" rel="noopener noreferrer">China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs</a>
-<p class="news-desc">Bitcoin Magazine China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs China’s top planning agency released a draft Tuesday that would count the import, production, sale, storage and repair of mining machines as mining, with comments due by Jan.</p>
+<p class="news-desc">중국 최고 기획 기관은 채굴 기계의 수입, 생산, 판매, 보관, 수리를 채굴로 간주하는 초안을 화요일 발표했으며 의견은 2027년 1월 21일까지 마감될 예정입니다.</p>
 <span class="source-tag" data-source-type="default">Bitcoin Magazine</span>
 </div>
 </div>

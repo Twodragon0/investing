@@ -114,7 +114,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-19 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi" class="news-title" target="_blank" rel="noopener noreferrer">North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI</a>
-<p class="news-desc">The FBI said North Korea's TraderTraitor used fake job listings and "code review tests" to plant malware and steal crypto from companies.</p>
+<p class="news-desc">FBI는 북한의 TraderTraitor가 가짜 구인 목록과 '코드 검토 테스트'를 사용하여 악성 코드를 심고 기업의 암호화폐를 훔쳤다고 밝혔습니다</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>
@@ -126,7 +126,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-19 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china" class="news-title" target="_blank" rel="noopener noreferrer">Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China</a>
-<p class="news-desc">Senators also want to hear from all three directors Nvidia put in charge of overseeing export controls a month ago as lawmakers investigate how restricted American AI chips reach China.</p>
+<p class="news-desc">상원 의원은 또한 한 달 전에 수출 통제 감독을 맡은 엔비디아 세 명의 이사 모두의 의견을 듣고 싶어합니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>
@@ -138,7 +138,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-19 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack" class="news-title" target="_blank" rel="noopener noreferrer">Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack</a>
-<p class="news-desc">The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.</p>
+<p class="news-desc">브라질 Mercado 비트코인에서는 비트코인, 이더리움 및 USDT이 이제 220개 통화 중 188개 통화를 제한 없이 플랫폼에서 나갈 수 있다고 말합니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>
@@ -222,7 +222,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-19 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin" class="news-title" target="_blank" rel="noopener noreferrer">Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography</a>
-<p class="news-desc">Justin Drake said Binance was moving into “bunker mode” and urged Tornado Cash users to withdraw within days as AI accelerates research into breaking the cryptography that protects crypto wallets.</p>
+<p class="news-desc">Justin Drake는 바이낸스가 "벙커 모드"로 전환하고 있다고 말했으며 AI이 암호화 지갑을 보호하는 암호화를 Decrypt하는 연구를 가속화하므로 Tornado Cash 사용자에게 며칠 내에 탈퇴할 것을 촉구했습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>
@@ -234,7 +234,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-19 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum</a>
-<p class="news-desc">Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.</p>
+<p class="news-desc">에이브은 Kelp 브리지 공격 8개월 후 이더리움에 부실 부채를 청산하기 위해 재무부에서 최대 39,639 ETH을 기부할 수 있습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
@@ -246,7 +246,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-19 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">OKX credits regulated derivatives for its European volume surge</a>
-<p class="news-desc">Coinbase and Kraken have also expanded regulated crypto derivatives offerings in Europe as exchanges compete for traders in the region.</p>
+<p class="news-desc">OKX는 코인베이스 및 Kraken이 해당 지역에서 제품을 확장함에 따라 규제 파생상품으로 인해 유럽 거래량이 22배 증가했다고 밝혔습니다</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
@@ -277,7 +277,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-19 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach" class="news-title" target="_blank" rel="noopener noreferrer">Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor</a>
-<p class="news-desc">Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company’s support staff.</p>
+<p class="news-desc">Ledger는 제품 리뷰 제공업체의 위반으로 인해 고객이 어떤 하드웨어 지갑을 언제 구입했는지 노출되었을 수 있다고 말했습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>
@@ -289,7 +289,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-19 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures" class="news-title" target="_blank" rel="noopener noreferrer">Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures</a>
-<p class="news-desc">Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years.</p>
+<p class="news-desc">Block은 고의로 자금 세탁 방지 프로그램을 유지하지 못한 혐의를 해결하기 위해 9억 6,400만 달러 이상을 지불하기로 동의했습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>
@@ -301,7 +301,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-19 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule" class="news-title" target="_blank" rel="noopener noreferrer">The SEC Just Blessed DeFi Lending—Without Writing a Rule</a>
-<p class="news-desc">A Division of Corporation Finance statement says lending non-security crypto into permissionless pools isn't a securities transaction—the newest in a string of SEC staff memos reshaping crypto rules without binding force.</p>
+<p class="news-desc">SEC 직원은 분산형 대출의 큰 부분이 증권법을 위반하지 않는다고 결정했습니다. 그것은 그러한 축복의 연속 중 가장 최근의 것입니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>
