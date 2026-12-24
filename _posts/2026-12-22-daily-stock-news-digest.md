@@ -35,12 +35,10 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-22 - 주식 뉴스 요약 이�
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://www.sedaily.com/article/20129458">“자식 다 키웠으니 편하게 살자” 했다가 ‘빚만 1억’…5060 노후 파산 부르는 ‘이것’</a></li><li><a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxObnZyQUJVeVN0TDZmTGZnZkozVjhwU01iMExteE52NzlpNEo2YmJPVnl1RzRJd0xZWnhHbjFtNU1BM1Y3aC1QYUQ1SXNWdkVqTzBRTVlnYldEVlktOGxqdVdlcUs3TTY3bmRWSmJ6cFBQelVQVmRBcTdHNXJHYkJzYmE3MA?oc=5">New York must declare an AI emergency - New York Daily News</a></li></ul></div>
 
 
-
 ## 전체 뉴스 요약
 
 - KOSPI 5,290.34 (+3.28%): 강한 상승세로 매수 심리가 우세합니다. 외국인·기관 순매수 여부를 확인할 필요가 있습니다.
 - KOSDAQ 759.19 (+1.89%). KOSDAQ이 KOSPI 대비 약세로, 대형주 중심의 안전 선호 흐름이 나타나고 있습니다.
-- 2026-12-22 주식 시장에서 147건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,290.34(+3.28%), KOSDAQ 759.19(+1.89%), USD/KRW 1,332.64(-0.85%).
 - *이재명 대통령이 21일 김규하 합동참모의장(사진)에 대한 임명안을 재가했다.*
 
 ## 테마별 주요 뉴스
