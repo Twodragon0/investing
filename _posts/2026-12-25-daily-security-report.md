@@ -16,29 +16,6 @@ image_alt: "블록체인 보안 리포트 - 2026-12-25 - 보안 뉴스 요약 �
 
 블록체인 보안 12건 분석. 주목 사건: **[Security] Butter Network urges users to revoke token approv**.
 
-## 전체 뉴스 요약
-
-**긴급**: [Security] Butter Network urges users to revoke token approvals as exploit losses top $3 million 
-외 P0 긴급 이슈 11건이 추가 감지되었습니다. 총 12건의 뉴스 중 긴급 이슈를 중심으로 시장 움직임을 분석합니다.
-
-### 테마별 동향
-
-- **🔴 보안/해킹** (12건): security, exploit, paribu 보안 사고가 보고되어, 관련 프로토콜·거래소의 대응을 주시하세요.
-- **📈 가격/시장** (2건): manipulation, exploit, spot 시장 흐름이 활발하며, 주요 가격대에서의 매물 분포를 살펴보세요.
-- **🟣 DeFi** (1건): exploit, jasper, vault DeFi 동향 (1건) — TVL 변화와 프로토콜 수익률을 비교 점검하세요.
-
-**리스크 수준 [CRITICAL]**: 시장 긴급 상황이 감지되었습니다. 포트폴리오 점검을 권고합니다.
-
-### 긴급 이슈
-
-- [Security] Butter Network urges users to revoke token approvals as exploit losses top $3 million
-- [Security] Evernode to shut down and relaunch after hack, warns against buying EVR
-- [Security] Paribu puts hot wallet theft at $13.6M as withdrawals resume
-
-### 투자자 체크포인트
-
-- 보안 사건 12건, 보안 뉴스 0건
-
 ## 핵심 요약
 
 - **보안 사고/뉴스**: 총 12건

@@ -33,51 +33,13 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-25 - 주식 뉴스 요약 이�
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 주식 시장 긴급: 특징주] 루닛, 최대주주 312억 매도 소식에 17% 급락 - Chosunbiz - 167건 분석</strong><ul><li>📈 <strong>가격/시장</strong>: 코스피, 코스닥 동향 주시</li><li>🤖 <strong>AI/기술</strong>: 엔비디아, 하이닉스 관련 23건</li><li>📊 <strong>매크로/금리</strong>: 인플레이션, 환율 주목</li><li>🏛️ <strong>정치/정책</strong>: 트럼프 이슈 부각</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYjBtYW44RDJmU3BkRkRfMWZmNHUtU3pTSkloV244dHpQcEE5a2pMbko4SnE4WVZGeVBYUVJiNWhwWXdOSUNrVUJ5YkQ4TWtjSXdQakdoQ3R3dFFHOXdOZFQxYjh0Ujdra05rRG5pMUZSQW9RQ3ZHMUJOcTA2anFaY1EzT3lxVDdm0gGcAUFVX3lxTE91R01VVkQ1NWtKdERqeXFmZnFxWkNEWkpKNHE1cnFhWEQ0MjRpNER4X2UzbGJ4SGFxN0xRUHpEeUhCb1V0MGxZdktMa2s4eDk4OC1jOHRXMWt0RzNPWVEyeTBKWC1qbGRGMndQMHJ5NFV2dlhDNUtTWHo2Ql92dEVadVdOdmFSdUx6YTFNWHU5VE9QTXJVRUl1aWZVQw?oc=5">특징주] 루닛, 최대주주 312억 매도 소식에 17% 급락 - Chosunbiz</a> <span class="p0-desc">[특징주] 루닛, 최대주주 312억 매도 소식에 17% 급락 Chosunbiz</span></li><li><a href="https://www.sedaily.com/article/20130931">9000 찍고 급락 ‘롤러코스피’ [2026 국내 10대 뉴스</a></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: 특징주] 루닛, 최대주주 312억 매도 소식에 17% 급락 - Chosunbiz 
-외 P0 긴급 이슈 1건이 추가 감지되었습니다. 총 167건의 뉴스 중 P1 주요 이슈도 11건 확인됩니다.
-
-### 테마별 동향
-
-- **📈 가격/시장** (28건): 코스피, 코스닥, 삼성전자 가격 변동 (28건) — 거래량 대비 변동폭을 확인하고 진입 타이밍을 점검하세요.
-- **🤖 AI/기술** (23건): 엔비디아, 하이닉스, 반도체 기술 이슈 (23건) — 반도체·AI 섹터 실적 영향과 밸류에이션을 점검하세요.
-- **📊 매크로/금리** (15건): 인플레이션, 환율, 주식 거시경제 지표 발표에 따른 시장 변동성 확대에 대비하세요.
-
-**리스크 수준 [ELEVATED]**: 주요 리스크 이벤트가 확인되었습니다. 시장 동향을 면밀히 주시하세요.
-
-### 긴급 이슈
-
-- 특징주] 루닛, 최대주주 312억 매도 소식에 17% 급락 - Chosunbiz
-- 9000 찍고 급락 ‘롤러코스피’ [2026 국내 10대 뉴스
-
-### 주요 이슈
-
-- U.S. Bond Market Flashes Recession Warning. Here’s What Economists Think - TipRa
-- Rising Yields & Wider Spreads Test Bond Investors in 2027 - ETF Database
-- 지금 S&P 500 ETF 소유에 따른 숨겨진 위험
-- 외 8건
-
-### 투자자 체크포인트
-
-- 한국 기사 62건, 글로벌 기사 105건 수집
-- 한국 지수: KOSPI 5,246.43(+0.37%), KOSDAQ 737.23(-0.69%), USD/KRW 1,333.30(-0.29%)
-
-
-<div class="theme-distribution">
-<div class="theme-row"><span class="theme-label">📈 가격/시장</span><div class="bar-track"><div class="bar-fill-orange bar-fill" style="width:100%"></div></div><span class="theme-count">28건</span></div>
-<div class="theme-row"><span class="theme-label">🤖 AI/기술</span><div class="bar-track"><div class="bar-fill-blue bar-fill" style="width:82%"></div></div><span class="theme-count">23건</span></div>
-<div class="theme-row"><span class="theme-label">📊 매크로/금리</span><div class="bar-track"><div class="bar-fill-purple bar-fill" style="width:54%"></div></div><span class="theme-count">15건</span></div>
-<div class="theme-row"><span class="theme-label">🏛️ 정치/정책</span><div class="bar-track"><div class="bar-fill-green bar-fill" style="width:36%"></div></div><span class="theme-count">10건</span></div>
-<div class="theme-row"><span class="theme-label">🔵 규제/정책</span><div class="bar-track"><div class="bar-fill-red bar-fill" style="width:29%"></div></div><span class="theme-count">8건</span></div>
-</div>
-
-*기사는 여러 테마에 중복 집계될 수 있음*
-
-<picture><source srcset="{{ '/assets/images/generated/market-snapshot-2026-12-25.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/market-snapshot-2026-12-25.png' | relative_url }}" alt="market-snapshot" loading="lazy" decoding="async"></picture>
-
-
----
+- KOSPI 5,246.43 (+0.37%): 소폭 상승하며 안정적 흐름을 보이고 있습니다. 거래량 동반 여부가 추세 지속의 열쇠입니다.
+- KOSDAQ 737.23 (-0.69%). KOSDAQ이 KOSPI 대비 약세로, 대형주 중심의 안전 선호 흐름이 나타나고 있습니다.
+- 2026-12-25 주식 시장에서 167건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,246.43(+0.37%), KOSDAQ 737.23(-0.69%), USD/KRW 1,333.30(-0.29%).
+- *Oil eased on Thursday after President Trump ruled out immediate military action against Iran, reducing ​concerns.*
 
 ## 테마별 주요 뉴스
 

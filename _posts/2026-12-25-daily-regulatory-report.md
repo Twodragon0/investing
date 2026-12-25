@@ -28,24 +28,6 @@ image_alt: "글로벌 규제 동향 리포트 - 2026-12-25 - 규제 뉴스 요�
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 글로벌 규제: 자금세탁방지, 규제, 스테이블코인 관련 5건 수집</strong><ul><li>🔵 <strong>규제/정책</strong>: 자금세탁방지, 규제 주목</li></ul></div>
 
-## 전체 뉴스 요약
-
-총 **5건**의 뉴스가 수집되었습니다.
-
-### 테마별 동향
-
-- **🔵 규제/정책** (2건): 자금세탁방지, 규제, 스테이블코인 규제 움직임 (2건) — 시장 접근성과 유동성에 직접적 영향이 예상됩니다.
-
-### 주요 이슈
-
-- 자금세탁방지 규제 전면 손질…가상자산·범죄수익 추적 강화한다 - https://www.thedailyeconomy.kr/
-- 스테이블코인 발행사도 자금세탁방지 규제 받는다…FIU, 특금법 개정 추진
-
-### 투자자 체크포인트
-
-- **주요 지역**: 한국 5건
-
-
 ## 핵심 요약
 - **총 수집 건수**: 5건
 - **한국**: 5건

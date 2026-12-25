@@ -34,10 +34,12 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-24 - 주식 뉴스 요약 이�
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 주식 시장 긴급: 반도체 수출통제 여파에 삼성전자·SK하이닉스 급락 - 기독일보 - 166건 분석</strong><ul><li>📈 <strong>가격/시장</strong>: 하이닉스, 삼성전자 동향 주시</li><li>📊 <strong>매크로/금리</strong>: 인플레이션 동향 주시</li><li>🤖 <strong>AI/기술</strong>: 하이닉스, 엔비디아 관련 23건</li><li>🏛️ <strong>정치/정책</strong>: 트럼프, 대학생들 동향 주시</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WdG9BNUNwT0JOUUdYVk9pNWEzNUZzQkFkYlVNZml1Qmx4eUpDV3MyMmhUMWUtSE5zUW5lQjQtYVc2NVVsT3g3YTRQSUp1enFWVkZXNE5IRdIBXEFVX3lxTE1Edk5YOVk0TUdJSmE3V19pRVBld2dCZDcxZGZLSkZaYU84RkVuQzNPTnJVWll0a00wS0s0WnFSTlBGbmpjVFYxbVlMcVRvbUtjSVRCTU02RXZpelNl?oc=5">반도체 수출통제 여파에 삼성전자·SK하이닉스 급락 - 기독일보</a> <span class="p0-desc">반도체 수출통제 여파에 삼성전자·SK하이닉스 급락 기독일보</span></li><li><a href="https://www.sedaily.com/article/20130196">코스피 2.21% 급락…외국인 13거래일 연속 순매도</a></li></ul></div>
 
+
 ## 전체 뉴스 요약
 
 - KOSPI 5,223.44 (+1.09%): 소폭 상승하며 안정적 흐름을 보이고 있습니다. 거래량 동반 여부가 추세 지속의 열쇠입니다.
 - KOSDAQ 740.53 (-0.48%). KOSDAQ이 KOSPI 대비 약세로, 대형주 중심의 안전 선호 흐름이 나타나고 있습니다.
+- 2026-12-24 주식 시장에서 166건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,223.44(+1.09%), KOSDAQ 740.53(-0.48%), USD/KRW 1,337.77(+0.06%).
 - *Investing.com의 뜨거운 인플레이션 이후 미국 채권 수익률은 상승세를 보이고 있습니다.*
 
 ## 테마별 주요 뉴스
