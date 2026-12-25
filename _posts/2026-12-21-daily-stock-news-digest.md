@@ -35,12 +35,10 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-21 - 주식 뉴스 요약 이�
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE5Zd0JORFRacmdhcmtfM0FkX3MzeU9kQ3JVWm04Zk9mLWRxaTh6T0JYYnZNeWhSYXpJaGR6MU1qdWEzaXlOd3VPVkFiVTlla19WbWdZRDZCM2x3ZnRmVUE1MjdxM0VzaW1aWTVETzZR?oc=5">나스닥 올랐는데 마이크론 6% 급락…삼성전자·SK하이닉스, 월요일 증시 긴장 - 데일리25</a> <span class="p0-desc">나스닥 올랐는데 마이크론 6% 급락…삼성전자·SK하이닉스, 월요일 증시 긴장 데일리25</span></li><li><a href="https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html">Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table</a></li><li><a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxObnZyQUJVeVN0TDZmTGZnZkozVjhwU01iMExteE52NzlpNEo2YmJPVnl1RzRJd0xZWnhHbjFtNU1BM1Y3aC1QYUQ1SXNWdkVqTzBRTVlnYldEVlktOGxqdVdlcUs3TTY3bmRWSmJ6cFBQelVQVmRBcTdHNXJHYkJzYmE3MA?oc=5">New York must declare an AI emergency - New York Daily News</a></li></ul></div>
 
 
-
 ## 전체 뉴스 요약
 
 - KOSPI 5,150.48 (+0.15%): 소폭 상승하며 안정적 흐름을 보이고 있습니다. 거래량 동반 여부가 추세 지속의 열쇠입니다.
 - KOSDAQ 746.92 (+0.80%).
-- 2026-12-21 주식 시장에서 135건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,150.48(+0.15%), KOSDAQ 746.92(+0.80%), USD/KRW 1,347.00(+0.53%).
 - *S&P 500 내에서는 엔비디아만이 내년에 마이크론보다*
 
 ## 테마별 주요 뉴스

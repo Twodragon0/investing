@@ -35,12 +35,10 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-05 - 주식 뉴스 요약 이�
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE1FT0RvemZQeV9aZ0xOU2ljMXp6M3lBUUpkZGJaeVpRRklKYXprSnN1Unc2M21JWVp3cDh4clJMZTJFZHI4LUdfN2FUQWNzaUU0TnkwM0RJVmpLQ195dzJKYlN1NlNnZXpMZ3puN2dTZnZOY2FNRFRaVdIBeEFVX3lxTE40cVg3b1lrd0N4eHZXRlJ0OXN2LVhqSlprS3NuWnRPQk9vcTE3TUlQV0NkeW42WUJmemdQNm1kTU1WU2ZabjJtWGRkWW5rSldZQm1kRVdyQnUya095NmpLNmZIOEE2cmU4bnNkQXRUYS1DYlRMWU1RcQ?oc=5">'AI 수익성' 우려에‥코스피·코스닥 5%대 급락 - MBC 뉴스</a> <span class="p0-desc">'AI 수익성' 우려에‥코스피·코스닥 5%대 급락 MBC 뉴스</span></li><li><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vR1d5bmVLU3ZrRUU1R3l2bjBhT1BZU0xPellqYlJvNS02QTNvaFVrdHB6Y0xhRVU4TzlwYXMwWTlqZlFmQTQzY3ZzaHVUandhaF96VE9fOXF3UQ?oc=5">장마감시황]오픈AI 쇼크에 코스피·코스닥 5% 급락…사이드카 연쇄 발동</a> <span class="p0-desc">[장마감시황] 오픈AI 쇼크에 코스피·코스닥 5% 급락…사이드카 연쇄 발동 한국경제</span></li><li><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE5VSFM2bVBqOWtUU1RhTmdFczlldUF0Ukdac0VsNHpmMUNjQU5yU0pPa1pmRWJpY28wcEdldXNaZzRMMEFGNHRtRDhCazZoRjU4OThzQ2E5SWRNQ3dqZnJMQk9VdzRZeU1yZjZIQg?oc=5">국내 증시 5%대 급락 마감…코스피·코스닥 동시 매도 사이드카 - 프리진경제</a> <span class="p0-desc">국내 증시 5%대 급락 마감…코스피·코스닥 동시 매도 사이드카 프리진경제</span></li></ul></div>
 
 
-
 ## 전체 뉴스 요약
 
 - KOSPI 5,241.55 (-4.56%): 뚜렷한 하락세로 리스크 관리가 필요한 구간입니다. 프로그램 매도 및 외국인 이탈 규모를 확인하세요.
 - KOSDAQ 711.39 (-5.52%).
-- 2026-12-05 주식 시장에서 180건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,241.55(-4.56%), KOSDAQ 711.39(-5.52%), USD/KRW 1,317.76(+0.06%).
 - *미국 재무부, 유럽 채권 수익률은 급여 이후 하락 연장 미스 WSJ 미스 트레이더들이 고용 데이터, 연준의 금리 결정을 예상함에 따라 재무부 수익률은 안정적입니다.*
 
 ## 테마별 주요 뉴스
