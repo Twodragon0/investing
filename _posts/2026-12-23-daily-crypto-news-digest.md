@@ -242,7 +242,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-23 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">CoinDesk sale talk surfaces 3 years after Bullish takeover</a>
-<p class="news-desc">강세이 CoinDesk을 인수한 지 3년 후, 소식통에 따르면 출판사가 인력을 줄이고 페이월을 계획함에 따라 잠재적인 매각이 내부적으로 논의되었다고 합니다.</p>
+<p class="news-desc">강세를 CoinDesk을 인수한 지 3년 후, 소식통에 따르면 출판사가 인력을 줄이고 페이월을 계획함에 따라 잠재적인 매각이 내부적으로 논의되었다고 합니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
