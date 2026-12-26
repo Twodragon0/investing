@@ -41,41 +41,13 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-26 - 암호화폐 뉴스 요
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 암호화폐 긴급: 코인베이스는 크리스마스에 악용을 확인하고 사용자 자금은 안전하다고 말합니다. - 86건 분석</strong><ul><li>🟠 <strong>비트코인</strong>: 비트코인, 암호화폐 주목</li><li>🏦 <strong>거래소</strong>: 22건 수집</li><li>📈 <strong>가격/시장</strong>: 크리스마스, 랠리 동향 주시</li><li>📊 <strong>매크로/금리</strong>: 연준, 국채 이슈 부각</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound">코인베이스는 크리스마스에 악용을 확인하고 사용자 자금은 안전하다고 말합니다.</a> <span class="p0-desc">코인베이스는 예금 처리 버그로 인해 기업 현금이 도난당했지만 공격자들은 기업 시스템이나 고객 계정에 접근하지 못했다고 말했습니다.</span></li><li><a href="https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound">Butter Network는 익스플로잇 손실이 300만 달러에 달하므로 사용자에게 토큰 승인을 취소할 것을 촉구합니다.</a> <span class="p0-desc">Butter Network와 관련된 스마트 계약 악용으로 인해 암호화폐 지갑에서 약 320만 달러가 유출되었습니다.</span></li><li><a href="https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061">2026년 암호화폐의 12가지 가장 큰 이야기: 비트코인의 하락장부터 Strategy의 BTC 판매, 토큰화된 주식 및 63억 달러 규모의 바이낸스 해킹까지</a> <span class="p0-desc">이번 크리스마스에는 비트코인의 침체부터 음반 해킹까지 2026년 암호화폐 산업을 정의한 가장 큰 12가지 이야기를 되돌아봅니다.</span></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: 코인베이스는 크리스마스에 악용을 확인하고 사용자 자금은 안전하다고 말합니다. 
-외 P0 긴급 이슈 2건이 추가 감지되었습니다. 총 86건의 뉴스 중 P1 주요 이슈도 13건 확인됩니다.
-
-### 테마별 동향
-
-- **🟠 비트코인** (36건): 비트코인, 암호화폐, 코인리더스 가격 흐름과 온체인 지표 변화를 함께 확인하세요.
-- **🏦 거래소** (22건): binance, bstocks, support 이슈가 시장 구조 변화의 신호일 수 있어 심층 분석이 권장됩니다.
-- **📈 가격/시장** (21건): 크리스마스, 랠리, $50K 시장 흐름이 활발하며, 주요 가격대에서의 매물 분포를 살펴보세요.
-
-**리스크 수준 [CRITICAL]**: 시장 긴급 상황이 감지되었습니다. 포트폴리오 점검을 권고합니다.
-
-### 긴급 이슈
-
-- 코인베이스는 크리스마스에 악용을 확인하고 사용자 자금은 안전하다고 말합니다.
-- Butter Network는 익스플로잇 손실이 300만 달러에 달하므로 사용자에게 토큰 승인을 취소할 것을 촉구합니다.
-- 2026년 암호화폐의 12가지 가장 큰 이야기: 비트코인의 하락장부터 Strategy의 BTC 판매, 토큰화된 주식 및 63억 달러 규모의 바이낸스 해킹까지
-
-### 주요 이슈
-
-- 리버만, 이란 테러자금과 연계된 암호화폐 지갑 제재 명령 - The Times of Israel
-- 블랙록·그레이스케일만 웃었다…암호화폐 시장에 넘쳐나는 좀비 ETF - 코인리더스
-- 오늘 암호화폐 업계에서 일어난 일은 다음과 같습니다
-- 외 10건
-
-### 투자자 체크포인트
-
-- **핫 키워드**: 비트코인, AI, ETF
-- **주요 출처**: Binance(35건), Cointelegraph(15건), Google News KR(14건)
-- 시장 영향 가능성이 있는 거래소 공지 8건 포함
-- 프로모션성 거래소 공지 6건 제외
-
-<picture><source srcset="{{ '/assets/images/generated/news-briefing-crypto-2026-12-26.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/news-briefing-crypto-2026-12-26.png' | relative_url }}" alt="news-briefing" loading="lazy" decoding="async"></picture>
-
+- 총 **86건** 수집
+- 주요 테마: 🟠 비트코인, 🏦 거래소, 📈 가격/시장
+- 2026-12-26 암호화폐 핵심 뉴스: UAE '스파이 셰이크'는 트럼프 가족이 제안한 암호화폐 은행의 지분 49%를 포기했다고 소식통이 밝혔습니다. 총 86건 분석, 핵심 테마는 비트코인, 거래소, 가격/시장입니다
+- *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스
 

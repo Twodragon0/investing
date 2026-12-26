@@ -34,10 +34,12 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-25 - 주식 뉴스 요약 이�
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 주식 시장 긴급: 특징주] 루닛, 최대주주 312억 매도 소식에 17% 급락 - Chosunbiz - 167건 분석</strong><ul><li>📈 <strong>가격/시장</strong>: 코스피, 코스닥 동향 주시</li><li>🤖 <strong>AI/기술</strong>: 엔비디아, 하이닉스 관련 23건</li><li>📊 <strong>매크로/금리</strong>: 인플레이션, 환율 주목</li><li>🏛️ <strong>정치/정책</strong>: 트럼프 이슈 부각</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYjBtYW44RDJmU3BkRkRfMWZmNHUtU3pTSkloV244dHpQcEE5a2pMbko4SnE4WVZGeVBYUVJiNWhwWXdOSUNrVUJ5YkQ4TWtjSXdQakdoQ3R3dFFHOXdOZFQxYjh0Ujdra05rRG5pMUZSQW9RQ3ZHMUJOcTA2anFaY1EzT3lxVDdm0gGcAUFVX3lxTE91R01VVkQ1NWtKdERqeXFmZnFxWkNEWkpKNHE1cnFhWEQ0MjRpNER4X2UzbGJ4SGFxN0xRUHpEeUhCb1V0MGxZdktMa2s4eDk4OC1jOHRXMWt0RzNPWVEyeTBKWC1qbGRGMndQMHJ5NFV2dlhDNUtTWHo2Ql92dEVadVdOdmFSdUx6YTFNWHU5VE9QTXJVRUl1aWZVQw?oc=5">특징주] 루닛, 최대주주 312억 매도 소식에 17% 급락 - Chosunbiz</a> <span class="p0-desc">[특징주] 루닛, 최대주주 312억 매도 소식에 17% 급락 Chosunbiz</span></li><li><a href="https://www.sedaily.com/article/20130931">9000 찍고 급락 ‘롤러코스피’ [2026 국내 10대 뉴스</a></li></ul></div>
 
+
 ## 전체 뉴스 요약
 
 - KOSPI 5,246.43 (+0.37%): 소폭 상승하며 안정적 흐름을 보이고 있습니다. 거래량 동반 여부가 추세 지속의 열쇠입니다.
 - KOSDAQ 737.23 (-0.69%). KOSDAQ이 KOSPI 대비 약세로, 대형주 중심의 안전 선호 흐름이 나타나고 있습니다.
+- 2026-12-25 주식 시장에서 167건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,246.43(+0.37%), KOSDAQ 737.23(-0.69%), USD/KRW 1,333.30(-0.29%).
 - *Oil eased on Thursday after President Trump ruled out immediate military action against Iran, reducing ​concerns.*
 
 ## 테마별 주요 뉴스

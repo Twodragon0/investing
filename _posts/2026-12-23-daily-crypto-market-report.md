@@ -29,9 +29,11 @@ image_alt: "암호화폐 시장 종합 리포트 - 2026-12-23 | Fear 12 - 시장
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 24시간 주요 변동</strong><ul><li>🟢 <strong>Zcash</strong> (ZEC): +28.76%</li><li>🟢 <strong>Bitcoin</strong> (BTC): +7.32%</li><li>🟢 <strong>Dogecoin</strong> (DOGE): +7.22%</li></ul></div>
 
 
+
 ## 전체 뉴스 요약
 
 - 오늘의 시장 인사이트:
+- 2026-12-23 비트코인 $48,162 (24h +7.3%) · 공포·탐욕 지수 12/100 (Extreme Fear) · BTC 도미넌스 54.1%. 상위 30개 코인의 시세 및 모멘텀을 정리합니다.
 
 ## 시장 인사이트
 

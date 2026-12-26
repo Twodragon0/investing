@@ -28,22 +28,6 @@ image_alt: "글로벌 규제 동향 리포트 - 2026-12-26 - 규제 뉴스 요�
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 글로벌 규제: 자금세탁방지, 가상자산, 범죄수익 관련 3건 수집</strong><ul><li>🔵 <strong>규제/정책</strong>: 자금세탁방지, 가상자산 주목</li></ul></div>
 
-## 전체 뉴스 요약
-
-총 **3건**의 뉴스가 수집되었습니다.
-
-### 테마별 동향
-
-- **🔵 규제/정책** (1건): 자금세탁방지, 가상자산, 범죄수익 정책 변화가 감지되어, 관련 자산 규제 리스크를 재점검하세요.
-
-### 주요 이슈
-
-
-### 투자자 체크포인트
-
-- **주요 지역**: 한국 2건, 아시아 1건
-
-
 ## 핵심 요약
 - **총 수집 건수**: 3건
 - **한국**: 2건

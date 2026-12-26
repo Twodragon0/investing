@@ -31,12 +31,13 @@ image_alt: "소셜 미디어 동향 - 2026-11-29 - 소셜 미디어 뉴스 요�
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxQOWp1SnJRNWlGX1dTWWsxN2pCT1ZSaFpjUEJNNllUZnBmZWhXOU52TFQ2Mzg1SzA1eElIeXVwZ3hPc0hRTzhCbF9rdndQcFhqOE1jVFdaa0haMzNuV0d3d2doWXVabXRWbDlvU0FaLUY3VURjS21xei1NbE1malNJNWgzdEdyUWZIbG1LT2hIWVBTQld1ZWJkM3EycUJLb3FKdVU0OFBBd2dzS24xaW1IQU54b3VQdFV4U0ZnNWhhWXNmVXRGcnExTjBDUQ?oc=5">FX, 채권에 대한 일주일 전: 연준의 12월 금리 결정을 앞두고 초점이 맞춰진 주요 노동 데이터</a> <span class="p0-desc">FX, 채권에 대한 일주일 전: 연준의 12월 금리 결정을 앞두고 주목받는 주요 노동 데이터 WSJ</span></li><li><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kWWktMHZwcE9QQlBYWGJ1SDRoWVRFZTZVakhSZDdMRGxiRlV1c1dYOHdSRlhvUDhVYkJZZHdScmJnZWtXNTA5c2h5aFRMMXpfdktKWTc5OHpUM1dt?oc=5">코스닥, '외국인·기관' 매수에 5%대 급등.매수 사이드카 발동 - 뉴스핌</a> <span class="p0-desc">코스닥, '외국인·기관' 매수에 5%대 급등.매수 사이드카 발동 뉴스핌</span></li></ul></div>
 
 
+
 ## 전체 뉴스 요약
 
-오늘 수집된 총 20건 중 텔레그램 0건, 소셜 0건, 정치·경제 20건으로 주요 이슈를 정리했습니다.
+오늘 수집된 총 20건 중 텔레그램 0건, 소셜 0건, 정치·경제 20건으로 다양한 이슈가 주요 화제입니다.
 
 **핵심 신호 정리**
-- 주요 테마: 주요 이슈
+- 주요 테마: 다양한 이슈
 - 긴급 알림 2건에 대한 선별 모니터링
 
 ## 정치·경제 동향
