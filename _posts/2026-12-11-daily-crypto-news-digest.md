@@ -138,7 +138,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-11 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684" class="news-title" target="_blank" rel="noopener noreferrer">Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle</a>
-<p class="news-desc">The judge ruled that Coinbase's staking service does not constitute the offer of a security under Washington law.</p>
+<p class="news-desc">판사는 코인베이스의 스테이킹 서비스가 워싱턴 법에 따라 증권 제공을 구성하지 않기 때문에 증권 등록 요건을 위반하지 않았다고 판결했습니다.</p>
 <span class="source-tag" data-source-type="default">The Block</span>
 </div>
 </div>

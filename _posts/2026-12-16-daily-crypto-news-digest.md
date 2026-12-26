@@ -180,7 +180,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-16 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal" class="news-title" target="_blank" rel="noopener noreferrer">Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal</a>
-<p class="news-desc">Anthropic shares hit a fresh high after securing a 15-year lease in Sydney, as bullish Wall Street forecasts and growing computing demand fuel the AI company's post-IPO stock rally.</p>
+<p class="news-desc">인류 주가는 강세 월스트리트 예측과 컴퓨팅 수요 증가 속에서 시드니에서 15년 임대 계약을 체결한 후 최고치를 기록했습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>
@@ -192,7 +192,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-16 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik" class="news-title" target="_blank" rel="noopener noreferrer">Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK</a>
-<p class="news-desc">Even excluding Binance, losses rose by a third, CertiK said, as attackers targeted the signing systems and devices surrounding the code.</p>
+<p class="news-desc">바이낸스을 제외하더라도 공격자가 코드 주변의 서명 시스템과 장치를 표적으로 삼았기 때문에 손실이 3분의 1 증가했다고 CertiK는 말했습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>
@@ -286,7 +286,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-16 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt" class="news-title" target="_blank" rel="noopener noreferrer">ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt</a>
-<p class="news-desc">Anthropic's stock unlock and Nvidia's leadership drama drove trading on Decrypt, as Bitcoin and Ethereum edged higher and NEAR slid.</p>
+<p class="news-desc">Anthropic의 주식 잠금 해제와 엔비디아의 리더십 드라마는 비트코인과 이더리움이 상승하고 NEAR가 하락하면서 Decrypt의 거래를 주도했습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>
@@ -298,7 +298,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-16 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms" class="news-title" target="_blank" rel="noopener noreferrer">Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms</a>
-<p class="news-desc">Ethereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade.</p>
+<p class="news-desc">이더리움의 공동 창립자는 AI이 발전함에 따라 128비트 보안이 미래에도 보장되지 않을 수 있으며 결국 네트워크가 업그레이드되어야 한다고 말했습니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Decrypt</span>
 </div>
 </div>

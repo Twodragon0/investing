@@ -176,7 +176,7 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-16 - 주식 뉴스 요약 이�
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html" class="news-title" target="_blank" rel="noopener noreferrer">Nvidia’s Huang admitted to affairs with more foreign nationals, sources say</a>
-<p class="news-desc">Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.</p>
+<p class="news-desc">엔비디아 CEO 젠슨 황은 슬로베니아 출신 여성 1명, 대만 출신 여성 1명 등 최소 2명의 여성과의 성관계를 폭로했다고 소식통은 전했다.</p>
 <span class="source-tag" data-source-type="finance-media">CNBC Top News</span>
 </div>
 </div>
@@ -188,7 +188,7 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-16 - 주식 뉴스 요약 이�
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html" class="news-title" target="_blank" rel="noopener noreferrer">Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang</a>
-<p class="news-desc">Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.</p>
+<p class="news-desc">트럼프는 엔비디아 CEO 젠슨 황에 대한 혐의를 시진핑과 논의했으며 이 논란이 미국 경제에 해를 끼쳤다고 비난했다고 말했습니다.</p>
 <span class="source-tag" data-source-type="finance-media">CNBC Top News</span>
 </div>
 </div>
@@ -274,7 +274,7 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-16 - 주식 뉴스 요약 이�
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html" class="news-title" target="_blank" rel="noopener noreferrer">SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF</a>
-<p class="news-desc">The Securities and Exchange Commission told WisdomTree it can proceed with tokenization of a core U.S. stock market ETF without fear of enforcement.</p>
+<p class="news-desc">증권거래위원회는 WisdomTree에게 집행에 대한 두려움 없이 핵심 미국 주식 시장의 토큰화를 ETF 진행할 수 있다고 말했습니다.</p>
 <span class="source-tag" data-source-type="finance-media">CNBC Top News</span>
 </div>
 </div>
