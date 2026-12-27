@@ -28,34 +28,14 @@ image_alt: "소셜 미디어 동향 - 2026-12-27 - 소셜 미디어 뉴스 요�
 <div class="stat-item"><div class="stat-value">🟢 보통</div><div class="stat-label">시장 경계</div></div>
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 소셜 트렌드: 금리, 내년, 경제 관련 9건 포착</strong><ul><li>📊 <strong>매크로/금리</strong>: 금리, 내년 주목</li><li>🏛️ <strong>정치/정책</strong>: 이재명, 정론직격 주목</li></ul></div>
+
 ## 전체 뉴스 요약
 
-총 9건의 뉴스 중 **매크로/금리** 관련이 7건(78%)으로 압도적입니다. 거시경제 지표와 통화정책이 시장의 주요 변수로 작용하고 있습니다
+오늘 수집된 총 9건 중 텔레그램 0건, 소셜 0건, 정치·경제 9건으로 다양한 이슈가 주요 화제입니다.
 
-### 테마별 동향
-
-- **📊 매크로/금리** (7건): 금리, 내년, 경제 매크로 변수 (7건) — 금리·환율 방향성이 자산 배분에 핵심 변수입니다.
-- **🏛️ 정치/정책** (3건): 이재명, 정론직격, 공격하는 정치 이슈 (3건) — 정책 불확실성이 시장 방향성에 영향을 줄 수 있습니다.
-
-**리스크 수준 [MODERATE]**: 일부 주의 이벤트가 있으나, 전반적으로 안정적인 상황입니다.
-
-### 투자자 체크포인트
-
-- 정치·경제 9건
-
-
-<div class="theme-distribution">
-<div class="theme-row"><span class="theme-label">📊 매크로/금리</span><div class="bar-track"><div class="bar-fill-orange bar-fill" style="width:100%"></div></div><span class="theme-count">7건</span></div>
-<div class="theme-row"><span class="theme-label">🏛️ 정치/정책</span><div class="bar-track"><div class="bar-fill-blue bar-fill" style="width:43%"></div></div><span class="theme-count">3건</span></div>
-</div>
-
-*기사는 여러 테마에 중복 집계될 수 있음*
-
-
----
-
-<picture><source srcset="{{ '/assets/images/generated/news-briefing-social-2026-12-27.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/news-briefing-social-2026-12-27.png' | relative_url }}" alt="news-briefing" loading="lazy" decoding="async"></picture>
-
+**핵심 신호 정리**
+- 주요 테마: 다양한 이슈
+- 긴급 알림 없음에 대한 선별 모니터링
 
 ## 정치·경제 동향
 
