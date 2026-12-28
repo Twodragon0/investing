@@ -41,39 +41,12 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-28 - 암호화폐 뉴스 요
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 암호화폐 긴급: Hackers exploit Coinbase platform bug to steal ‘small amount’ of corporate cash, exchange says -. - 57건 분석</strong><ul><li>🏦 <strong>거래소</strong>: 26건 수집</li><li>🟠 <strong>비트코인</strong>: 비트코인, 달러 동향 주시</li><li>📈 <strong>가격/시장</strong>: 달러 동향 주시</li><li>🔴 <strong>보안/해킹</strong>: 8건 수집</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxPamR0THlXSk1PdWpScFBkS3dqMkRkeUxxelVQSGFiaFVEZ2VTZ3hWckNRRks3M3Jjd0xDYU5CZkJRTmpSYzlXMml0SWRIZnBUdDRMU3NoUjhKcEpfQzJfYXowT0Y4YjVUSC1WVVRneFpfQUVXeGU0RXVFLS16U2VZdmUtaUE0QVRtSHJQeS1WZzZSbGlCNURRcmJOQ19rZEVHUnBZNXBUZzBoYkJOVlhwdXZNLU52M0xrOThMREFKWHpkUQ?oc=5">Hackers exploit Coinbase platform bug to steal ‘small amount’ of corporate cash, exchange says - New York Post</a></li><li><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxPWnBNUUJ3bXZoRmtlcHMyakRaaEdjUlJ6WUtuM3FaZDhZLXFxLUlHRzQxYm9OajZaMUFFeDVhSmRvazFhXzlkaDlaTU9EZVhWcmliT3RjLXIzekxxZ3hza21MR0stRUl6aTVVazRHWExUUjNNWUFwWkY0X01nbHloTU1xeVNfSU0wR2I4a2ItT2swUUc5Ynk5TWJtOEFYMjNVQmVMa0Raa3NITGZIcXc?oc=5">Coinbase hit by Christmas Day hack via deposit bug</a></li><li><a href="https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852">Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data</a></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: Hackers exploit Coinbase platform bug to steal ‘small amount’ of corporate cash, exchange says -. 
-외 P0 긴급 이슈 3건이 추가 감지되었습니다. 총 57건의 뉴스 중 P1 주요 이슈도 2건 확인됩니다.
-
-### 테마별 동향
-
-- **🏦 거래소** (26건): binance, coinbase, christmas 관련 지표와 수급 흐름을 함께 확인하세요.
-- **🟠 비트코인** (16건): 비트코인, 달러, 코인리더스 가격 흐름과 온체인 지표 변화를 함께 확인하세요.
-- **📈 가격/시장** (16건): 달러, 암호화폐 가격 변동 (16건) — 거래량 대비 변동폭을 확인하고 진입 타이밍을 점검하세요.
-
-**리스크 수준 [CRITICAL]**: 시장 긴급 상황이 감지되었습니다. 포트폴리오 점검을 권고합니다.
-
-### 긴급 이슈
-
-- Hackers exploit Coinbase platform bug to steal ‘small amount’ of corporate cash, exchange says - New
-- Coinbase hit by Christmas Day hack via deposit bug
-- Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchai
-
-### 주요 이슈
-
-- US crypto regulation: The year in review and what’s at stake in 2027
-- 바이낸스 거래소에 새로운 Kuaishou Technology, Meituan 및 GraniteShares 2x Long NVDA 추가 ETF b
-
-### 투자자 체크포인트
-
-- **핫 키워드**: 비트코인, AI, 이더리움
-- **주요 출처**: Binance(35건), Google News KR(10건), Google News EN(9건)
-- 시장 영향 가능성이 있는 거래소 공지 8건 포함
-- 프로모션성 거래소 공지 6건 제외
-
-<picture><source srcset="{{ '/assets/images/generated/news-briefing-crypto-2026-12-28.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/news-briefing-crypto-2026-12-28.png' | relative_url }}" alt="news-briefing" loading="lazy" decoding="async"></picture>
-
+- 주요 테마: 🏦 거래소, 🟠 비트코인, 📈 가격/시장
+- 2026-12-28 암호화폐 시장 57건 분석 — 핵심 테마: 거래소, 비트코인, 가격/시장
+- *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스
 

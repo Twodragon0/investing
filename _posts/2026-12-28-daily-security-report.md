@@ -16,26 +16,6 @@ image_alt: "블록체인 보안 리포트 - 2026-12-28 - 보안 뉴스 요약 �
 
 블록체인 보안 9건 분석. 주목 사건: **[Security] Curve DEX exploit** / 보안 뉴스 헤드라인: Hackers Exploit Coinbase Deposit System in Cryptocurrency Fr.
 
-## 전체 뉴스 요약
-
-**긴급**: [Security] Curve DEX exploit 
-외 P0 긴급 이슈 8건이 추가 감지되었습니다. 총 9건의 뉴스 중 긴급 이슈를 중심으로 시장 움직임을 분석합니다.
-
-### 테마별 동향
-
-- **🔴 보안/해킹** (9건): exploit, security, validation 보안 사고가 보고되어, 관련 프로토콜·거래소의 대응을 주시하세요.
-- **🔷 이더리움** (7건): exploit, validation, coinbase 생태계 동향 (7건) — 가스비·TVL 변화를 함께 확인하세요.
-- **🏦 거래소** (2건): coinbase, exploit, deposit 관련 불확실성이 커지고 있어 리스크 관리에 유의하세요.
-
-### 긴급 이슈
-
-- [Security] BOSS Token exploit: Reentrancy
-- [보안] 코인베이스 악용: 입금 논리 결함
-
-### 투자자 체크포인트
-
-- 보안 사건 8건, 보안 뉴스 1건
-
 ## 핵심 요약
 
 - **보안 사고/뉴스**: 총 9건

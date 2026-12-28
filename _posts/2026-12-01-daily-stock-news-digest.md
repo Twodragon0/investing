@@ -35,10 +35,12 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-01 - 주식 뉴스 요약 이�
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FMjdaLWFQNHp2d3RaV0VHQW5VdzdNOW5YU19raHF3eUl3R1RaWE95YlBxSzYxZmZRZzhZeXpIbHJlNmYtSHpUZlR5Ym5lSy1JdTltb202RGFmN0RUNTlVLQ?oc=5">코스피 5,100선 돌파…삼성전자·SK하이닉스 급등에 매수 사이드카 발동 - KBC광주방송</a> <span class="p0-desc">코스피 5,100선 돌파…삼성전자·SK하이닉스 급등에 매수 사이드카 발동 KBC광주방송</span></li><li><a href="https://www.cnbc.com/2026/11/30/overwhelmed-cyber-firms-turn-away-hack-victims-as-ai-powered-attacks-surge.html">Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge</a></li><li><a href="https://www.sedaily.com/article/20120764">원달러 환율 13원 급락… 원엔은 19년만에 최저 [김혜란의 FX</a></li></ul></div>
 
 
+
 ## 전체 뉴스 요약
 
 - KOSPI 5,221.17 (+6.33%): 강한 상승세로 매수 심리가 우세합니다. 외국인·기관 순매수 여부를 확인할 필요가 있습니다.
 - KOSDAQ 736.55 (+3.69%). KOSDAQ이 KOSPI 대비 약세로, 대형주 중심의 안전 선호 흐름이 나타나고 있습니다.
+- 2026-12-01 주식 시장에서 159건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,221.17(+6.33%), KOSDAQ 736.55(+3.69%), USD/KRW 1,327.98(-0.38%).
 - *World Liberty Financial의 WLFI 토큰이 50% 이상 폭락한 후 대출 기관은 1억 500만 달러 규모의 1달러 풀에서 인출할 수 있는 금액이 10달러 미만이었습니다.*
 
 ## 테마별 주요 뉴스
