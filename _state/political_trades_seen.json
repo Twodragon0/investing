@@ -1,29 +1,5 @@
 {
   "seen": {
-    "18a2313dcbf5613166f101e4": "2026-11-28T17:44:10",
-    "94f030b35850aa0e12ddb70d": "2026-11-28T17:44:10",
-    "ffd5cf0dd7a732fd357ee3b1": "2026-11-28T17:44:10",
-    "3fbbbd434ef55be4c08d0ec5": "2026-11-28T17:44:10",
-    "5f28cec62e8a92889a205d35": "2026-11-28T17:44:10",
-    "f95cc6dd35451849e381ef95": "2026-11-28T17:44:10",
-    "68a2997e037362844aec256b": "2026-11-28T17:44:10",
-    "c456a721dd9ca32f4f9c7320": "2026-11-28T17:44:10",
-    "76f7a0071377e9d8531ae619": "2026-11-28T17:44:10",
-    "1568269e4f9292ab0623c043": "2026-11-28T17:44:10",
-    "aa429e163170f4a9164adaf3": "2026-11-28T17:44:10",
-    "a742500f4474e235ab6512a8": "2026-11-28T17:44:10",
-    "a621bf718bafaa0ffa07f4e7": "2026-11-28T17:44:10",
-    "054289b2ea0a20cbc25a318a": "2026-11-28T17:44:10",
-    "2b168bd6224ff4f362135340": "2026-11-28T17:44:10",
-    "c882c122e4d3b82fdd619f16": "2026-11-28T17:44:10",
-    "dd4c631cbbe857105bfcc916": "2026-11-28T17:44:10",
-    "9995a0d9f8ee9e27f84ec77f": "2026-11-28T17:44:10",
-    "9e4ca10ff2b36acadadd2f31": "2026-11-28T17:44:10",
-    "8db10d9f2fc9618de1de6543": "2026-11-28T17:44:10",
-    "8e0ba064e68af42acc347b47": "2026-11-28T17:44:10",
-    "e9243da20d585a3f942dfafa": "2026-11-28T17:44:10",
-    "1937d81faa22cb8c34eeae48": "2026-11-28T17:44:10",
-    "ae91c1fcb5a2ce553449e46b": "2026-11-28T17:44:10",
     "b33790eba94bb637f22c14ef": "2026-11-29T18:05:55",
     "341ab1ded6b1ee9fc8936c13": "2026-11-29T18:05:55",
     "102248f60a6e65cecb4a04a4": "2026-11-29T18:05:55",
@@ -979,7 +955,37 @@
     "359bd426c226fb6eab812acf": "2026-12-27T16:29:38",
     "4a328113729fd32e737c0ab7": "2026-12-27T16:29:38",
     "dce3f3bf585e9517d892bb47": "2026-12-27T16:29:38",
-    "a7306835f72ef3beca0c926e": "2026-12-27T16:29:38"
+    "a7306835f72ef3beca0c926e": "2026-12-27T16:29:38",
+    "eb1e10190999518a67a16cc9": "2026-12-28T20:17:04",
+    "5e32cde095ba4dbf69f0f8cd": "2026-12-28T20:17:04",
+    "5ddbbf164a45bda45376d8f5": "2026-12-28T20:17:04",
+    "54a4881b5590401ce8d8ad1d": "2026-12-28T20:17:04",
+    "bc4ed57969e2917a1e4e36cb": "2026-12-28T20:17:04",
+    "52e4230dc1e45fb590089f5c": "2026-12-28T20:17:04",
+    "3058818b49b01eff71806628": "2026-12-28T20:17:04",
+    "2991a25cafb21211a40b1de3": "2026-12-28T20:17:04",
+    "fd8146dc0928e1c04b14fb76": "2026-12-28T20:17:04",
+    "a7cd994f378fc1d7f14a1050": "2026-12-28T20:17:04",
+    "e85d18d58a543b8b51587f61": "2026-12-28T20:17:04",
+    "82eb0682f36566c1f9d31c7d": "2026-12-28T20:17:04",
+    "cc385c81ac251513df4094b9": "2026-12-28T20:17:04",
+    "97ee50207db43211b8793b80": "2026-12-28T20:17:04",
+    "19d324d2cf476b6543463417": "2026-12-28T20:17:04",
+    "58b2bba4b82fffce67f36c95": "2026-12-28T20:17:04",
+    "9911a17d125a0f7eac6696ee": "2026-12-28T20:17:04",
+    "1eb49a098a9410639216d55b": "2026-12-28T20:17:04",
+    "6c1d1ebcb34962b6839051ad": "2026-12-28T20:17:04",
+    "af48c6812aabee1156b52bf7": "2026-12-28T20:17:04",
+    "e8651c39c3f215ee59985387": "2026-12-28T20:17:04",
+    "7ab3d533b7b13ac9170e4547": "2026-12-28T20:17:04",
+    "26aae9b6bb3e89ded39d5509": "2026-12-28T20:17:04",
+    "b97002ad2b0af5a476171321": "2026-12-28T20:17:04",
+    "5d66383ed2b4811402ef5680": "2026-12-28T20:17:04",
+    "8e58bc2f87e2e44cac4a4d11": "2026-12-28T20:17:04",
+    "d9ad24d552b82d970f3cd1e6": "2026-12-28T20:17:04",
+    "5857aa94b8a1e9650b104880": "2026-12-28T20:17:04",
+    "c61531d8419e2dc2271b0cc1": "2026-12-28T20:17:04",
+    "5256d31a5f4a9b2dfc6d4de9": "2026-12-28T20:17:04"
   },
   "titles": [
     [
@@ -20981,6 +20987,130 @@
     [
       "정치인 거래정책 리포트 20261228",
       "2026-12-28"
+    ],
+    [
+      "pelosi family makes first bet on ai power stocks spending millions to build bloom energy position biggo finance",
+      "2026-12-29"
+    ],
+    [
+      "congresswoman bought and sold millions in stocks since 2019 and shes only just now sharing what she traded",
+      "2026-12-29"
+    ],
+    [
+      "mexico fund mxf 10 owner saba capital management bought 6972 shares for 140k at an average 2002 quantisnow",
+      "2026-12-29"
+    ],
+    [
+      "wix sec form 6k filed by wixcom ltd quantisnow",
+      "2026-12-29"
+    ],
+    [
+      "vrns sec form 25nse filed by varonis systems inc quantisnow",
+      "2026-12-29"
+    ],
+    [
+      "bnb standard bnc 10 owner yzilabs management bought 482694 shares for 141m at an average 291 quantisnow",
+      "2026-12-29"
+    ],
+    [
+      "avax one technology avx executive brady received 1599 shares quantisnow",
+      "2026-12-29"
+    ],
+    [
+      "tencent music entertainment group tme cfo hu sold 100331 american depositary shares for 105m at 1045 quantisnow",
+      "2026-12-29"
+    ],
+    [
+      "wgrx wellgistics health inc filed sec form 8k entry into a quantisnow",
+      "2026-12-29"
+    ],
+    [
+      "ms sec form fwp filed by morgan stanley quantisnow",
+      "2026-12-29"
+    ],
+    [
+      "htco sec form 6k filed by hightrend international group quantisnow",
+      "2026-12-29"
+    ],
+    [
+      "diamedica therapeutics dmac 10 owner trill bought 1562500 shares for 125m at 798 quantisnow",
+      "2026-12-29"
+    ],
+    [
+      "nami sec form 6k filed by jinxin technology holding company quantisnow",
+      "2026-12-29"
+    ],
+    [
+      "ss innovations international ssii director adams bought 1885 shares for 2356 at 125 quantisnow",
+      "2026-12-29"
+    ],
+    [
+      "ms sec form fwp filed by morgan stanley quantisnow",
+      "2026-12-29"
+    ],
+    [
+      "gyrodyne gyro 10 owner towerview bought 1215 shares for 5142 at an average 423 quantisnow",
+      "2026-12-29"
+    ],
+    [
+      "rime algorhythm holdings inc filed sec form 8k entry into a quantisnow",
+      "2026-12-29"
+    ],
+    [
+      "how the uschina trade truce grew out of tariff escalation",
+      "2026-12-29"
+    ],
+    [
+      "ecb interest rates february 2027 odds prediction market analysis cryptoslate",
+      "2026-12-29"
+    ],
+    [
+      "trump says fed a bigger enemy to us than china russia the hill",
+      "2026-12-29"
+    ],
+    [
+      "the federal reserve is the most dangerous enemy of the us trump says calling for lower rates",
+      "2026-12-29"
+    ],
+    [
+      "wall st week ahead investors eye fed minutes to close out volatile us stocks year",
+      "2026-12-29"
+    ],
+    [
+      "us bond market focus turns to fed minutes in last week of year",
+      "2026-12-29"
+    ],
+    [
+      "trump calls federal reserve americas most dangerous enemy newsweek",
+      "2026-12-29"
+    ],
+    [
+      "president donald trump just labeled the federal reserve as the countrys most dangerous enemy but fed chair kevin warsh has bigger problems to deal with the motley fool",
+      "2026-12-29"
+    ],
+    [
+      "gold price forecast why gold falls below 3600 as january fed rate hike bets rise with 3426 emerging the economic times",
+      "2026-12-29"
+    ],
+    [
+      "trump calls fed most dangerous enemy of the us american banker",
+      "2026-12-29"
+    ],
+    [
+      "한은 대내외 여건 따라 기준금리 인상 시기속도 결정 매일경제 마켓",
+      "2026-12-29"
+    ],
+    [
+      "한은 내년 물가 2 웃돌고 성장세 견조기준금리 결정에 집값도 변수 httpswwwppsskr",
+      "2026-12-29"
+    ],
+    [
+      "한은 물가 목표 웃돌지만 성장 견조기준금리 집값가계부채까지 본다 뉴스로드",
+      "2026-12-29"
+    ],
+    [
+      "정치인 거래정책 리포트 20261229",
+      "2026-12-29"
     ]
   ],
   "seen_urls": {}
