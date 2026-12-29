@@ -30,43 +30,14 @@ image_alt: "소셜 미디어 동향 - 2026-12-29 - 소셜 미디어 뉴스 요�
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 소셜 긴급: 증시분석] 외국인·기관 2조2천억원 샀는데 코스피 2.05% 급락…왜? - 강릉뉴스 - 30건 분석</strong><ul><li>📊 <strong>매크로/금리</strong>: 내년, 인상 주목</li><li>📈 <strong>가격/시장</strong>: 기관, 코스피 이슈 부각</li><li>🏛️ <strong>정치/정책</strong>: 트럼프 이슈 부각</li><li>🟠 <strong>비트코인</strong>: 고래 관련 2건</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE9SajBNWURoOHlyMzJoZTY3UEE2NzRGTG9VU3R3OUg0Tk40Unc1U1hmV3RwdFVtX2x5MldhTFRUQzZNazFsX2xvU1d6OWVBeXB6Z3NybGV1RlFySTBZa2tSdm5vcW85bzZnU3BMR1ZKMA?oc=5">증시분석] 외국인·기관 2조2천억원 샀는데 코스피 2.05% 급락…왜? - 강릉뉴스</a> <span class="p0-desc">[증시분석] 외국인·기관 2조2천억원 샀는데 코스피 2.05% 급락…왜? 강릉뉴스</span></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: 증시분석] 외국인·기관 2조2천억원 샀는데 코스피 2.05% 급락…왜? - 강릉뉴스 
-총 30건의 뉴스 중 긴급 이슈를 중심으로 시장 움직임을 분석합니다.
+오늘 수집된 총 30건 중 텔레그램 0건, 소셜 2건, 정치·경제 28건으로 다양한 이슈가 주요 화제입니다.
 
-### 테마별 동향
-
-- **📊 매크로/금리** (13건): 내년, 인상, 금리 거시경제 지표 발표에 따른 시장 변동성 확대에 대비하세요.
-- **📈 가격/시장** (19건): 기관, 코스피, 외국인 시장 흐름이 활발하며, 주요 가격대에서의 매물 분포를 살펴보세요.
-- **🏛️ 정치/정책** (8건): 트럼프, 통화정책 정치적 변수가 투자 심리에 작용하고 있어, 관련 섹터를 점검하세요.
-
-**리스크 수준 [ELEVATED]**: 주요 리스크 이벤트가 확인되었습니다. 시장 동향을 면밀히 주시하세요.
-
-### 긴급 이슈
-
-- 증시분석] 외국인·기관 2조2천억원 샀는데 코스피 2.05% 급락…왜? - 강릉뉴스
-
-### 투자자 체크포인트
-
-- 소셜 2건, 정치·경제 28건
-
-
-<div class="theme-distribution">
-<div class="theme-row"><span class="theme-label">📊 매크로/금리</span><div class="bar-track"><div class="bar-fill-orange bar-fill" style="width:68%"></div></div><span class="theme-count">13건</span></div>
-<div class="theme-row"><span class="theme-label">📈 가격/시장</span><div class="bar-track"><div class="bar-fill-blue bar-fill" style="width:100%"></div></div><span class="theme-count">19건</span></div>
-<div class="theme-row"><span class="theme-label">🏛️ 정치/정책</span><div class="bar-track"><div class="bar-fill-purple bar-fill" style="width:42%"></div></div><span class="theme-count">8건</span></div>
-<div class="theme-row"><span class="theme-label">🟠 비트코인</span><div class="bar-track"><div class="bar-fill-green bar-fill" style="width:11%"></div></div><span class="theme-count">2건</span></div>
-<div class="theme-row"><span class="theme-label">🏦 거래소</span><div class="bar-track"><div class="bar-fill-red bar-fill" style="width:11%"></div></div><span class="theme-count">2건</span></div>
-</div>
-
-*기사는 여러 테마에 중복 집계될 수 있음*
-
-
----
-
-<picture><source srcset="{{ '/assets/images/generated/news-briefing-social-2026-12-29.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/news-briefing-social-2026-12-29.png' | relative_url }}" alt="news-briefing" loading="lazy" decoding="async"></picture>
-
+**핵심 신호 정리**
+- 주요 테마: 다양한 이슈
+- 긴급 알림 1건에 대한 선별 모니터링
 
 ## 주요 소셜 미디어 트렌드
 

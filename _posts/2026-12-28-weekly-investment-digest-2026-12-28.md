@@ -54,9 +54,11 @@ image_alt: "주간 투자 다이제스트 - 2026년 12월 28일 - 시장 분석 
 - 2026-12-28 [암호화폐 시장 종합 리포트 - 2026-12-28 | Fear 16](/market-analysis/2026/12/28/daily-crypto-market-report/) -- 현재가 $0.124330, 24시간 -1.77% 하락, 7일 -5.08%. 시가총액 $4.58B
 - 2026-12-28 [WorldMonitor 글로벌 인텔리전스 브리핑 - 2026-12-28](/market-analysis/2026/12/28/daily-worldmonitor-briefing/) -- 2026-12-28 글로벌 핵심 이슈: Israel hits east Lebanon after strike kills Hezbollah leader (지정학/안보). WorldMonitor 연계 소스 기준 총…
 - 2026-12-28 [WorldMonitor 글로벌 인텔리전스 브리핑 - 2026-12-28](/market-analysis/2026/12/28/daily-worldmonitor-briefing/) -- 19 An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027 사회/기타 낮음 WorldMonitor/CNBC
-- 2026-12-28 [WorldMonitor 글로벌 인텔리전스 브리핑 - 2026-12-28](/market-analysis/2026/12/28/daily-worldmonitor-briefing/) -- 오늘의 글로벌 리스크 스냅샷 총 수집: 20건 핵심 테마: 사회/기타, 지정학/안보, 정책/법률 집중 출처: WorldMonitor/DW News
-- 2026-12-28 [주요 경제 캘린더 및 실적 일정 (2026-12-28)](/market-analysis/2026/12/28/fmp-economic-calendar/) -- 2026-12-28 오늘 일정 핵심: 주요 경제 이벤트 FOMC 회의록. 시장 지수 2종, 섹터 11개, 국채 금리 5개 만기, 경제 이벤트 1건(고·중간 중요도), 대형주 실적 1건, IPO 일정 5건을…
-- 2026-12-28 [주요 경제 캘린더 및 실적 일정 (2026-12-28)](/market-analysis/2026/12/28/fmp-economic-calendar/) -- Mon, 21 Dec 2026 17:22:25 GMT
+<div class="alert-box alert-info"><strong>오늘의 글로벌 리스크 스냅샷</strong><ul>
+<li>총 수집: N/A</li>
+<li>핵심 테마: N/A</li>
+<li>집중 출처: N/A</li>
+</ul></div>
 
 ## 암호화폐 뉴스 (8건)
 

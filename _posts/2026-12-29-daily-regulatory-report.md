@@ -29,32 +29,6 @@ image_alt: "글로벌 규제 동향 리포트 - 2026-12-29 - 규제 뉴스 요�
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 규제 긴급: 해킹-디지털자산 등 금융권 ‘새 리스크’ 대응 - 동아일보 - 7건 분석</strong><ul><li>🔵 <strong>규제/정책</strong>: 금융위, 코인 관련 5건</li><li>🏦 <strong>거래소</strong>: 상장, 심사 이슈 부각</li><li>📈 <strong>가격/시장</strong>: 추진, 디지털자산 관련 5건</li><li>🔴 <strong>보안/해킹</strong>: 디지털자산, 금융권 관련 1건</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE84ZnNSd1E2ZU5NMkFVVGdicVpLb3FJYWdJYzl3VDg2ZDJKSm44QjAxZzVNMGFJVW0taHh4bXBzZ2dxMXloUldqaGRUTkYwaHdlUTQ0R0F3T3pzU3F6QUVNVzJDelhZd9IBZkFVX3lxTE84ZnNSd1E2ZU5NMkFVVGdicVpLb3FJYWdJYzl3VDg2ZDJKSm44QjAxZzVNMGFJVW0taHh4bXBzZ2dxMXloUldqaGRUTkYwaHdlUTQ0R0F3T3pzU3F6QUVNVzJDelhZdw?oc=5">해킹-디지털자산 등 금융권 ‘새 리스크’ 대응 - 동아일보</a> <span class="p0-desc">해킹-디지털자산 등 금융권 ‘새 리스크’ 대응. 디지털 자산 보도.</span></li></ul></div>
 
-## 전체 뉴스 요약
-
-**긴급**: 해킹-디지털자산 등 금융권 ‘새 리스크’ 대응 - 동아일보 
-총 7건의 뉴스 중 P1 주요 이슈도 2건 확인됩니다.
-
-### 테마별 동향
-
-- **🔵 규제/정책** (5건): 금융위, 코인, 추진 정책 변화가 감지되어, 관련 자산 규제 리스크를 재점검하세요.
-- **🏦 거래소** (2건): 상장, 심사, 추진 관련 보도가 이어지고 있어 관련 포지션 점검이 필요합니다.
-- **📈 가격/시장** (5건): 추진, 디지털자산, 금융위 시장 흐름이 활발하며, 주요 가격대에서의 매물 분포를 살펴보세요.
-
-**리스크 수준 [MODERATE]**: 일부 주의 이벤트가 있으나, 전반적으로 안정적인 상황입니다.
-
-### 긴급 이슈
-
-- 해킹-디지털자산 등 금융권 ‘새 리스크’ 대응 - 동아일보
-
-### 주요 이슈
-
-- 금융당국, 가상자산 상장 심사에 양자컴퓨터 대응력 반영…법제화 추진 - 블루밍비트
-
-### 투자자 체크포인트
-
-- **주요 지역**: 한국 5건, 유럽 2건
-
-
 ## 핵심 요약
 - **총 수집 건수**: 7건
 - **한국**: 5건

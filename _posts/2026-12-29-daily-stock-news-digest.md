@@ -33,51 +33,13 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-29 - 주식 뉴스 요약 이�
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 주식 시장 긴급: Will the Stock Market Crash in 2027? What History Says. - 150건 분석</strong><ul><li>📈 <strong>가격/시장</strong>: 코스피, 코스닥 동향 주시</li><li>🤖 <strong>AI/기술</strong>: 삼성전자, 하이닉스 동향 주시</li><li>📊 <strong>매크로/금리</strong>: 환율, 연준 주목</li><li>🏦 <strong>거래소</strong>: IPO 이슈 부각</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNZHJEN1FUNGdBR3pUNk84LUVnSVFVNERlZ1A3eUFDM3MwRWpmYTNJS3A5MHE5ZzJTOGJmQlNLLWlGdGZLcWtydmh0cW41SXBVUVdWWUFIM1hreGc5OGZwTFNFQjJkaHUybWlxajNLSXF3WHRmSXFhWkVuUWYzdXlBZmRYYm4?oc=5">Will the Stock Market Crash in 2027? What History Says.</a></li><li><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTFB5V3BoLXhoREl0SWZHRHY1OFZEVlBvOTlsdkU2LU1LazFUX0p1Zlo0djZ5QnR5XzlFcHNRMHdyZDZ0QzVWWGw4czFKakZUbnhaS1gxb20yLWo3TkVkQWxndGFDVGxrZ3lyT2dob3o4YkvSAXRBVV95cUxPdHU3S0REcmNQSThRZk01dHE3XzZrQXkzOXl1TTM2a0FER1JFRkszSnBfbXBsRGMxZks1aFVWblN2STVEeXB1Wk5iWnNFVngxY0ljQncwUy1BUnZIVUhwN0JqanBCaENYaWYtenhZX3UxMmJBWA?oc=5">삼성전자·SK하이닉스 동반 급락…美 반도체 수출 규제 여파 - 산경투데이</a> <span class="p0-desc">삼성전자·SK하이닉스 동반 급락…美 반도체 수출 규제 여파 산경투데이</span></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: Will the Stock Market Crash in 2027? What History Says. 
-외 P0 긴급 이슈 1건이 추가 감지되었습니다. 총 150건의 뉴스 중 P1 주요 이슈도 12건 확인됩니다.
-
-### 테마별 동향
-
-- **📈 가격/시장** (38건): 코스피, 코스닥, 뉴스핌 가격 변동 (38건) — 거래량 대비 변동폭을 확인하고 진입 타이밍을 점검하세요.
-- **🤖 AI/기술** (17건): 삼성전자, 하이닉스, 반도체 테크 동향이 시장 주도주 교체에 영향을 줄 수 있습니다.
-- **📊 매크로/금리** (9건): 환율, 연준, 반도체 매크로 변수 (9건) — 금리·환율 방향성이 자산 배분에 핵심 변수입니다.
-
-**리스크 수준 [ELEVATED]**: 주요 리스크 이벤트가 확인되었습니다. 시장 동향을 면밀히 주시하세요.
-
-### 긴급 이슈
-
-- 2027년 주식시장은 폭락 될까요? 역사가 말하는 것.
-- 삼성전자·SK하이닉스 동반 급락…美 반도체 수출 규제 여파 - 산경투데이
-
-### 주요 이슈
-
-- 메모리 가격 정점 전망…삼성전자·SK하이닉스, 실적 고점은 다를까 - 톱스타뉴스
-- 삼성전자·SK하이닉스 주가 전망…코스피 배당락에 미국 쿠바 공습·반도체 규제 변수 - 톱스타뉴스
-- 62세를 뜻하는 사회보장국의 새 이름에는 경고 문구가 붙습니다. '최소' 청구액 c
-- 외 9건
-
-### 투자자 체크포인트
-
-- 한국 기사 67건, 글로벌 기사 83건 수집
-- 한국 지수: KOSPI 5,208.82(+1.41%), KOSDAQ 746.67(+1.53%), USD/KRW 1,336.28(-0.11%)
-
-
-<div class="theme-distribution">
-<div class="theme-row"><span class="theme-label">📈 가격/시장</span><div class="bar-track"><div class="bar-fill-orange bar-fill" style="width:100%"></div></div><span class="theme-count">38건</span></div>
-<div class="theme-row"><span class="theme-label">🤖 AI/기술</span><div class="bar-track"><div class="bar-fill-blue bar-fill" style="width:45%"></div></div><span class="theme-count">17건</span></div>
-<div class="theme-row"><span class="theme-label">📊 매크로/금리</span><div class="bar-track"><div class="bar-fill-purple bar-fill" style="width:24%"></div></div><span class="theme-count">9건</span></div>
-<div class="theme-row"><span class="theme-label">🏦 거래소</span><div class="bar-track"><div class="bar-fill-green bar-fill" style="width:24%"></div></div><span class="theme-count">9건</span></div>
-<div class="theme-row"><span class="theme-label">🔵 규제/정책</span><div class="bar-track"><div class="bar-fill-red bar-fill" style="width:24%"></div></div><span class="theme-count">9건</span></div>
-</div>
-
-*기사는 여러 테마에 중복 집계될 수 있음*
-
-<picture><source srcset="{{ '/assets/images/generated/market-snapshot-2026-12-29.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/market-snapshot-2026-12-29.png' | relative_url }}" alt="market-snapshot" loading="lazy" decoding="async"></picture>
-
-
----
+- KOSPI 5,208.82 (+1.41%): 소폭 상승하며 안정적 흐름을 보이고 있습니다. 거래량 동반 여부가 추세 지속의 열쇠입니다.
+- KOSDAQ 746.67 (+1.53%).
+- 2026-12-29 주식 시장에서 150건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,208.82(+1.41%), KOSDAQ 746.67(+1.53%), USD/KRW 1,336.28(-0.11%).
+- *오늘, 12월 28일 주식 시장: 쿠바와 새로운 AI 칩 수출 억제로 기술 The Motley Fool에 부담을 주면서 주식 하락*
 
 ## 테마별 주요 뉴스
 

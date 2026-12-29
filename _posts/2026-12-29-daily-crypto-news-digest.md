@@ -41,40 +41,13 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-29 - 암호화폐 뉴스 요
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 암호화폐 긴급: 코인 시황] 美 대중 반도체 규제에 쿠바 공습까지…비트코인 4만8000달러대로 급락 - 뉴스핌 - 87건 분석</strong><ul><li>🟠 <strong>비트코인</strong>: 비트코인, 하락 이슈 부각</li><li>🏦 <strong>거래소</strong>: 28건 수집</li><li>📈 <strong>가격/시장</strong>: 달러, 만달러 이슈 부각</li><li>🔴 <strong>보안/해킹</strong>: 11건 수집</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfWm1pNUEyd0lsRXh1UnFFWVRHQ1lONDU1VDgwbjBFcE04TUZiN1RjZU43VFJ3a3RjdnZNMzBwbFg4YkNhU3hzN3RmSFNYVW1ySDJTSEpnS3J3OHZj?oc=5">코인 시황] 美 대중 반도체 규제에 쿠바 공습까지…비트코인 4만8000달러대로 급락 - 뉴스핌</a> <span class="p0-desc">[코인 시황] 美 대중 반도체 규제에 쿠바 공습까지…비트코인 4만8000달러대로 급락 뉴스핌</span></li><li><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUcU1uRDN5bUVwN0JmM0ljZnpNUXdCUk1QaGE0QjBpUHl4bGdGbkt5Z1NvSjZkSnp0dDhvMlBDSmdmRXp5QVk0TUlTZ0FhY1dqemRNdjB6ak83NHc5eUhEVDl6b0Q0dw?oc=5">코인베이스, 성탄절 해킹 당해 8000만달러 규모 암호화폐 출금 - 디일렉</a> <span class="p0-desc">코인베이스, 성탄절 해킹 당해 8000만달러 규모 암호화폐 출금 디일렉</span></li><li><a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxQQnRmZS1RbkRWa2RVck1WNGJ0bmhyMVRVY29TOXBJdFhmRlNtZkhyaEVDVFdPZ25KV2lqSHJlX2FVbVljSDhXSTVmaWJweWRqV0Zad0tMTDV6NVE5ZjBuLU5ycVBlVVZWMlo3X3NQNTJsb3BiOWxjc1l1WmpWOFJvcnhQcVhEQ0x1em1vVk16SWhkNDVhYWtHbXBYWDFkMTh3WHVXY1VRMHdJdHZUUkxwdzl3Ym8?oc=5">Coinbase confirms Christmas Day theft, analysts estimate $87.5 million loss - Baltimore Sun</a></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: 코인 시황] 美 대중 반도체 규제에 쿠바 공습까지…비트코인 4만8000달러대로 급락 - 뉴스핌 
-외 P0 긴급 이슈 4건이 추가 감지되었습니다. 총 87건의 뉴스 중 P1 주요 이슈도 6건 확인됩니다.
-
-### 테마별 동향
-
-- **🟠 비트코인** (39건): 비트코인, 하락, 달러 관련 (39건) 보도 — 거래량과 펀딩비 추이에 주목할 구간입니다.
-- **🏦 거래소** (28건): binance, coinbase, christmas 이슈가 부각되며 해당 섹터의 단기 변동성 확대 가능성이 있습니다.
-- **📈 가격/시장** (23건): 달러, 만달러, 하락 시장 흐름이 활발하며, 주요 가격대에서의 매물 분포를 살펴보세요.
-
-**리스크 수준 [ELEVATED]**: 주요 리스크 이벤트가 확인되었습니다. 시장 동향을 면밀히 주시하세요.
-
-### 긴급 이슈
-
-- 코인 시황] 美 대중 반도체 규제에 쿠바 공습까지…비트코인 4만8000달러대로 급락 - 뉴스핌
-- 코인베이스, 성탄절 해킹 당해 8000만달러 규모 암호화폐 출금 - 디일렉
-- Coinbase confirms Christmas Day theft, analysts estimate $87.5 million loss - Baltimore Sun
-
-### 주요 이슈
-
-- Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses
-- 오늘 암호화폐 업계에서 일어난 일은 다음과 같습니다
-- 외 3건
-
-### 투자자 체크포인트
-
-- **핫 키워드**: 비트코인, AI, 이더리움
-- **주요 출처**: Binance(35건), Cointelegraph(15건), Google News KR(13건)
-- 시장 영향 가능성이 있는 거래소 공지 8건 포함
-- 프로모션성 거래소 공지 6건 제외
-
-<picture><source srcset="{{ '/assets/images/generated/news-briefing-crypto-2026-12-29.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/news-briefing-crypto-2026-12-29.png' | relative_url }}" alt="news-briefing" loading="lazy" decoding="async"></picture>
-
+- 총 **87건** 수집
+- 주요 테마: 🟠 비트코인, 🏦 거래소, 📈 가격/시장
+- 2026-12-29 암호화폐 핵심 뉴스: 중국 반도체 수출 규제 우려에 비트코인 4만8,400달러대로 하락 - Investing.com 한국어. 총 87건 분석, 핵심 테마는 비트코인, 거래소, 가격/시장입니다
+- *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스
 
