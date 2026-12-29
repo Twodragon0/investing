@@ -322,7 +322,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-29 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound" class="news-title" target="_blank" rel="noopener noreferrer">Ethereum L2 HPP to shut down mainnet, migrate to Base</a>
-<p class="news-desc">The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.</p>
+<p class="news-desc">House Party Protocol은 리소스를 애플리케이션 개발에 집중하는 데 따른 인프라 비용을 이유로 2027년 2월에 블록체인을 종료할 예정입니다.</p>
 <span class="source-tag" data-source-type="crypto-media">Cointelegraph</span>
 </div>
 </div>
