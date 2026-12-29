@@ -246,7 +246,7 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-28 - 암호화폐 뉴스 요
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856" class="news-title" target="_blank" rel="noopener noreferrer">North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ</a>
-<p class="news-desc">The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.</p>
+<p class="news-desc">보고서에 따르면 해커들은 OpenAI, Anthropic, 구글 등의 AI 모델을 사용하여 1,400명 이상의 피해자 중 화상 통화에서 가장할 사람을 결정하는 데 도움을 주었습니다.</p>
 <span class="source-tag" data-source-type="default">The Block</span>
 </div>
 </div>
