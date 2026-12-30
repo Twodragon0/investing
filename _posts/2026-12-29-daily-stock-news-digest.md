@@ -34,10 +34,12 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-29 - 주식 뉴스 요약 이�
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 주식 시장 긴급: Will the Stock Market Crash in 2027? What History Says. - 150건 분석</strong><ul><li>📈 <strong>가격/시장</strong>: 코스피, 코스닥 동향 주시</li><li>🤖 <strong>AI/기술</strong>: 삼성전자, 하이닉스 동향 주시</li><li>📊 <strong>매크로/금리</strong>: 환율, 연준 주목</li><li>🏦 <strong>거래소</strong>: IPO 이슈 부각</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNZHJEN1FUNGdBR3pUNk84LUVnSVFVNERlZ1A3eUFDM3MwRWpmYTNJS3A5MHE5ZzJTOGJmQlNLLWlGdGZLcWtydmh0cW41SXBVUVdWWUFIM1hreGc5OGZwTFNFQjJkaHUybWlxajNLSXF3WHRmSXFhWkVuUWYzdXlBZmRYYm4?oc=5">Will the Stock Market Crash in 2027? What History Says.</a></li><li><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTFB5V3BoLXhoREl0SWZHRHY1OFZEVlBvOTlsdkU2LU1LazFUX0p1Zlo0djZ5QnR5XzlFcHNRMHdyZDZ0QzVWWGw4czFKakZUbnhaS1gxb20yLWo3TkVkQWxndGFDVGxrZ3lyT2dob3o4YkvSAXRBVV95cUxPdHU3S0REcmNQSThRZk01dHE3XzZrQXkzOXl1TTM2a0FER1JFRkszSnBfbXBsRGMxZks1aFVWblN2STVEeXB1Wk5iWnNFVngxY0ljQncwUy1BUnZIVUhwN0JqanBCaENYaWYtenhZX3UxMmJBWA?oc=5">삼성전자·SK하이닉스 동반 급락…美 반도체 수출 규제 여파 - 산경투데이</a> <span class="p0-desc">삼성전자·SK하이닉스 동반 급락…美 반도체 수출 규제 여파 산경투데이</span></li></ul></div>
 
+
 ## 전체 뉴스 요약
 
 - KOSPI 5,208.82 (+1.41%): 소폭 상승하며 안정적 흐름을 보이고 있습니다. 거래량 동반 여부가 추세 지속의 열쇠입니다.
 - KOSDAQ 746.67 (+1.53%).
+- 2026-12-29 주식 시장에서 150건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,208.82(+1.41%), KOSDAQ 746.67(+1.53%), USD/KRW 1,336.28(-0.11%).
 - *오늘, 12월 28일 주식 시장: 쿠바와 새로운 AI 칩 수출 억제로 기술 The Motley Fool에 부담을 주면서 주식 하락*
 
 ## 테마별 주요 뉴스

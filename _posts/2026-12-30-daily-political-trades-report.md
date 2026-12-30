@@ -14,7 +14,6 @@ description: "하원의원은 2019년 이후 수백만 달러의 주식을 사�
 image_alt: "정치인 거래·정책 리포트 - 2026-12-30 - 정치인 거래 뉴스 요약 이미지"
 ---
 
-<picture><source srcset="{{ '/assets/images/generated/news-briefing-political-2026-12-30.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/news-briefing-political-2026-12-30.png' | relative_url }}" alt="news-briefing-political" loading="lazy" decoding="async"></picture>
 
 
 **2026-12-30** 정치권 핵심 이슈: **하원의원은 2019년 이후 수백만 달러의 주식을 사고 팔았으며 이제 막 거래한 금액을 공유하고 있습니다. - NewsBreak: 지역 뉴스 및 **. 미국 의회·SEC·행정부·중앙은행 거래·정책 이벤트 총 **20건** (미국 의회 거래 2건, SEC 내부자 거래 18건)을 종합 정리합니다
@@ -25,13 +24,11 @@ image_alt: "정치인 거래·정책 리포트 - 2026-12-30 - 정치인 거래 �
 
 <div class="alert-box alert-info"><strong>오늘의 핵심 키워드</strong>: **SEC(미국증권거래위원회)**(24회), **의회**(4회)</div>
 
+
 ## 전체 뉴스 요약
 
-오늘 정치인 거래·정책 분야에서 총 **20건**의 뉴스가 수집되었습니다. 세부 구성은 미국 의회 거래 2건, SEC 내부자 거래 18건입니다.
-
-**미국 의회 거래** 동향에서는 Congresswoman Bought and Sold Millions in Stocks Since 2019 and She’s Only Just Now Sharing What She Traded NewsBreak: Local News & Alerts 등이 보고되었습니다. 의원들의 주식 거래 패턴은 향후 입법 방향의 간접 신호로 해석될 수 있습니다.
-
----
+- 2026-12-30 정치권 핵심 이슈: 하원의원은 2019년 이후 수백만 달러의 주식을 사고 팔았으며 이제 막 거래한 금액을 공유하고 있습니다. - NewsBreak: 지역 뉴스 및 . 미국 의회·SEC·행정부·중앙은행 거래·정책 이벤트 총 20건 (미국 의회 거래 2건, SEC…
+- 1. 하원의원은 2019년 이후 수백만 달러의 주식을 사고 팔았으며 이제 막 거래한 금액을 공유하고 있습니다. - NewsBreak: 지역 뉴스 및 알림 하원의원은 2019년 이후 수백만 달러의 주식을 사고 팔았으며 이제 막 거래한 금액을 공유하고 있습니다.
 
 ## 1. 미국 의회 거래 동향
 

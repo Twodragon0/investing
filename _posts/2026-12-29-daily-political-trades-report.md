@@ -23,8 +23,11 @@ image_alt: "정치인 거래·정책 리포트 - 2026-12-29 - 정치인 거래 �
 <div class="alert-box alert-info"><strong>오늘의 핵심 키워드</strong>: **연준**(18회), **SEC(미국증권거래위원회)**(16회), **트럼프**(10회), **펠로시**(2회), **의회**(2회)</div>
 
 
+
 ## 전체 뉴스 요약
 
+- 2026-12-29 정치권 핵심 이슈: Pelosi 가족, AI 전력주에 첫 번째 베팅, Bloom Energy 포지션 구축을 위해 수백만 달러 투자 - BigGo Finance. 미국 의회·SEC·행정부·중앙은행 거래·정책 이벤트 총 30건 (미국 의회 거래 2건, SEC 내부자…
+- 1. Pelosi 가족, AI 전력주에 첫 번째 베팅, Bloom Energy 포지션 구축을 위해 수백만 달러 투자 - BigGo Finance Pelosi 가족은 AI 전력주에 첫 번째 베팅을 하고 Bloom Energy 포지션을 구축하기 위해 수백만 달러를 지출 BigGo…
 
 ## 1. 미국 의회 거래 동향
 
