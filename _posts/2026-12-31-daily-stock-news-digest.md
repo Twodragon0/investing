@@ -251,7 +251,7 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-31 - 주식 뉴스 요약 이�
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html" class="news-title" target="_blank" rel="noopener noreferrer">Bombshell court ruling takes down one of crypto’s hottest trades</a>
-<p class="news-desc">A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.</p>
+<p class="news-desc">파생상품 세계에서 가장 큰 시장 구조 이야기는 화요일 연방 판사가 Kalshi, Coinbase 및 Kraken 지원 거래소 Binomial에서 단일 주식 무기한 거래를 중단하라고 명령하면서 화요일 연말에 큰 충격을 받았습니다. 이번 판결은 또한 가장 인기 있는 토큰 중 하나를 무너뜨렸습니다.</p>
 <span class="source-tag" data-source-type="finance-media">CNBC Top News</span>
 </div>
 </div>
@@ -300,7 +300,7 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-31 - 주식 뉴스 요약 이�
 <div class="news-card-body">
 <span class="news-severity news-severity-med">MED</span>
 <a href="https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html" class="news-title" target="_blank" rel="noopener noreferrer">How Trump is wielding Venezuela's oil to push for regime change in Cuba</a>
-<p class="news-desc">Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data.</p>
+<p class="news-desc">도널드 트럼프 대통령은 미국이 베네수엘라의 니콜라스 마두로 전 대통령을 전복시킨 후 부과된 사실상의 석유 봉쇄로 인해 쿠바 정부가 붕괴될 것이라고 장담하고 있습니다. 미국</p>
 <span class="source-tag" data-source-type="finance-media">CNBC Top News</span>
 </div>
 </div>
@@ -312,7 +312,7 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-31 - 주식 뉴스 요약 이�
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html" class="news-title" target="_blank" rel="noopener noreferrer">Trump's Cuba strikes raise stakes for Rubio in 2028</a>
-<p class="news-desc">JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.</p>
+<p class="news-desc">JD 밴스의 2028년 대선 여론조사 선두는 이란 전쟁, GOP 중간 손실 및 Donald 트럼프의 MAGA 운동 내 분열로 인해 좁아졌습니다.</p>
 <span class="source-tag" data-source-type="finance-media">CNBC Top News</span>
 </div>
 </div>
@@ -324,7 +324,7 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-31 - 주식 뉴스 요약 이�
 <div class="news-card-body">
 <span class="news-severity news-severity-high">HIGH</span>
 <a href="https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html" class="news-title" target="_blank" rel="noopener noreferrer">Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes</a>
-<p class="news-desc">"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen," Trump said.</p>
+<p class="news-desc">트럼프는 "우리는 자유로운 쿠바를 보고 싶습니다. 그런 일이 일어날 것이라고 생각합니다. 빠르면 좋겠습니다. 빠르지 않더라도 상관없습니다. 그런 일이 일어날 것입니다"라고 말했습니다.</p>
 <span class="source-tag" data-source-type="finance-media">CNBC Top News</span>
 </div>
 </div>
