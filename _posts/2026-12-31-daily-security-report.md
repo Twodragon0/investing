@@ -16,29 +16,6 @@ description: "보안 알림: 블록체인 보안 리포트. 주요 보안 사고
 
 블록체인 보안 14건 분석. 주목 사건: **[Security] Bittensor stops producing blocks amid suspected c**.
 
-## 전체 뉴스 요약
-
-**긴급**: [Security] Bittensor stops producing blocks amid suspected crypto exploit 
-외 P0 긴급 이슈 11건이 추가 감지되었습니다. 총 14건의 뉴스 중 긴급 이슈를 중심으로 시장 움직임을 분석합니다.
-
-### 테마별 동향
-
-- **🔴 보안/해킹** (14건): security, exploit, suspected 보안 이슈 (14건) — 해킹·사기 사건이 시장 신뢰에 미칠 영향을 확인하세요.
-- **🔷 이더리움** (5건): exploit, coinbase, accounting 네트워크 업데이트와 L2 확장이 가격에 미칠 영향을 주시하세요.
-- **🏦 거래소** (3건): coinbase, operations, christmas 관련 불확실성이 커지고 있어 리스크 관리에 유의하세요.
-
-**리스크 수준 [CRITICAL]**: 시장 긴급 상황이 감지되었습니다. 포트폴리오 점검을 권고합니다.
-
-### 긴급 이슈
-
-- [Security] Bittensor stops producing blocks amid suspected crypto exploit
-- [Security] Coinbase confirms $87.5M loss from Christmas Day exploit
-- [보안] 솔라나 대출 기관 AI 보안 위험을 언급하여 악용 후 종료하도록 저장
-
-### 투자자 체크포인트
-
-- 보안 사건 14건, 보안 뉴스 0건
-
 ## 핵심 요약
 
 - **보안 사고/뉴스**: 총 14건

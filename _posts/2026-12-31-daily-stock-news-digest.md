@@ -33,51 +33,13 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-31 - 주식 뉴스 요약 이�
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 주식 시장 긴급: 증시 헤드라인] 삼성전자·SK하이닉스 반등 하루 만에 또 긴장…美 마이크론 4.54% 급락 - 데일리25 - 184건 분석</strong><ul><li>📈 <strong>가격/시장</strong>: 코스피, 삼성전자 주목</li><li>📊 <strong>매크로/금리</strong>: 연준, 국채 이슈 부각</li><li>🤖 <strong>AI/기술</strong>: 반도체 동향 주시</li><li>🏦 <strong>거래소</strong>: IPO 동향 주시</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE14SnVFUm5GQ3czT2dtRkFNYnVMVnh1eUlIT2hiaU9oUVgzcmhiRlR0Tkt1c2N2RFdReGkyZmw5NURUQXpFTThpMlhCMHRZeTNpMFFSdzNFanVPMVo0ODlkaFJuNnhYR0htVm8tUnh3?oc=5">증시 헤드라인] 삼성전자·SK하이닉스 반등 하루 만에 또 긴장…美 마이크론 4.54% 급락 - 데일리25</a> <span class="p0-desc">[증시 헤드라인] 삼성전자·SK하이닉스 반등 하루 만에 또 긴장…美 마이크론 4.54% 급락 데일리25</span></li><li><a href="https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html">Google says the Gemini hack was material. It hasn’t said why</a></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: 증시 헤드라인] 삼성전자·SK하이닉스 반등 하루 만에 또 긴장…美 마이크론 4.54% 급락 - 데일리25 
-외 P0 긴급 이슈 1건이 추가 감지되었습니다. 총 184건의 뉴스 중 P1 주요 이슈도 15건 확인됩니다.
-
-### 테마별 동향
-
-- **📈 가격/시장** (40건): 코스피, 삼성전자, 하이닉스 가격 변동 (40건) — 거래량 대비 변동폭을 확인하고 진입 타이밍을 점검하세요.
-- **📊 매크로/금리** (32건): 연준, 국채 매크로 변수 (32건) — 금리·환율 방향성이 자산 배분에 핵심 변수입니다.
-- **🤖 AI/기술** (20건): 반도체, 삼성전자 기술 이슈 (20건) — 반도체·AI 섹터 실적 영향과 밸류에이션을 점검하세요.
-
-**리스크 수준 [ELEVATED]**: 주요 리스크 이벤트가 확인되었습니다. 시장 동향을 면밀히 주시하세요.
-
-### 긴급 이슈
-
-- 증시 헤드라인] 삼성전자·SK하이닉스 반등 하루 만에 또 긴장…美 마이크론 4.54% 급락 - 데일리25
-- Google says the Gemini hack was material. It hasn’t said why
-
-### 주요 이슈
-
-- 4분기 실적 증가세 전망에도 삼성전자·SK하이닉스, 올 마지막 거래일 동반 '약세' - CNews
-- Snap agrees to pay up to $500 million in settlement with state AGs over child so
-- Fundstrat’s Tom Lee says the Fed could be less hawkish than Wall Street thinks i
-- 외 12건
-
-### 투자자 체크포인트
-
-- 한국 기사 59건, 글로벌 기사 125건 수집
-- 한국 지수: KOSPI 5,177.80(-0.91%), KOSDAQ 779.11(+2.74%), USD/KRW 1,335.65(+0.32%)
-
-
-<div class="theme-distribution">
-<div class="theme-row"><span class="theme-label">📈 가격/시장</span><div class="bar-track"><div class="bar-fill-orange bar-fill" style="width:100%"></div></div><span class="theme-count">40건</span></div>
-<div class="theme-row"><span class="theme-label">📊 매크로/금리</span><div class="bar-track"><div class="bar-fill-blue bar-fill" style="width:80%"></div></div><span class="theme-count">32건</span></div>
-<div class="theme-row"><span class="theme-label">🤖 AI/기술</span><div class="bar-track"><div class="bar-fill-purple bar-fill" style="width:50%"></div></div><span class="theme-count">20건</span></div>
-<div class="theme-row"><span class="theme-label">🏦 거래소</span><div class="bar-track"><div class="bar-fill-green bar-fill" style="width:20%"></div></div><span class="theme-count">8건</span></div>
-<div class="theme-row"><span class="theme-label">🏛️ 정치/정책</span><div class="bar-track"><div class="bar-fill-red bar-fill" style="width:15%"></div></div><span class="theme-count">6건</span></div>
-</div>
-
-*기사는 여러 테마에 중복 집계될 수 있음*
-
-<picture><source srcset="{{ '/assets/images/generated/market-snapshot-2026-12-31.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/market-snapshot-2026-12-31.png' | relative_url }}" alt="market-snapshot" loading="lazy" decoding="async"></picture>
-
-
----
+- KOSPI 5,177.80 (-0.91%): 소폭 조정 중이나 기술적 지지선 부근에서 반등 가능성이 있습니다.
+- KOSDAQ 779.11 (+2.74%). KOSDAQ이 KOSPI 대비 강세로, 중소형주·성장주 선호 심리가 반영됩니다.
+- 2026-12-31 주식 시장에서 184건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,177.80(-0.91%), KOSDAQ 779.11(+2.74%), USD/KRW 1,335.65(+0.32%).
+- *A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and.*
 
 ## 테마별 주요 뉴스
 

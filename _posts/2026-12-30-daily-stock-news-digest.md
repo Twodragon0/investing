@@ -34,10 +34,12 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-30 - 주식 뉴스 요약 이�
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 주식 시장 긴급: 삼성전자·SK하이닉스 동반 급락…美 반도체 수출 규제 여파 - 산경투데이 - 184건 분석</strong><ul><li>📈 <strong>가격/시장</strong>: 코스피, 코스닥 동향 주시</li><li>📊 <strong>매크로/금리</strong>: 국채, 연준 동향 주시</li><li>🤖 <strong>AI/기술</strong>: 반도체, 삼성전자 동향 주시</li><li>🏦 <strong>거래소</strong>: IPO 주목</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTFB5V3BoLXhoREl0SWZHRHY1OFZEVlBvOTlsdkU2LU1LazFUX0p1Zlo0djZ5QnR5XzlFcHNRMHdyZDZ0QzVWWGw4czFKakZUbnhaS1gxb20yLWo3TkVkQWxndGFDVGxrZ3lyT2dob3o4YkvSAXRBVV95cUxPdHU3S0REcmNQSThRZk01dHE3XzZrQXkzOXl1TTM2a0FER1JFRkszSnBfbXBsRGMxZks1aFVWblN2STVEeXB1Wk5iWnNFVngxY0ljQncwUy1BUnZIVUhwN0JqanBCaENYaWYtenhZX3UxMmJBWA?oc=5">삼성전자·SK하이닉스 동반 급락…美 반도체 수출 규제 여파 - 산경투데이</a> <span class="p0-desc">삼성전자·SK하이닉스 동반 급락…美 반도체 수출 규제 여파 산경투데이</span></li><li><a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxPbXIyMEFoTzVMOTZWQzRMLUVqVGRZU3hKY18xZWJFQUhrenRKc0lIaUlmMnplUllCcTVDTUpGWE1oUVpLVlBmMnlHb3o3eFgtLVpMRTM0OW9QU3ZZSzM3d3YxTW5Ub2poRVZzZ1VNRFNSd2VYZktFUldtOHhLdFN5elhyb3BzMHhKNkMtNllWc0piQnpiY2hCbFFURGlPRGlGOXpzQg?oc=5">Will the stock market crash at last in 2027? - The Economist</a></li><li><a href="https://www.hankyung.com/article/202612299084i">해킹 피해 땐 못 받은 위자료…통신사에 이메일 보냈더니 70만원</a></li></ul></div>
 
+
 ## 전체 뉴스 요약
 
 - KOSPI 5,238.44 (+1.98%): 강한 상승세로 매수 심리가 우세합니다. 외국인·기관 순매수 여부를 확인할 필요가 있습니다.
 - KOSDAQ 761.80 (+3.59%). KOSDAQ이 KOSPI 대비 강세로, 중소형주·성장주 선호 심리가 반영됩니다.
+- 2026-12-30 주식 시장에서 184건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,238.44(+1.98%), KOSDAQ 761.80(+3.59%), USD/KRW 1,332.03(-0.45%).
 - *오늘, 12월 28일 주식 시장: 쿠바와 새로운 AI 칩 수출 억제로 기술 The Motley Fool에 부담을 주면서 주식 하락*
 
 ## 테마별 주요 뉴스

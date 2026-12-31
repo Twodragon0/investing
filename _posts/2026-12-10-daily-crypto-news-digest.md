@@ -43,10 +43,12 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-10 - 암호화폐 뉴스 요
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud">비트코인 후원자가 FUD로 FUD에 맞서 싸우면서 Cloudflare 주식 슬라이드</a> <span class="p0-desc">Crypto Twitter는 Cloudflare에게 CEO Matthew Prince에게 자신의 약을 맛보게 하여 회사 주식이 개장 전에 5% 이상 하락하자 가짜 해킹 소문을 퍼뜨.</span></li><li><a href="https://decrypt.co/384859/binance-hack-pushed-crypto-up-the-agenda-says-global-watchdog-fatf">바이낸스 글로벌 감시 FATF는 해킹으로 암호화폐를 '의제'로 밀어 넣었다고 말합니다.</a> <span class="p0-desc">FATF의 자일스 톰슨(Giles Thomson) 회장은 감시단이 아직 암호화폐 표준을 시행하지 않은 국가에 대해 "간단하고 예리한 검토"를 시작했다고 말했습니다.</span></li><li><a href="https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound">비트코인은 시장이 연준 금리 결정을 기다리면서 $50,000를 회수합니다.</a> <span class="p0-desc">비트코인은 구매자들이 $51,570의 실현 가격을 되찾기 위해 주말 최저치에서 $10,000를 반등했습니다.</span></li></ul></div>
 
 
+
 ## 전체 뉴스 요약
 
 - 총 **91건** 수집
 - 주요 테마: 🟠 비트코인, 🏦 거래소, 📈 가격/시장
+- 2026-12-10 암호화폐 핵심 뉴스: EU, 러시아 제재 패키지에서 암호화폐 거래소 KuCoin 금지 제안, 문서에 나와 있음. 총 91건 분석, 핵심 테마는 비트코인, 거래소, 가격/시장입니다
 - *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스

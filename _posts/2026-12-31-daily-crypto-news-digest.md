@@ -41,41 +41,13 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-31 - 암호화폐 뉴스 요
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 암호화폐 긴급: Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug - 98건 분석</strong><ul><li>🟠 <strong>비트코인</strong>: 비트코인, 달러 동향 주시</li><li>🏦 <strong>거래소</strong>: 35건 수집</li><li>📈 <strong>가격/시장</strong>: 달러, 암호화폐 관련 25건</li><li>🔵 <strong>규제/정책</strong>: 22건 수집</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug">Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug</a></li><li><a href="https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss">코인베이스 분석가들은 해커가 19개월 동안 준비하여 8,700만 달러를 훔쳤다고 말합니다.</a> <span class="p0-desc">분석 회사인 BitOK는 크리스마스 익스플로잇 배후에서 340개의 테스트 작업과 최소 57개의 코인베이스 계정을 추적했습니다. 거래소는 얼마나 손실을 입었는지 밝히지 않았습니다.</span></li><li><a href="https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model">FBI, 구글의 가장 강력한 AI 모델에서 코드를 훔친 해킹 조사</a> <span class="p0-desc">구글은 해커가 크리스마스에 두 개의 Gemini 모델에서 코드를 훔쳤다는 것을 확인했지만 공격자가 누군가가 독립적으로 이를 다시 만들 수 있는 가중치를 얻었는지 여부는 밝히지 않았.</span></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug 
-외 P0 긴급 이슈 6건이 추가 감지되었습니다. 총 98건의 뉴스 중 P1 주요 이슈도 10건 확인됩니다.
-
-### 테마별 동향
-
-- **🟠 비트코인** (40건): 비트코인, 달러, 코인리더스 심리 지표가 변동 중이며, 주요 지지·저항선 근접 여부를 점검하세요.
-- **🏦 거래소** (35건): coinbase, perpetuals, christmas 이슈가 부각되며 해당 섹터의 단기 변동성 확대 가능성이 있습니다.
-- **📈 가격/시장** (25건): 달러, 암호화폐, 상승 가격 변동 (25건) — 거래량 대비 변동폭을 확인하고 진입 타이밍을 점검하세요.
-
-**리스크 수준 [CRITICAL]**: 시장 긴급 상황이 감지되었습니다. 포트폴리오 점검을 권고합니다.
-
-### 긴급 이슈
-
-- Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug
-- 코인베이스 분석가들은 해커가 19개월 동안 준비하여 8,700만 달러를 훔쳤다고 말합니다.
-- FBI, 구글의 가장 강력한 AI 모델에서 코드를 훔친 해킹 조사
-
-### 주요 이슈
-
-- 비트코인 4만8600달러대 소폭 상승…미 국채 금리·ETF 자금 유출 부담 - Investing.com 한국어
-- Kyrgyzstan Targets Sanctions Evasion With Company Closures and Tighter Cryptocur
-- CFTC 주식 범죄, 판사 규칙, Kalshi 중단 및 코인베이스 베팅 승인이 과도함
-- 외 7건
-
-### 투자자 체크포인트
-
-- **핫 키워드**: 비트코인, AI, 이더리움
-- **주요 출처**: Binance(35건), Decrypt(15건), Cointelegraph(15건)
-- 시장 영향 가능성이 있는 거래소 공지 8건 포함
-- 프로모션성 거래소 공지 6건 제외
-
-<picture><source srcset="{{ '/assets/images/generated/news-briefing-crypto-2026-12-31.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/news-briefing-crypto-2026-12-31.png' | relative_url }}" alt="news-briefing" loading="lazy" decoding="async"></picture>
-
+- 총 **98건** 수집
+- 주요 테마: 🟠 비트코인, 🏦 거래소, 📈 가격/시장
+- 2026-12-31 암호화폐 핵심 뉴스: 코인시황] 비트코인, 4만8000달러선 회복…"폭등의 시대 저무나" - 뉴스핌. 총 98건 분석, 핵심 테마는 비트코인, 거래소, 가격/시장입니다
+- *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스
 
