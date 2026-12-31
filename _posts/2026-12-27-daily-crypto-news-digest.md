@@ -43,11 +43,9 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-27 - 암호화폐 뉴스 요
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound">코인베이스는 크리스마스에 악용을 확인하고 사용자 자금은 안전하다고 말합니다.</a> <span class="p0-desc">코인베이스는 예금 처리 버그로 인해 기업 현금이 도난당했지만 공격자들은 기업 시스템이나 고객 계정에 접근하지 못했다고 말했습니다.</span></li><li><a href="https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound">Butter Network는 익스플로잇 손실이 300만 달러에 달하므로 사용자에게 토큰 승인을 취소할 것을 촉구합니다.</a> <span class="p0-desc">Butter Network와 관련된 스마트 계약 악용으로 인해 암호화폐 지갑에서 약 320만 달러가 유출되었습니다.</span></li><li><a href="https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061">2026년 암호화폐의 12가지 가장 큰 이야기: 비트코인의 하락장부터 Strategy의 BTC 판매, 토큰화된 주식 및 63억 달러 규모의 바이낸스 해킹까지</a> <span class="p0-desc">이번 크리스마스에는 비트코인의 침체부터 음반 해킹까지 2026년 암호화폐 산업을 정의한 가장 큰 12가지 이야기를 되돌아봅니다.</span></li></ul></div>
 
 
-
 ## 전체 뉴스 요약
 
 - 주요 테마: 🟠 비트코인, 🏦 거래소, 📈 가격/시장
-- 2026-12-27 암호화폐 시장 68건 분석 — 핵심 테마: 비트코인, 거래소, 가격/시장
 - *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스

@@ -23,10 +23,8 @@ image_alt: "정치인 거래·정책 리포트 - 2026-12-26 - 정치인 거래 �
 <div class="alert-box alert-info"><strong>오늘의 핵심 키워드</strong>: **트럼프**(10회), **펠로시**(4회), **의회**(4회), **내부자**(4회), **SEC(미국증권거래위원회)**(2회)</div>
 
 
-
 ## 전체 뉴스 요약
 
-- 2026-12-26 미국 의회·SEC·행정부 정치인 거래 및 정책 이벤트 — 총 20건 — 미국 의회 거래 3건, SEC 내부자 거래 8건, 트럼프 정책 7건, 중앙은행 2건
 - 1. New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once - 24/7 Wall St.
 
 ## 1. 미국 의회 거래 동향

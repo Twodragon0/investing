@@ -38,7 +38,6 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-31 - 주식 뉴스 요약 이�
 
 - KOSPI 5,177.80 (-0.91%): 소폭 조정 중이나 기술적 지지선 부근에서 반등 가능성이 있습니다.
 - KOSDAQ 779.11 (+2.74%). KOSDAQ이 KOSPI 대비 강세로, 중소형주·성장주 선호 심리가 반영됩니다.
-- 2026-12-31 주식 시장에서 184건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,177.80(-0.91%), KOSDAQ 779.11(+2.74%), USD/KRW 1,335.65(+0.32%).
 - *A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and.*
 
 ## 테마별 주요 뉴스
