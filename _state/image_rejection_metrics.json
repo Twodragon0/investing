@@ -4,7 +4,7 @@
     "bad_image": {
       "buckets": {
         "ext:gif": 2717,
-        "default-image": 2282,
+        "default-image": 2290,
         "ext:ico": 196,
         "placeholder": 561,
         "ext:svg": 164,
@@ -19,5 +19,5 @@
     }
   },
   "since": "2026-04-23T08:54:23",
-  "last_seen": "2026-12-31T02:00:25"
+  "last_seen": "2026-12-31T02:36:26"
 }
