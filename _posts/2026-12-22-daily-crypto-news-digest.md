@@ -43,12 +43,10 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-22 - 암호화폐 뉴스 요
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE52Nm01WEVuYm9OcW5ITUdIenNnLWFsTjJHRGs5MmVYV1RRYVpVWW0wdGh1QktJakVPXzE2YkJpQnZjRmJqb3NOSXJkc29ETjNDTEliRldvd0lwQQ?oc=5">"비트코인 3개 중 1개 해킹 위험권"…'디지털 金' 신화 뒤흔드는 AI</a> <span class="p0-desc">"비트코인 3개 중 1개 해킹 위험권"…'디지털 金' 신화 뒤흔드는 AI 한국경제</span></li><li><a href="https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245">공격자는 DOGE.gay 브리지에서 29억 개의 가짜 DOGE을 주조하고 500만 달러를 가지고 떠났습니다.</a> <span class="p0-desc">이 익스플로잇은 공격자가 막대한 양의 지원되지 않는 토큰을 발행하고 이를 실제 암호화폐로 판매하는 것을 본 브리지에 대한 최근 일련의 공격에 합류합니다.</span></li></ul></div>
 
 
-
 ## 전체 뉴스 요약
 
 - 총 **87건** 수집
 - 주요 테마: 🟠 비트코인, 🏦 거래소, 📈 가격/시장
-- 2026-12-22 암호화폐 핵심 뉴스: 유휴 상태의 Nomura Crypto 팀은 은행이 거래를 보류함에 따라 Padel을 플레이합니다.. 총 87건 분석, 핵심 테마는 비트코인, 거래소, 가격/시장입니다
 - *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스

@@ -43,12 +43,10 @@ image_alt: "암호화폐 뉴스 브리핑 - 2026-12-30 - 암호화폐 뉴스 요
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rV3YyU2JpX3V0blhGaWdZMlRpRFY2RDRJU0h4bHhCeDZKbjA4NWV0QzdvMDRlQUptY1I4RjFJVGN1Nk8yS0lOeWVvck1nd01CVnJwdTZxMkdQNk1ZTURzbA?oc=5">코인베이스의 크리스마스 해킹으로 비트코인의 보안에 대한 두려움이 다시 불붙었습니다. - MSN</a> <span class="p0-desc">코인베이스의 크리스마스 해킹으로 인해 비트코인의 보안에 대한 우려 MSN</span></li><li><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfWm1pNUEyd0lsRXh1UnFFWVRHQ1lONDU1VDgwbjBFcE04TUZiN1RjZU43VFJ3a3RjdnZNMzBwbFg4YkNhU3hzN3RmSFNYVW1ySDJTSEpnS3J3OHZj?oc=5">코인 시황] 美 대중 반도체 규제에 쿠바 공습까지…비트코인 4만8000달러대로 급락 - 뉴스핌</a> <span class="p0-desc">[코인 시황] 美 대중 반도체 규제에 쿠바 공습까지…비트코인 4만8000달러대로 급락 뉴스핌</span></li><li><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUcU1uRDN5bUVwN0JmM0ljZnpNUXdCUk1QaGE0QjBpUHl4bGdGbkt5Z1NvSjZkSnp0dDhvMlBDSmdmRXp5QVk0TUlTZ0FhY1dqemRNdjB6ak83NHc5eUhEVDl6b0Q0dw?oc=5">코인베이스, 성탄절 해킹 당해 8000만달러 규모 암호화폐 출금 - 디일렉</a> <span class="p0-desc">코인베이스, 성탄절 해킹 당해 8000만달러 규모 암호화폐 출금 디일렉</span></li></ul></div>
 
 
-
 ## 전체 뉴스 요약
 
 - 총 **98건** 수집
 - 주요 테마: 🟠 비트코인, 🏦 거래소, 📈 가격/시장
-- 2026-12-30 암호화폐 핵심 뉴스: 의견 | 트럼프가 실수로 암호화폐에 대해 소송을 제기함 - The Washington Post. 총 98건 분석, 핵심 테마는 비트코인, 거래소, 가격/시장입니다
 - *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스
