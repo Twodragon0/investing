@@ -16,29 +16,6 @@ description: "보안 알림: 블록체인 보안 리포트. 주요 보안 사고
 
 블록체인 보안 19건 분석. 주목 사건: **[Security] A serial hacker? Bittensor attacker’s wallets lin** / 보안 뉴스 헤드라인: Chainalysis links Bittensor’s $37M TAO hack to at least six.
 
-## 전체 뉴스 요약
-
-**긴급**: [Security] Bittensor co-founder pledges to repay users after $39M hack 
-외 P0 긴급 이슈 15건이 추가 감지되었습니다. 총 19건의 뉴스 중 긴급 이슈를 중심으로 시장 움직임을 분석합니다.
-
-### 테마별 동향
-
-- **🔴 보안/해킹** (19건): security, exploit, bittensor 보안 이슈 (19건) — 해킹·사기 사건이 시장 신뢰에 미칠 영향을 확인하세요.
-- **🔷 이더리움** (5건): exploit, accounting, withdrawal 생태계 동향 (5건) — 가스비·TVL 변화를 함께 확인하세요.
-- **🟣 DeFi** (4건): exploit, cryptopolitan, chainalysis 탈중앙 금융 이슈가 부각되며 유동성 풀 리밸런싱 여부에 주목하세요.
-
-**리스크 수준 [CRITICAL]**: 시장 긴급 상황이 감지되었습니다. 포트폴리오 점검을 권고합니다.
-
-### 긴급 이슈
-
-- [Security] Bittensor co-founder pledges to repay users after $39M hack
-- [Security] Bittensor stops producing blocks amid suspected crypto exploit
-- [Security] Coinbase confirms $87.5M loss from Christmas Day exploit
-
-### 투자자 체크포인트
-
-- 보안 사건 15건, 보안 뉴스 4건
-
 ## 핵심 요약
 
 - **보안 사고/뉴스**: 총 19건

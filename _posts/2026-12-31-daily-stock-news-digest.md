@@ -34,10 +34,12 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-31 - 주식 뉴스 요약 이�
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 주식 시장 긴급: 증시 헤드라인] 삼성전자·SK하이닉스 반등 하루 만에 또 긴장…美 마이크론 4.54% 급락 - 데일리25 - 184건 분석</strong><ul><li>📈 <strong>가격/시장</strong>: 코스피, 삼성전자 주목</li><li>📊 <strong>매크로/금리</strong>: 연준, 국채 이슈 부각</li><li>🤖 <strong>AI/기술</strong>: 반도체 동향 주시</li><li>🏦 <strong>거래소</strong>: IPO 동향 주시</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE14SnVFUm5GQ3czT2dtRkFNYnVMVnh1eUlIT2hiaU9oUVgzcmhiRlR0Tkt1c2N2RFdReGkyZmw5NURUQXpFTThpMlhCMHRZeTNpMFFSdzNFanVPMVo0ODlkaFJuNnhYR0htVm8tUnh3?oc=5">증시 헤드라인] 삼성전자·SK하이닉스 반등 하루 만에 또 긴장…美 마이크론 4.54% 급락 - 데일리25</a> <span class="p0-desc">[증시 헤드라인] 삼성전자·SK하이닉스 반등 하루 만에 또 긴장…美 마이크론 4.54% 급락 데일리25</span></li><li><a href="https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html">Google says the Gemini hack was material. It hasn’t said why</a></li></ul></div>
 
+
 ## 전체 뉴스 요약
 
 - KOSPI 5,177.80 (-0.91%): 소폭 조정 중이나 기술적 지지선 부근에서 반등 가능성이 있습니다.
 - KOSDAQ 779.11 (+2.74%). KOSDAQ이 KOSPI 대비 강세로, 중소형주·성장주 선호 심리가 반영됩니다.
+- 2026-12-31 주식 시장에서 184건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,177.80(-0.91%), KOSDAQ 779.11(+2.74%), USD/KRW 1,335.65(+0.32%).
 - *A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and.*
 
 ## 테마별 주요 뉴스

@@ -23,8 +23,10 @@ image_alt: "정치인 거래·정책 리포트 - 2026-12-31 - 정치인 거래 �
 <div class="alert-box alert-info"><strong>오늘의 핵심 키워드</strong>: **SEC(미국증권거래위원회)**(22회), **연준**(14회), **공시**(2회)</div>
 
 
+
 ## 전체 뉴스 요약
 
+- 2026-12-31 미국 의회·SEC·행정부 정치인 거래 및 정책 이벤트 — 총 26건 — 미국 의회 거래 1건, SEC 내부자 거래 16건, 중앙은행 9건
 - 1. Fortinet rises as cybersecurity shares gain after Alphabet breach disclosure - Quiver Quantitative
 
 ## 1. 미국 의회 거래 동향

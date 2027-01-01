@@ -35,10 +35,12 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-12 - 주식 뉴스 요약 이�
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBiaFlvOHlQTjFXUFQzWHRWaWpXSERDamRJYXhuNHNtSUJvTEVmZkpKVEtZRHVvdzlwLThIaUo4WE9sdGpXV2tQRzhxWWtkY3Z6YlVNNzB0TTc4ekVHeFpMbm1DY25DSUh3Yk4xSQ?oc=5">코스피 급락 속 뉴욕증시 반등. 삼성전자·SK하이닉스 기로 > 뉴스 - 지데일리</a> <span class="p0-desc">코스피 급락 속 뉴욕증시 반등. 삼성전자·SK하이닉스 기로 > 뉴스 지데일리</span></li><li><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyRDRCUnA3Q2FreGI0c2hqS0hmUXNKbUJxdG53dndQZ2hFVWwwcmdaY3hJZV93OG9pVWphWnhrQzZrcEdQWkkxazRCYWx3UVlteFJGUi1CSVoydw?oc=5">장중시황] 외국인·기관 1조5000억원대 순매도⋯코스피 4%대 급락 - 브릿지경제</a> <span class="p0-desc">[장중시황] 외국인·기관 1조5000억원대 순매도⋯코스피 4%대 급락 브릿지경제</span></li><li><a href="https://www.sedaily.com/article/20125889">美 AI 신용위기 우려에 코스피 5.36% 급락…매도 사이드카 발동</a></li></ul></div>
 
 
+
 ## 전체 뉴스 요약
 
 - KOSPI 5,064.32 (-5.70%): 뚜렷한 하락세로 리스크 관리가 필요한 구간입니다. 프로그램 매도 및 외국인 이탈 규모를 확인하세요.
 - KOSDAQ 707.88 (-3.62%). KOSDAQ이 KOSPI 대비 강세로, 중소형주·성장주 선호 심리가 반영됩니다.
+- 2026-12-12 주식 시장에서 178건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,064.32(-5.70%), KOSDAQ 707.88(-3.62%), USD/KRW 1,323.70(-0.33%).
 - *Treasury Yield Curve Flattens as Markets React to Inflation, Fed Hike WSJ VIEW Fed unanimously raises rates;.*
 
 ## 테마별 주요 뉴스

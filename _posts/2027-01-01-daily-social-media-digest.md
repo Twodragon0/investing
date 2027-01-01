@@ -29,47 +29,14 @@ image_alt: "소셜 미디어 동향 - 2027-01-01 - 소셜 미디어 뉴스 요�
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 소셜 긴급: S&P500 예측: SPX는 FOMC 금리 결정 및 엔비디아 제출 마감일을 앞두고 하락합니다. - 31건 분석</strong><ul><li>📊 <strong>매크로/금리</strong>: 연준, 인플레이션 동향 주시</li><li>🏛️ <strong>정치/정책</strong>: 이재명, 대통령 주목</li><li>🤖 <strong>AI/기술</strong>: 반도체, 한국 관련 4건</li><li>📈 <strong>가격/시장</strong>: 기준금리, 금리인상 이슈 부각</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxOM1REYkgzbVczbXB4bmQwaUxpUUlPYV9iRGllQXNPd3oxR2ZTZHNUZGxCS3htY2RyZWRMU05pNE5GeGRRSG11cURMQlVTUzY0TVQtejNsS2RqMDh3djc4SHloUk9zOXZZSXdJYm1pQmotLTJITkFiM0IyOXNzVTVtZExLR3J4bW14VE1nWWx3ODBHM2FtWHAweWtFTVdGREZ1OUs4Y1VqVzhfVzNNbml5V3VZcjJDYl9Fcmp2dW9sdjNjcWgxN3hONkJB?oc=5">S&P500 예측: SPX는 FOMC 금리 결정 및 엔비디아 제출 마감일을 앞두고 하락합니다.</a> <span class="p0-desc">S&P500 예측: SPX는 FOMC 금리 결정 및 엔비디아 제출 마감일을 앞두고 하락합니다. Forex.com</span></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: S&P500 예측: SPX는 FOMC 금리 결정 및 엔비디아 제출 마감일을 앞두고 하락합니다. 
-총 31건의 뉴스 중 P1 주요 이슈도 3건 확인됩니다.
+오늘 수집된 총 31건 중 텔레그램 0건, 소셜 0건, 정치·경제 31건으로 다양한 이슈가 주요 화제입니다.
 
-### 테마별 동향
-
-- **📊 매크로/금리** (21건): 연준, 인플레이션, FOMC 거시경제 지표 발표에 따른 시장 변동성 확대에 대비하세요.
-- **🏛️ 정치/정책** (6건): 이재명, 대통령, 양극화 정치적 변수가 투자 심리에 작용하고 있어, 관련 섹터를 점검하세요.
-- **🤖 AI/기술** (4건): 반도체, 한국, 경제 기술 이슈 (4건) — 반도체·AI 섹터 실적 영향과 밸류에이션을 점검하세요.
-
-**리스크 수준 [ELEVATED]**: 주요 리스크 이벤트가 확인되었습니다. 시장 동향을 면밀히 주시하세요.
-
-### 긴급 이슈
-
-- S&P500 예측: SPX는 FOMC 금리 결정 및 엔비디아 제출 마감일을 앞두고 하락합니다.
-
-### 주요 이슈
-
-- 속보: FOMC분 동안 인플레이션 감소 진행이 중단됨 - FXStreet
-- FOMC분: 12월 만장일치 결정에도 불구하고 엄청난 연준 금리 인상이 논의되었습니다 - Scotsman Guide
-
-### 투자자 체크포인트
-
-- 정치·경제 31건
-
-
-<div class="theme-distribution">
-<div class="theme-row"><span class="theme-label">📊 매크로/금리</span><div class="bar-track"><div class="bar-fill-orange bar-fill" style="width:100%"></div></div><span class="theme-count">21건</span></div>
-<div class="theme-row"><span class="theme-label">🏛️ 정치/정책</span><div class="bar-track"><div class="bar-fill-blue bar-fill" style="width:29%"></div></div><span class="theme-count">6건</span></div>
-<div class="theme-row"><span class="theme-label">🤖 AI/기술</span><div class="bar-track"><div class="bar-fill-purple bar-fill" style="width:19%"></div></div><span class="theme-count">4건</span></div>
-<div class="theme-row"><span class="theme-label">📈 가격/시장</span><div class="bar-track"><div class="bar-fill-green bar-fill" style="width:57%"></div></div><span class="theme-count">12건</span></div>
-</div>
-
-*기사는 여러 테마에 중복 집계될 수 있음*
-
-
----
-
-<picture><source srcset="{{ '/assets/images/generated/news-briefing-social-2027-01-01.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/news-briefing-social-2027-01-01.png' | relative_url }}" alt="news-briefing" loading="lazy" decoding="async"></picture>
-
+**핵심 신호 정리**
+- 주요 테마: 다양한 이슈
+- 긴급 알림 1건에 대한 선별 모니터링
 
 ## 정치·경제 동향
 

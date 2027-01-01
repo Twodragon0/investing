@@ -41,41 +41,12 @@ image_alt: "암호화폐 뉴스 브리핑 - 2027-01-01 - 암호화폐 뉴스 요
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 암호화폐 긴급: Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion - 100건 분석</strong><ul><li>🟠 <strong>비트코인</strong>: 비트코인, 랠리 관련 43건</li><li>🏦 <strong>거래소</strong>: 솔라나 이슈 부각</li><li>📈 <strong>가격/시장</strong>: 달러, 돌파 동향 주시</li><li>🔵 <strong>규제/정책</strong>: 27건 수집</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBjazNUTU9VaDFfMTN6ZzFNejZMNkxNQmdhRy1aQVJTREw3R1AycHlBLW1ma3Vpb3g4TlJDZXhidV9zZlVFUHJ1MFRBV2R6RFJRaEprdDMxRDl0MEU5VU9vWHpKZWxVc1hVSndrMNIBckFVX3lxTFB4V0gxdUU2UjNxWVFib3o1NXNSQml2N0xVZXRYTDFkWER6QWVHRTB3eGxVaC0yYVd1MEJkYjFPOGxPZl9PNjRacjJXVVltLUlnOTNoY0VWdHdkME9KV3AwaEpmNjVpNHRqaGhxV0F3U0ZIZw?oc=5">Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion</a></li><li><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUOWcyT2RjMHI2cmlsSUQwSU1GUEZ1eElWdVpHMWs4VTlJcDNuNWxZNGp6RXdUMklUb2pQQ3JWU1kydV9SVlozT3NOeTRDMzhHY096SHJn?oc=5">비트코인, AI 기업 암호 보안 발견 공개 뒤 12월 3일 15% 급락…양자 우려 번졌다 - 위키트리</a> <span class="p0-desc">비트코인, AI 기업 암호 보안 발견 공개 뒤 12월 3일 15% 급락…양자 우려 번졌다 위키트리</span></li><li><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3bW0wOWVoT1ZvTHA3WXhWQXhGNlE4WVM3QU51UHJESm8zVTRpczJKdm5jTGVQd19HY0Z3dlNnbU9fX3M0b2h6X1dlLVdTSGotTFRZU2dLVHlZTEsyYTNJYjNEUVNYWndS?oc=5">2026년 암호화폐 3대 상승…3대 폭락 코인</a> <span class="p0-desc">2026년 암호화폐 3대 상승…3대 폭락 코인 BeInCrypto</span></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion 
-외 P0 긴급 이슈 9건이 추가 감지되었습니다. 총 100건의 뉴스 중 P1 주요 이슈도 13건 확인됩니다.
-
-### 테마별 동향
-
-- **🟠 비트코인** (43건): 비트코인, 랠리, 호재되나 가격 흐름과 온체인 지표 변화를 함께 확인하세요.
-- **🏦 거래소** (32건): 솔라나 관련 지표와 수급 흐름을 함께 확인하세요.
-- **📈 가격/시장** (30건): 달러, 돌파, 랠리 시장 흐름이 활발하며, 주요 가격대에서의 매물 분포를 살펴보세요.
-
-**리스크 수준 [CRITICAL]**: 시장 긴급 상황이 감지되었습니다. 포트폴리오 점검을 권고합니다.
-
-### 긴급 이슈
-
-- Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion
-- 비트코인, AI 기업 암호 보안 발견 공개 뒤 12월 3일 15% 급락…양자 우려 번졌다 - 위키트리
-- 2026년 암호화폐 3대 상승…3대 폭락 코인
-
-### 주요 이슈
-
-- How AI and Quantum Fears Crashed Bitcoin in 2026
-- CFTC 주식 범죄, 판사 규칙, Kalshi 중단 및 코인베이스 베팅 승인이 과도함
-- 오늘 암호화폐 업계에서 일어난 일은 다음과 같습니다
-- 외 10건
-
-### 투자자 체크포인트
-
-- **핫 키워드**: 비트코인, AI, 이더리움
-- **주요 출처**: Binance(35건), Cointelegraph(15건), The Block(15건)
-- 시장 영향 가능성이 있는 거래소 공지 8건 포함
-- 프로모션성 거래소 공지 6건 제외
-
-<picture><source srcset="{{ '/assets/images/generated/news-briefing-crypto-2027-01-01.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/news-briefing-crypto-2027-01-01.png' | relative_url }}" alt="news-briefing" loading="lazy" decoding="async"></picture>
-
+- 주요 테마: 🟠 비트코인, 🏦 거래소, 📈 가격/시장
+- 2027-01-01 암호화폐 시장 100건 분석 — 핵심 테마: 비트코인, 거래소, 가격/시장
+- *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스
 

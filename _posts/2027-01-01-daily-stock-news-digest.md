@@ -33,50 +33,13 @@ image_alt: "주식 시장 뉴스 종합 - 2027-01-01 - 주식 뉴스 요약 이�
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 주식 시장 긴급: Is a Stock Market Crash Coming After the Nasdaq's 16% Slide? - The Motley Fool - 179건 분석</strong><ul><li>📈 <strong>가격/시장</strong>: 코스피, 코스닥 관련 37건</li><li>📊 <strong>매크로/금리</strong>: 환율, 국채 관련 17건</li><li>🏛️ <strong>정치/정책</strong>: 트럼프, 선거 이슈 부각</li><li>🤖 <strong>AI/기술</strong>: 반도체, 환율 동향 주시</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGU0THZiVlZjRFlHdU91R19ncnRUcnRobWY1ZVJwRFIzanVvU0taa0hhTUJjemxCcEg0VW9mMzlnWFh0eXk5cU41eS1MeVpMeDFvbnRBNVhfclRTcWlkN3pGd2dULVdoV1pIbHpRYjdQQklZWm9vLXRmdVZPU0JrSF9aRmYxcHhjQjkwalNLdXBzZmM2X3VWTkcwTmRjQUkzTmdj?oc=5">Is a Stock Market Crash Coming After the Nasdaq's 16% Slide? - The Motley Fool</a></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: Is a Stock Market Crash Coming After the Nasdaq's 16% Slide? - The Motley Fool 
-총 179건의 뉴스 중 P1 주요 이슈도 16건 확인됩니다.
-
-### 테마별 동향
-
-- **📈 가격/시장** (37건): 코스피, 코스닥, 올해 시장 흐름이 활발하며, 주요 가격대에서의 매물 분포를 살펴보세요.
-- **📊 매크로/금리** (17건): 환율, 국채, 연준 매크로 변수 (17건) — 금리·환율 방향성이 자산 배분에 핵심 변수입니다.
-- **🏛️ 정치/정책** (15건): 트럼프, 선거 정치 이슈 (15건) — 정책 불확실성이 시장 방향성에 영향을 줄 수 있습니다.
-
-**리스크 수준 [ELEVATED]**: 주요 리스크 이벤트가 확인되었습니다. 시장 동향을 면밀히 주시하세요.
-
-### 긴급 이슈
-
-- 폭락 주식 시장은 나스닥의 16% 하락 이후에 올까요? - The Motley Fool
-
-### 주요 이슈
-
-- 채권시장은 202년을 앞두고 주식과 경제에 5% 경고를 번쩍이고 있다.
-- 1 ETF 백만 달러 규모의 포트폴리오를 구축할 수 있을까요? 여기에 수학이 있습니다.
-- Schwab의 배당금 ETF은 역대 가장 넓은 연간 마진으로 S&P 500을 능가하고 있습니다. 시간
-- 외 13건
-
-### 투자자 체크포인트
-
-- 한국 기사 58건, 글로벌 기사 121건 수집
-- 한국 지수: KOSPI 5,177.80(-0.91%), KOSDAQ 779.11(+2.74%), USD/KRW 1,331.02(-0.26%)
-
-
-<div class="theme-distribution">
-<div class="theme-row"><span class="theme-label">📈 가격/시장</span><div class="bar-track"><div class="bar-fill-orange bar-fill" style="width:100%"></div></div><span class="theme-count">37건</span></div>
-<div class="theme-row"><span class="theme-label">📊 매크로/금리</span><div class="bar-track"><div class="bar-fill-blue bar-fill" style="width:46%"></div></div><span class="theme-count">17건</span></div>
-<div class="theme-row"><span class="theme-label">🏛️ 정치/정책</span><div class="bar-track"><div class="bar-fill-purple bar-fill" style="width:41%"></div></div><span class="theme-count">15건</span></div>
-<div class="theme-row"><span class="theme-label">🤖 AI/기술</span><div class="bar-track"><div class="bar-fill-green bar-fill" style="width:38%"></div></div><span class="theme-count">14건</span></div>
-<div class="theme-row"><span class="theme-label">🟣 DeFi</span><div class="bar-track"><div class="bar-fill-red bar-fill" style="width:27%"></div></div><span class="theme-count">10건</span></div>
-</div>
-
-*기사는 여러 테마에 중복 집계될 수 있음*
-
-<picture><source srcset="{{ '/assets/images/generated/market-snapshot-2027-01-01.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/market-snapshot-2027-01-01.png' | relative_url }}" alt="market-snapshot" loading="lazy" decoding="async"></picture>
-
-
----
+- KOSPI 5,177.80 (-0.91%): 소폭 조정 중이나 기술적 지지선 부근에서 반등 가능성이 있습니다.
+- KOSDAQ 779.11 (+2.74%). KOSDAQ이 KOSPI 대비 강세로, 중소형주·성장주 선호 심리가 반영됩니다.
+- 2027-01-01 주식 시장에서 179건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,177.80(-0.91%), KOSDAQ 779.11(+2.74%), USD/KRW 1,331.02(-0.26%).
+- *투자자들이 연준분을 평가함에 따라 단기 국채 수익률은 1인치 낮아집니다.*
 
 ## 테마별 주요 뉴스
 
