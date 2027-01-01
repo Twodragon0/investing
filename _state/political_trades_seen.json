@@ -1,55 +1,5 @@
 {
   "seen": {
-    "dfd6356c5d2d6cdcaea375fc": "2026-12-02T07:10:36",
-    "c0b6df323887c8fd965340a3": "2026-12-02T07:10:36",
-    "106f86c63776e074556dae80": "2026-12-02T07:10:36",
-    "8146a6d7399b8641a8c4829c": "2026-12-02T07:10:36",
-    "1e89f6cf5a962740c7e6b912": "2026-12-02T07:10:36",
-    "2fe7fd6b83020663a04553ad": "2026-12-02T07:10:36",
-    "367233907886ba70993131c2": "2026-12-02T07:10:36",
-    "13fdc1ec8e1339525e1941d3": "2026-12-02T07:10:36",
-    "28ac5bf8d8a43a8bd0868b7c": "2026-12-02T07:10:36",
-    "32abe89bf3d26190d7e9eba9": "2026-12-02T07:10:36",
-    "ff247601da073e6bbefd5116": "2026-12-02T07:10:36",
-    "6e0e58ea36840bb9c18d448b": "2026-12-02T07:10:36",
-    "4802a0eb2aa89683aedf5e3e": "2026-12-02T07:10:36",
-    "083e295caa4aa2f3c665ac99": "2026-12-02T07:10:36",
-    "b58d50cf3c0e74d90f0f46c2": "2026-12-02T07:10:36",
-    "87016da59e06e24ae3535811": "2026-12-02T07:10:36",
-    "515875a9400687276d793661": "2026-12-02T07:10:36",
-    "0c04ab9aab22b019002e9b4f": "2026-12-02T07:10:36",
-    "2c27b47e4a95c61f8a555f2a": "2026-12-02T07:10:36",
-    "dbdab5c89289fbc29c66ebf2": "2026-12-02T07:10:36",
-    "2ae3dca0cc22c1e516451ac6": "2026-12-02T07:10:36",
-    "ff8ccbd76376b77acd321e15": "2026-12-02T07:10:36",
-    "6b5efe6101e0caf77a113094": "2026-12-02T07:10:36",
-    "d3f6478c8a97946db0daf2cd": "2026-12-02T07:10:36",
-    "15484f097652b7e8713a521e": "2026-12-02T07:10:36",
-    "b24d30c9909ba61a25a6e16f": "2026-12-02T07:10:36",
-    "c5b6674494ead76e77fef0d9": "2026-12-02T07:10:36",
-    "318ced163a35b901847fd9a2": "2026-12-02T07:10:36",
-    "4900852171282817d57d6c2b": "2026-12-02T07:10:36",
-    "cc31fda632b202737dd237c4": "2026-12-02T07:10:36",
-    "cb8acd035b649174139d235a": "2026-12-02T07:10:36",
-    "60301319ec7468579d7f4c0f": "2026-12-02T07:10:36",
-    "ecf9b217293afa3d4941289c": "2026-12-02T07:10:36",
-    "483ae794c50f5e2cfa8bcc5c": "2026-12-02T07:10:36",
-    "fcf9e7ea37f117152d03cae9": "2026-12-02T07:10:36",
-    "f7e2f9c038e97ad31e2314f6": "2026-12-02T07:10:36",
-    "d95b330ca7a1daa2114b011f": "2026-12-02T07:10:36",
-    "1e5d1d7bab02dc61b5c65765": "2026-12-02T07:10:36",
-    "320ad82916fc89f7040b2b63": "2026-12-02T07:10:36",
-    "1099e324f8c81387dce7aad7": "2026-12-02T07:10:36",
-    "0f6a7e0c4725a824e9559b5c": "2026-12-02T07:10:36",
-    "b81b2051f9a6b3badcde2c17": "2026-12-02T07:10:36",
-    "edc5c710ce856520844df361": "2026-12-02T07:10:36",
-    "95e722ba5e86cafeda968fc5": "2026-12-02T07:10:36",
-    "c6805c88e245ce5fce9b5ea0": "2026-12-02T07:10:36",
-    "57514c59537d6abff836f6bd": "2026-12-02T07:10:36",
-    "14f5a6fab9f792d5cb332ff5": "2026-12-02T07:10:36",
-    "ccccee0dec8b46bd71677da8": "2026-12-02T07:10:36",
-    "25dd6854c05cddb8aa617042": "2026-12-02T07:10:36",
-    "9c6e1235c4a4852905d4cd31": "2026-12-02T07:10:36",
     "204b13a2bae407596438f9a3": "2026-12-03T11:55:06",
     "1a51dcb0250cd0b9241af331": "2026-12-03T11:55:06",
     "9a42ea99b34d1a5109feb8ac": "2026-12-03T11:55:06",
@@ -1004,7 +954,34 @@
     "0c8299d7e1a9cb8adc9ae172": "2026-12-31T17:28:19",
     "7b349c447d9bfe211b7214bb": "2026-12-31T17:28:19",
     "1e8c2076afb66fcf5de16085": "2026-12-31T17:28:19",
-    "1983bd06c402aa79fefbf24d": "2026-12-31T17:28:19"
+    "1983bd06c402aa79fefbf24d": "2026-12-31T17:28:19",
+    "90cb40be71455789e253f98d": "2027-01-01T17:40:56",
+    "c251ddc741d769d7b58d138f": "2027-01-01T17:40:56",
+    "228931c4ce2d335c83c1f080": "2027-01-01T17:40:56",
+    "40d6e246d17c1016b4838824": "2027-01-01T17:40:56",
+    "b0da463de24d61b40cd9ccff": "2027-01-01T17:40:56",
+    "37c245c5a1ef6129a34aa43b": "2027-01-01T17:40:56",
+    "4d35fbae9599d93c66ff6267": "2027-01-01T17:40:56",
+    "e75fb613a50fba77649a0be1": "2027-01-01T17:40:56",
+    "a202b5596a5a756bdb730f6b": "2027-01-01T17:40:56",
+    "74d119e753fb6681d6509a35": "2027-01-01T17:40:56",
+    "31351b7718037b347dc2b9e8": "2027-01-01T17:40:56",
+    "2d17c312107bb2dd24564d10": "2027-01-01T17:40:56",
+    "35826646c3768204e5182c3c": "2027-01-01T17:40:56",
+    "5c5ae3438166e533269acd91": "2027-01-01T17:40:56",
+    "04547ef110838cee406e8801": "2027-01-01T17:40:56",
+    "caa6606a16db8a235de11e7e": "2027-01-01T17:40:56",
+    "ddfd89f13a010d362a9222b5": "2027-01-01T17:40:56",
+    "db7b11de282e418f2fad7174": "2027-01-01T17:40:56",
+    "4f0f40c27f0cb1fabe6dd13a": "2027-01-01T17:40:56",
+    "bc70ea31bac39030b5c4837a": "2027-01-01T17:40:56",
+    "f32011078f5478f11ca2ee5a": "2027-01-01T17:40:56",
+    "ce9070773a834933633cc6ee": "2027-01-01T17:40:56",
+    "a944e1c7aa87efa09a40eef1": "2027-01-01T17:40:56",
+    "30e91afe163c51a4ea9c0a4d": "2027-01-01T17:40:56",
+    "3c1b8705fb0c8c4ea46dc850": "2027-01-01T17:40:56",
+    "823ed39d32deed6edf36cc0b": "2027-01-01T17:40:56",
+    "01f70e332cfb69fadb2ec5d5": "2027-01-01T17:40:56"
   },
   "titles": [
     [
@@ -21006,6 +20983,114 @@
     [
       "정치인 거래정책 리포트 20270101",
       "2027-01-01"
+    ],
+    [
+      "mcewen mux director ball sold 249 shares for 2565 at 1030 quantisnow",
+      "2027-01-02"
+    ],
+    [
+      "data storage dtst director stein received 4145 shares quantisnow",
+      "2027-01-02"
+    ],
+    [
+      "amkor technology amkr director churchill received 729 restricted stock units quantisnow",
+      "2027-01-02"
+    ],
+    [
+      "poet technologies poet new insider sandeep p kumar claimed ownership of 4000 shares sec form 3 quantisnow",
+      "2027-01-02"
+    ],
+    [
+      "mlab mesa laboratories inc filed sec form 8k leadership update financial statements and exhibits quantisnow",
+      "2027-01-02"
+    ],
+    [
+      "anixa biosciences anix director baskies received 100000 employee stock option quantisnow",
+      "2027-01-02"
+    ],
+    [
+      "circle internet group crcl cfo foxgeen disposed of 221830 shares quantisnow",
+      "2027-01-02"
+    ],
+    [
+      "op bancorp opbk executive pak acquired 1283 shares quantisnow",
+      "2027-01-02"
+    ],
+    [
+      "mercer international merc ceo bueno returned to the company 75615 shares quantisnow",
+      "2027-01-02"
+    ],
+    [
+      "veea amendment veea inc filed sec form 8k financial statements and exhibits quantisnow",
+      "2027-01-02"
+    ],
+    [
+      "comstocks controlling family spent 75 million on crk and its stake never moved quantisnow",
+      "2027-01-02"
+    ],
+    [
+      "grx 10 owner saba capital management bought 151k of shares form 4 quantisnow",
+      "2027-01-02"
+    ],
+    [
+      "solai slai agrees to sell ethiopia data center for 800000 quantisnow",
+      "2027-01-02"
+    ],
+    [
+      "aroc archrock inc filed sec form 8k leadership update financial statements and exhibits quantisnow",
+      "2027-01-02"
+    ],
+    [
+      "api group apg director franklin received 3289389 shares quantisnow",
+      "2027-01-02"
+    ],
+    [
+      "trump to raise tariffs on canadian cars reigniting trade war",
+      "2027-01-02"
+    ],
+    [
+      "donald trump orders revenge on world leader who called him unhinged the daily beast",
+      "2027-01-02"
+    ],
+    [
+      "us raises tariffs on canadian vehicles auto parts",
+      "2027-01-02"
+    ],
+    [
+      "escalating foolish trade war trump jacks up tariffs on canadian cars auto parts to 35 common dreams",
+      "2027-01-02"
+    ],
+    [
+      "trump hits gas on trade war with new tariffs on canadian cars huffpost",
+      "2027-01-02"
+    ],
+    [
+      "the us raises tariffs on vehicles and auto parts from canada to 35 npr",
+      "2027-01-02"
+    ],
+    [
+      "trump signs order to raise tariff on canadian vehicles core auto parts to 35 automotive news",
+      "2027-01-02"
+    ],
+    [
+      "경북도 2018년 정기 재산변동사항 공개 경북문화신문",
+      "2027-01-02"
+    ],
+    [
+      "fed reserve signals gradual interest rate hikes in 2027",
+      "2027-01-02"
+    ],
+    [
+      "fed rate cuts could be the big surprise of 2027",
+      "2027-01-02"
+    ],
+    [
+      "if the fed hikes again in january heres what history says is coming for the stock market the motley fool",
+      "2027-01-02"
+    ],
+    [
+      "정치인 거래정책 리포트 20270102",
+      "2027-01-02"
     ]
   ],
   "seen_urls": {}
