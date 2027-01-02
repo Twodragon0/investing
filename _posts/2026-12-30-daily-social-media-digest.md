@@ -32,12 +32,13 @@ image_alt: "소셜 미디어 동향 - 2026-12-30 - 소셜 미디어 뉴스 요�
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE9SajBNWURoOHlyMzJoZTY3UEE2NzRGTG9VU3R3OUg0Tk40Unc1U1hmV3RwdFVtX2x5MldhTFRUQzZNazFsX2xvU1d6OWVBeXB6Z3NybGV1RlFySTBZa2tSdm5vcW85bzZnU3BMR1ZKMA?oc=5">증시분석] 외국인·기관 2조2천억원 샀는데 코스피 2.05% 급락…왜? - 강릉뉴스</a> <span class="p0-desc">[증시분석] 외국인·기관 2조2천억원 샀는데 코스피 2.05% 급락…왜? 강릉뉴스</span></li><li><a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxOM1REYkgzbVczbXB4bmQwaUxpUUlPYV9iRGllQXNPd3oxR2ZTZHNUZGxCS3htY2RyZWRMU05pNE5GeGRRSG11cURMQlVTUzY0TVQtejNsS2RqMDh3djc4SHloUk9zOXZZSXdJYm1pQmotLTJITkFiM0IyOXNzVTVtZExLR3J4bW14VE1nWWx3ODBHM2FtWHAweWtFTVdGREZ1OUs4Y1VqVzhfVzNNbml5V3VZcjJDYl9Fcmp2dW9sdjNjcWgxN3hONkJB?oc=5">S&P500 예측: SPX는 FOMC 금리 결정 및 엔비디아 제출 마감일을 앞두고 하락합니다.</a> <span class="p0-desc">S&P500 예측: SPX는 FOMC 금리 결정 및 엔비디아 제출 마감일을 앞두고 하락합니다. Forex.com</span></li></ul></div>
 
 
+
 ## 전체 뉴스 요약
 
-오늘 수집된 총 22건 중 텔레그램 0건, 소셜 1건, 정치·경제 21건으로 주요 이슈를 정리했습니다.
+오늘 수집된 총 22건 중 텔레그램 0건, 소셜 1건, 정치·경제 21건으로 다양한 이슈가 주요 화제입니다.
 
 **핵심 신호 정리**
-- 주요 테마: 주요 이슈
+- 주요 테마: 다양한 이슈
 - 긴급 알림 2건에 대한 선별 모니터링
 
 ## 주요 소셜 미디어 트렌드

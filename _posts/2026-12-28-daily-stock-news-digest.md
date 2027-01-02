@@ -35,10 +35,12 @@ image_alt: "주식 시장 뉴스 종합 - 2026-12-28 - 주식 뉴스 요약 이�
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcnFzRWhsTE54WTJOdWEzWHR4ZGxzVlRnLVBScm9uVl9JMTRxTlY3Q1A1V1ZuTURwMXFIM2dXWmVYeU93VklILXRhWjdhZDBCLXFZZkxLMU1pVG8xMnBjU2cxamc0ZG9sTVlNOFBkT2dUbTdCVlpRRTQtZHFWb2tfN3dTTHcwb29STTJF?oc=5">SK하이닉스, 삼성전자 폭락 신호 발생? - 네이버 프리미엄콘텐츠</a> <span class="p0-desc">SK하이닉스, 삼성전자 폭락 신호 발생? 네이버 프리미엄콘텐츠</span></li><li><a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNZHJEN1FUNGdBR3pUNk84LUVnSVFVNERlZ1A3eUFDM3MwRWpmYTNJS3A5MHE5ZzJTOGJmQlNLLWlGdGZLcWtydmh0cW41SXBVUVdWWUFIM1hreGc5OGZwTFNFQjJkaHUybWlxajNLSXF3WHRmSXFhWkVuUWYzdXlBZmRYYm4?oc=5">Will the Stock Market Crash in 2027? What History Says.</a></li><li><a href="https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories">Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.</a></li></ul></div>
 
 
+
 ## 전체 뉴스 요약
 
 - KOSPI 5,246.43 (+0.37%): 소폭 상승하며 안정적 흐름을 보이고 있습니다. 거래량 동반 여부가 추세 지속의 열쇠입니다.
 - KOSDAQ 737.23 (-0.69%). KOSDAQ이 KOSPI 대비 약세로, 대형주 중심의 안전 선호 흐름이 나타나고 있습니다.
+- 2026-12-28 주식 시장에서 82건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,246.43(+0.37%), KOSDAQ 737.23(-0.69%), USD/KRW 1,332.78(-0.02%).
 - *국가안보국(National Security Agency)은 AI의 자체 개선 능력이 현재의 보안 방어를 압도할 수 있다고 경고했습니다.*
 
 ## 테마별 주요 뉴스

@@ -14,7 +14,6 @@ description: "McEwen(MUX) 이사 Ball은 249주를 $10.30에 $2,565에 매각했
 image_alt: "정치인 거래·정책 리포트 - 2027-01-02 - 정치인 거래 뉴스 요약 이미지"
 ---
 
-<picture><source srcset="{{ '/assets/images/generated/news-briefing-political-2027-01-02.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/news-briefing-political-2027-01-02.png' | relative_url }}" alt="news-briefing-political" loading="lazy" decoding="async"></picture>
 
 
 **2027-01-02** 정치권 핵심 이슈: **McEwen(MUX) 이사 Ball은 249주를 $10.30에 $2,565에 매각했습니다. - Quantisnow**. 미국 의회·SEC·행정부·중앙은행 거래·정책 이벤트 총 **26건** (SEC 내부자 거래 15건, 트럼프 정책 7건, 한국 정치인 1건, 중앙은행 3건)을 종합 정리합니다
@@ -25,17 +24,11 @@ image_alt: "정치인 거래·정책 리포트 - 2027-01-02 - 정치인 거래 �
 
 <div class="alert-box alert-info"><strong>오늘의 핵심 키워드</strong>: **관세**(14회), **트럼프**(12회), **SEC(미국증권거래위원회)**(8회), **연준**(6회), **내부자**(2회)</div>
 
+
 ## 전체 뉴스 요약
 
-오늘 정치인 거래·정책 분야에서 총 **26건**의 뉴스가 수집되었습니다. 세부 구성은 SEC 내부자 거래 15건, 트럼프 정책 7건, 한국 정치인 1건, 중앙은행 3건입니다.
-
-**트럼프 정책** 관련으로는 Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War The New York Times Trump boosts tariff on autos from Canada to 35% in latest protectionist move PBS Trump hits Canada with 35% auto 등의 소식이 포착되었으며, 행정명령과 관세 정책 변화가 글로벌 시장 심리에 직접적 영향을 미치고 있습니다.
-
-**중앙은행 정책**에서는 Fed Reserve signals gradual interest rate hikes in 2027 Fox Business 관련 뉴스가 수집되었으며, 금리 결정은 채권·주식·암호화폐 시장 전반에 파급 효과를 줍니다.
-
-**한국 정치인** 관련으로는 경북도, 2018년 정기 재산변동사항 공개 경북문화신문 등의 재산/거래 소식이 수집되었습니다.
-
----
+- 2027-01-02 정치권 핵심 이슈: McEwen(MUX) 이사 Ball은 249주를 $10.30에 $2,565에 매각했습니다. - Quantisnow. 미국 의회·SEC·행정부·중앙은행 거래·정책 이벤트 총 26건 (SEC 내부자 거래 15건, 트럼프 정책 7건, 한국 정치인…
+- 1. 트럼프, 캐나다 자동차에 대한 관세 인상, 무역 전쟁 재점화 트럼프 캐나다 자동차에 대한 관세 인상, 무역 전쟁 재점화 The New York Times 트럼프는 최근 보호주의 움직임으로 캐나다산 자동차에 대한 관세를 35%로 인상합니다.
 
 ## 1. 트럼프 행정명령/정책
 

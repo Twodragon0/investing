@@ -18,10 +18,9 @@ image_alt: "시장 심리 및 리스크 지표 (2027-01-01) - 시장 분석 뉴�
 
 ## 전체 뉴스 요약
 
+- 2027-01-01 기준 시장 지표 공포탐욕 40.9(fear), VIX 17.95. 6개 소스 수집.
 - 국채 금리 관련 뉴스 (보완):
 
-
-<div class="stat-grid"><div class="stat-item"><div class="stat-value">40.9</div><div class="stat-label">공포탐욕 (fear)</div></div><div class="stat-item"><div class="stat-value">17.95</div><div class="stat-label">VIX</div></div><div class="stat-item"><div class="stat-value">107.47</div><div class="stat-label">DXY</div></div></div>
 
 ## 1. 시장 심리 지표
 

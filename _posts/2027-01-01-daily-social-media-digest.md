@@ -30,12 +30,13 @@ image_alt: "소셜 미디어 동향 - 2027-01-01 - 소셜 미디어 뉴스 요�
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 소셜 긴급: S&P500 예측: SPX는 FOMC 금리 결정 및 엔비디아 제출 마감일을 앞두고 하락합니다. - 31건 분석</strong><ul><li>📊 <strong>매크로/금리</strong>: 연준, 인플레이션 동향 주시</li><li>🏛️ <strong>정치/정책</strong>: 이재명, 대통령 주목</li><li>🤖 <strong>AI/기술</strong>: 반도체, 한국 관련 4건</li><li>📈 <strong>가격/시장</strong>: 기준금리, 금리인상 이슈 부각</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxOM1REYkgzbVczbXB4bmQwaUxpUUlPYV9iRGllQXNPd3oxR2ZTZHNUZGxCS3htY2RyZWRMU05pNE5GeGRRSG11cURMQlVTUzY0TVQtejNsS2RqMDh3djc4SHloUk9zOXZZSXdJYm1pQmotLTJITkFiM0IyOXNzVTVtZExLR3J4bW14VE1nWWx3ODBHM2FtWHAweWtFTVdGREZ1OUs4Y1VqVzhfVzNNbml5V3VZcjJDYl9Fcmp2dW9sdjNjcWgxN3hONkJB?oc=5">S&P500 예측: SPX는 FOMC 금리 결정 및 엔비디아 제출 마감일을 앞두고 하락합니다.</a> <span class="p0-desc">S&P500 예측: SPX는 FOMC 금리 결정 및 엔비디아 제출 마감일을 앞두고 하락합니다. Forex.com</span></li></ul></div>
 
+
 ## 전체 뉴스 요약
 
-오늘 수집된 총 31건 중 텔레그램 0건, 소셜 0건, 정치·경제 31건으로 주요 이슈를 정리했습니다.
+오늘 수집된 총 31건 중 텔레그램 0건, 소셜 0건, 정치·경제 31건으로 다양한 이슈가 주요 화제입니다.
 
 **핵심 신호 정리**
-- 주요 테마: 주요 이슈
+- 주요 테마: 다양한 이슈
 - 긴급 알림 1건에 대한 선별 모니터링
 
 ## 정치·경제 동향

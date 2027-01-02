@@ -32,45 +32,13 @@ image_alt: "주식 시장 뉴스 종합 - 2027-01-02 - 주식 뉴스 요약 이�
 <div class="stat-item"><div class="stat-value">779.11</div><div class="stat-label">KOSDAQ +2.74%</div></div>
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 주식 시장: 환율, 연준, 금리 부각 139건 분석</strong><ul><li>📊 <strong>매크로/금리</strong>: 환율, 연준 주목</li><li>📈 <strong>가격/시장</strong>: 환율, 경제 주목</li><li>🏛️ <strong>정치/정책</strong>: 트럼프, 관세 주목</li><li>🤖 <strong>AI/기술</strong>: 엔비디아 주목</li></ul></div>
+
 ## 전체 뉴스 요약
 
-총 139건의 뉴스에서 **매크로/금리**(18건)과 **가격/시장**(19건)이 동시에 부각되고 있습니다. 거시경제 이벤트와 시장 가격이 밀접하게 연동되고 있어 경제 지표 발표에 주목해야 합니다
-
-### 테마별 동향
-
-- **📊 매크로/금리** (18건): 환율, 연준, 금리 매크로 변수 (18건) — 금리·환율 방향성이 자산 배분에 핵심 변수입니다.
-- **📈 가격/시장** (19건): 환율, 경제, 달러 시장 흐름이 활발하며, 주요 가격대에서의 매물 분포를 살펴보세요.
-- **🏛️ 정치/정책** (14건): 트럼프, 관세, 무역 정치적 변수가 투자 심리에 작용하고 있어, 관련 섹터를 점검하세요.
-
-**리스크 수준 [ELEVATED]**: 주요 리스크 이벤트가 확인되었습니다. 시장 동향을 면밀히 주시하세요.
-
-### 주요 이슈
-
-- The Fed Minutes Buried The Real Warning For High-Yield Investors
-- 채권시장은 202년을 앞두고 주식과 경제에 5% 경고를 번쩍이고 있다.
-- Surging Treasury Yields, Hawkish Fed Reinforce Puplava’s Warning for Stocks Head
-- 외 12건
-
-### 투자자 체크포인트
-
-- 한국 기사 47건, 글로벌 기사 92건 수집
-- 한국 지수: KOSPI 5,177.80(-0.91%), KOSDAQ 779.11(+2.74%), USD/KRW 1,326.80(-0.26%)
-
-
-<div class="theme-distribution">
-<div class="theme-row"><span class="theme-label">📊 매크로/금리</span><div class="bar-track"><div class="bar-fill-orange bar-fill" style="width:95%"></div></div><span class="theme-count">18건</span></div>
-<div class="theme-row"><span class="theme-label">📈 가격/시장</span><div class="bar-track"><div class="bar-fill-blue bar-fill" style="width:100%"></div></div><span class="theme-count">19건</span></div>
-<div class="theme-row"><span class="theme-label">🏛️ 정치/정책</span><div class="bar-track"><div class="bar-fill-purple bar-fill" style="width:74%"></div></div><span class="theme-count">14건</span></div>
-<div class="theme-row"><span class="theme-label">🤖 AI/기술</span><div class="bar-track"><div class="bar-fill-green bar-fill" style="width:37%"></div></div><span class="theme-count">7건</span></div>
-<div class="theme-row"><span class="theme-label">🔴 보안/해킹</span><div class="bar-track"><div class="bar-fill-red bar-fill" style="width:32%"></div></div><span class="theme-count">6건</span></div>
-</div>
-
-*기사는 여러 테마에 중복 집계될 수 있음*
-
-<picture><source srcset="{{ '/assets/images/generated/market-snapshot-2027-01-02.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/market-snapshot-2027-01-02.png' | relative_url }}" alt="market-snapshot" loading="lazy" decoding="async"></picture>
-
-
----
+- KOSPI 5,177.80 (-0.91%): 소폭 조정 중이나 기술적 지지선 부근에서 반등 가능성이 있습니다.
+- KOSDAQ 779.11 (+2.74%). KOSDAQ이 KOSPI 대비 강세로, 중소형주·성장주 선호 심리가 반영됩니다.
+- 2027-01-02 주식 시장에서 139건의 뉴스를 분석했습니다. 한국 시장: KOSPI 5,177.80(-0.91%), KOSDAQ 779.11(+2.74%), USD/KRW 1,326.80(-0.26%).
+- *올해 최고의 주식은···코스피는 ‘가온전선’·코스닥은 ‘대한광통신’.*
 
 ## 테마별 주요 뉴스
 

@@ -16,32 +16,6 @@ image_alt: "블록체인 보안 리포트 - 2027-01-02 - 보안 뉴스 요약 �
 
 블록체인 보안 14건 분석. 주목 사건: **[Security] Here’s what happened in crypto today** / 보안 뉴스 헤드라인: Chainalytic은 Bittensor의 3,700만 달러 규모의 TAO 해킹을 최소 6개의 디파이 익스플.
 
-## 전체 뉴스 요약
-
-**긴급**: [Security] Relay halts services as 2027 kicks off with suspected $11M exploit 
-외 P0 긴급 이슈 10건이 추가 감지되었습니다. 총 14건의 뉴스 중 P1 주요 이슈도 1건 확인됩니다.
-
-### 테마별 동향
-
-- **🔴 보안/해킹** (14건): security, exploit, bittensor 보안 이슈 (14건) — 해킹·사기 사건이 시장 신뢰에 미칠 영향을 확인하세요.
-- **🔷 이더리움** (3건): exploit, manipulation, accounting 네트워크 업데이트와 L2 확장이 가격에 미칠 영향을 주시하세요.
-- **🟣 DeFi** (4건): exploit, cryptopolitan, chainalysis 탈중앙 금융 이슈가 부각되며 유동성 풀 리밸런싱 여부에 주목하세요.
-
-**리스크 수준 [CRITICAL]**: 시장 긴급 상황이 감지되었습니다. 포트폴리오 점검을 권고합니다.
-
-### 긴급 이슈
-
-- [Security] Relay halts services as 2027 kicks off with suspected $11M exploit
-- [보안] Liberty Swap 악용: 슬리피지 확인 누락
-- [보안] Bittensor 익스플로잇: 서명 확인 결함
-
-### 주요 이슈
-
-
-### 투자자 체크포인트
-
-- 보안 사건 11건, 보안 뉴스 3건
-
 ## 핵심 요약
 
 - **보안 사고/뉴스**: 총 14건

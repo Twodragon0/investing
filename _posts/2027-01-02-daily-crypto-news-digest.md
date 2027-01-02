@@ -41,40 +41,13 @@ image_alt: "암호화폐 뉴스 브리핑 - 2027-01-02 - 암호화폐 뉴스 요
 </div>
 <div class="alert-box alert-info"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> 암호화폐 긴급: 암호화폐 해킹 손실은 2026년 사상 최고치로 3배 이상 증가했으며 전체 도난 규모는 100억 달러에 달했습니다. - 80건 분석</strong><ul><li>🟠 <strong>비트코인</strong>: 비트코인, 달러 이슈 부각</li><li>🏦 <strong>거래소</strong>: 배분 관련 21건</li><li>📈 <strong>가격/시장</strong>: 달러, 암호화폐 이슈 부각</li><li>🟣 <strong>DeFi</strong>: 9건 수집</li></ul></div>
 <div class="alert-box alert-urgent"><strong><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="alert-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg> 긴급 알림</strong><ul><li><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBjazNUTU9VaDFfMTN6ZzFNejZMNkxNQmdhRy1aQVJTREw3R1AycHlBLW1ma3Vpb3g4TlJDZXhidV9zZlVFUHJ1MFRBV2R6RFJRaEprdDMxRDl0MEU5VU9vWHpKZWxVc1hVSndrMNIBckFVX3lxTFB4V0gxdUU2UjNxWVFib3o1NXNSQml2N0xVZXRYTDFkWER6QWVHRTB3eGxVaC0yYVd1MEJkYjFPOGxPZl9PNjRacjJXVVltLUlnOTNoY0VWdHdkME9KV3AwaEpmNjVpNHRqaGhxV0F3U0ZIZw?oc=5">암호화폐 해킹 손실은 2026년 사상 최고치로 3배 이상 증가했으며 전체 도난 규모는 100억 달러에 달했습니다.</a> <span class="p0-desc">암호화폐 해킹 손실은 2026년 사상 최고치로 3배 이상 증가했으며 전체 도난 규모는 100억 달러에 달했습니다. CNBC</span></li><li><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3bW0wOWVoT1ZvTHA3WXhWQXhGNlE4WVM3QU51UHJESm8zVTRpczJKdm5jTGVQd19HY0Z3dlNnbU9fX3M0b2h6X1dlLVdTSGotTFRZU2dLVHlZTEsyYTNJYjNEUVNYWndS?oc=5">2026년 암호화폐 3대 상승…3대 폭락 코인</a> <span class="p0-desc">2026년 암호화폐 3대 상승…3대 폭락 코인 BeInCrypto</span></li><li><a href="https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound">Relay halts services as 2027 kicks off with suspected $11M exploit</a></li></ul></div>
+
 ## 전체 뉴스 요약
 
-**긴급**: 암호화폐 해킹 손실은 2026년 사상 최고치로 3배 이상 증가했으며 전체 도난 규모는 100억 달러에 달했습니다. 
-외 P0 긴급 이슈 4건이 추가 감지되었습니다. 총 80건의 뉴스 중 P1 주요 이슈도 5건 확인됩니다.
-
-### 테마별 동향
-
-- **🟠 비트코인** (31건): 비트코인, 달러, 하락 심리 지표가 변동 중이며, 주요 지지·저항선 근접 여부를 점검하세요.
-- **🏦 거래소** (21건): 배분 관련 보도가 이어지고 있어 관련 포지션 점검이 필요합니다.
-- **📈 가격/시장** (23건): 달러, 암호화폐, 하락 시장 흐름이 활발하며, 주요 가격대에서의 매물 분포를 살펴보세요.
-
-**리스크 수준 [CRITICAL]**: 시장 긴급 상황이 감지되었습니다. 포트폴리오 점검을 권고합니다.
-
-### 긴급 이슈
-
-- 2026년 암호화폐 3대 상승…3대 폭락 코인
-- Relay halts services as 2027 kicks off with suspected $11M exploit
-
-### 주요 이슈
-
-- 이란, 암호화폐 거래소 허가 의무화…미국 제재 속 시장 통제 강화하나 - 코인리더스
-- 2026년 AI과 Quantum Fears가 비트코인을 어떻게 무너뜨렸는가
-- 오늘 암호화폐 업계에서 일어난 일은 다음과 같습니다
-- 외 2건
-
-### 투자자 체크포인트
-
-- **핫 키워드**: 비트코인, AI, 이더리움
-- **주요 출처**: Binance(35건), Google News KR(15건), Cointelegraph(15건)
-- 시장 영향 가능성이 있는 거래소 공지 8건 포함
-- 프로모션성 거래소 공지 6건 제외
-
-<picture><source srcset="{{ '/assets/images/generated/news-briefing-crypto-2027-01-02.webp' | relative_url }}" type="image/webp"><img src="{{ '/assets/images/generated/news-briefing-crypto-2027-01-02.png' | relative_url }}" alt="news-briefing" loading="lazy" decoding="async"></picture>
-
+- 총 **80건** 수집
+- 주요 테마: 🟠 비트코인, 🏦 거래소, 📈 가격/시장
+- 2027-01-02 암호화폐 핵심 뉴스: 암호화폐 해킹 손실은 2026년 사상 최고치로 3배 이상 증가했으며 전체 도난 규모는 100억 달러에 달했습니다.. 총 80건 분석, 핵심 테마는 비트코인, 거래소, 가격/시장입니다
+- *기사는 여러 테마에 중복 집계될 수 있음*
 
 ## 테마별 주요 뉴스
 
