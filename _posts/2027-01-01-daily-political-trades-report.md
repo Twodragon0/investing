@@ -23,10 +23,8 @@ image_alt: "정치인 거래·정책 리포트 - 2027-01-01 - 정치인 거래 �
 <div class="alert-box alert-info"><strong>오늘의 핵심 키워드</strong>: **트럼프**(26회), **SEC(미국증권거래위원회)**(18회), **관세**(18회), **연준**(16회)</div>
 
 
-
 ## 전체 뉴스 요약
 
-- 2027-01-01 정치권 핵심 이슈: 알파벳, 제미나이 AI 코드 유출 "중대한 사이버보안 사고"… SEC에 공시 - CEO Economy. 미국 의회·SEC·행정부·중앙은행 거래·정책 이벤트 총 38건 (SEC 내부자 거래 18건, 트럼프 정책 10건, 중앙은행 10건)을 종합…
 - 1. Trump signs order banning money transfers to Somalia from or through US - Al Jazeera
 
 ## 1. 트럼프 행정명령/정책
